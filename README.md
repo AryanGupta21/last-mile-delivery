@@ -16,6 +16,22 @@ The optional check uses only Python's standard library. It validates table struc
 - Check [verification limits](reports/verification.md) before using the [parameter inventory](docs/simulation_parameter_inventory.csv).
 - Trace claims through the [source registry](registry/source_registry.csv), [review matrix](literature/review_matrix.csv) and [screening log](literature/screening_log.csv).
 
+## Interactive dashboard
+
+The [dashboard](dashboard/README.md) turns the secondary tables (plus a small web-research supplement) into an interactive site: cost per km, a cost calculator, charging gap and map, adoption and barriers, operating context, and a clearly labelled scenario simulator (plug-in charging vs battery swapping). It uses secondary data only and every number carries its source and verification status.
+
+```sh
+python3 dashboard/serve.py
+```
+
+This prints a link (http://localhost:8000/) and opens your browser. No install or build step is needed, only Python 3.
+
+- [Setup for a fresh clone](dashboard/SETUP.md)
+- [What each tab shows](dashboard/FRONTEND_GUIDE.md)
+- [Data notes and limits](dashboard/DATA_NOTES.md) and [gap list](dashboard/GAP_LIST.md)
+
+The dashboard is a presentation layer over the committed tables. It does not change the research files, and the simulator is not calibrated to Bengaluru order data.
+
 ## What travels with this repository
 
 The repository includes research documents, secondary tables, bibliographic metadata, QA results and collection scripts. Raw downloads stay local because source licences vary, including redistribution restrictions on Meituan. Links into data/raw and paths in the original audit describe the author's local archive. Primary and synthetic data are excluded. See the [dataset catalogue](reports/DAT_catalogue.csv) for access and licence notes. Keep attribution and check permissions before sharing extracts further. Charging map data © OpenStreetMap contributors under [ODbL](https://www.openstreetmap.org/copyright).
