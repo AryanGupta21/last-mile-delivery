@@ -71,3 +71,17 @@ body.present .no-present,body.present .tablewrap,body.present .srcline .vsum,bod
 body.present .badge{font-size:.8rem}
 body.present .calc .field .meta .note{display:none}
 @media print{.nav,.pbar{display:none}}
+.banner{background:#fff4d6;border:2px solid #b7791f;border-radius:6px;padding:10px 14px;margin:8px 0;position:sticky;top:44px;z-index:5}
+.tabs{display:flex;gap:4px;margin:10px 0;border-bottom:2px solid #cbd5e1}
+.tab{border:1px solid #cbd5e1;border-bottom:none;background:#f1f5f9;padding:8px 14px;border-radius:6px 6px 0 0;cursor:pointer;font:inherit}
+.tab[aria-selected="true"]{background:#fff;font-weight:600;border-color:#0b4f7a;color:#0b4f7a}
+.cardrow{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.simgrid{display:grid;grid-template-columns:minmax(300px,1fr) 1.4fr;gap:20px;align-items:start}
+@media(max-width:900px){.cardrow,.simgrid{grid-template-columns:1fr}}
+.simgrid fieldset{border:1px solid #d5dde5;border-radius:6px;margin:0 0 10px;padding:6px 10px}.simgrid legend{font-weight:600;padding:0 6px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:2px 12px}.kv dt{color:#475569}.kv dd{margin:0;text-align:right}
+table.heat{border-collapse:collapse;width:100%;font-size:.85rem}table.heat td,table.heat th{border:1px solid #fff;padding:6px;text-align:center}table.heat td.le{font-weight:700;outline:2px solid #0b4f7a;outline-offset:-2px}
+.ci{color:#64748b;font-size:.85em}
+#q_prog{width:120px;vertical-align:middle}
+.sub{font-size:.8rem;font-weight:400;color:#64748b}
+body.present .banner{position:static}

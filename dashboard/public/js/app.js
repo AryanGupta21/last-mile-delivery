@@ -3,6 +3,7 @@ import { renderCost } from "./cost.js";
 import { renderCharging, stationRows } from "./charging.js";
 import { renderAdoption } from "./adoption.js";
 import { renderContext } from "./context.js";
+import { renderSimulator } from "./sim-ui.js";
 import { renderSources } from "./sources.js";
 import { renderFindings } from "./findings.js";
 import { initPresentation } from "./present.js";
@@ -45,6 +46,7 @@ async function boot() {
     renderCharging(document.getElementById("charging"));
     renderAdoption(document.getElementById("adoption"));
     renderContext(document.getElementById("context"));
+    renderSimulator(document.getElementById("simulator"));
     renderSources(document.getElementById("sources"), limHtml);
     addChartExports();
     initPresentation();

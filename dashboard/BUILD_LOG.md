@@ -15,3 +15,7 @@
   within-study comparisons; added Key findings (6, each with source and verification badges, derived values flagged) and "What the data cannot tell us";
   added presentation mode (`js/present.js`), chart PNG and sources CSV exports (`js/exports.js`), `README.md`.
   QA extended: export downloads, presentation-mode stepping, both widths. Everything clean except blocked map tiles.
+- Step 4: scenario simulator section (banner, analytic tab with lines and price-sensitivity heat map, charging-queue simulation tab run in a Web Worker with main-thread fallback).
+  Engine `sim.js` (seeded, common random numbers, 30-200 replications, t-intervals, paired differences); 18 JS tests (time monotonic, energy and pack conservation, finite capacity, no negative queues, no orders, no chargers, zero spare packs, simultaneous arrivals, reproducibility).
+  Added varied starting charge after a first run showed all riders depleting together (an artefact of identical starts).
+  EV-share sweep (E1) not built (priority order). QA extended: analytic interaction, worker run, reproducibility with the same seed, 9 metric rows, no NaN.

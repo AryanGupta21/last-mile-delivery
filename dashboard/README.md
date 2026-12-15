@@ -18,7 +18,7 @@ everything else works offline.
 
 Overview tiles; Key findings and "what the data cannot tell us"; 1 Cost analysis (published TCO per km, cost calculator); 2 Charging infrastructure gap
 (counts, OSM map, side-by-side count table, matched EV-per-charger ratios, registrations); 3 Adoption and barriers (rider concerns, earnings by group, willingness to pay, pledges vs actuals);
-4 Operating context (hourly speed profile, working-day table, dark-store counts); Scenario simulator (analytic break-even, charging-queue simulation); 5 Data and sources (searchable table of every record, limitations, credits).
+4 Operating context (hourly speed profile, working-day table, dark-store counts); 5 Scenario simulator (analytic break-even with price-sensitivity map; discrete-event plug-in versus swap queue simulation run in a Web Worker; EV-share sweep not built); 6 Data and sources (searchable table of every record, limitations, credits).
 Presentation mode (button in the nav): larger text, one section at a time, arrow keys to step, Esc to exit, data table hidden.
 Exports: "Download chart PNG" above each chart; "Export sources as CSV" in the data section.
 

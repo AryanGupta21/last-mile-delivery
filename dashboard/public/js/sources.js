@@ -9,7 +9,7 @@ export function allRecords() {
 export function renderSources(el, limitationsHtml) {
   const recs = allRecords();
   el.innerHTML = `
-  <h2>5. Data and sources</h2>
+  <h2>6. Data and sources</h2>
   <p class="lede">Every record used on this page (${recs.length.toLocaleString("en-IN")} unique records, ${SRC.size} sources). Search, filter and follow the source link. Held rows are not included.</p>
   <div class="filters" role="search">
     <label>Search <input type="search" id="q" placeholder="parameter, entity, notes"></label>
