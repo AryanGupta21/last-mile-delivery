@@ -1,0 +1,227 @@
+{
+ "tables": {
+  "cost": {
+   "TCO_published_results": {
+    "rows_in_csv": 72,
+    "included": 72,
+    "held_or_excluded": 0
+   },
+   "TCO_cost_inputs": {
+    "rows_in_csv": 76,
+    "included": 76,
+    "held_or_excluded": 0
+   },
+   "TCO_rider_economics": {
+    "rows_in_csv": 42,
+    "included": 42,
+    "held_or_excluded": 0
+   },
+   "CHG_tariffs": {
+    "rows_in_csv": 23,
+    "included": 23,
+    "held_or_excluded": 0
+   },
+   "CHG_combustion": {
+    "rows_in_csv": 1,
+    "included": 1,
+    "held_or_excluded": 0
+   },
+   "CHG_emission_factors": {
+    "rows_in_csv": 58,
+    "included": 33,
+    "held_or_excluded": 0
+   },
+   "CHG_efficiency": {
+    "rows_in_csv": 1,
+    "included": 1,
+    "held_or_excluded": 0
+   },
+   "MKT_vehicle_specs": {
+    "rows_in_csv": 114,
+    "included": 33,
+    "held_or_excluded": 0
+   }
+  },
+  "charging": {
+   "CHG_charging_infrastructure": {
+    "rows_in_csv": 29,
+    "included": 29,
+    "held_or_excluded": 0
+   },
+   "MKT_ev_registrations_fleet": {
+    "rows_in_csv": 30,
+    "included": 30,
+    "held_or_excluded": 0
+   },
+   "CHG_swapping_params": {
+    "rows_in_csv": 47,
+    "included": 16,
+    "held_or_excluded": 0
+   },
+   "BLR_delivery_operations": {
+    "rows_in_csv": 33,
+    "included": 5,
+    "held_or_excluded": 0
+   },
+   "MKT_launch_specs": {
+    "rows_in_csv": 2,
+    "included": 0,
+    "held_or_excluded": 0
+   }
+  },
+  "adoption": {
+   "IND_rider_survey_findings": {
+    "rows_in_csv": 60,
+    "included": 60,
+    "held_or_excluded": 0
+   },
+   "IND_customer_wtp": {
+    "rows_in_csv": 10,
+    "included": 10,
+    "held_or_excluded": 0
+   },
+   "IND_company_ev_pledges": {
+    "rows_in_csv": 70,
+    "included": 70,
+    "held_or_excluded": 0
+   },
+   "BLR_delivery_operations": {
+    "rows_in_csv": 33,
+    "included": 8,
+    "held_or_excluded": 0
+   },
+   "MKT_ev_registrations_fleet": {
+    "rows_in_csv": 30,
+    "included": 5,
+    "held_or_excluded": 0
+   }
+  },
+  "context": {
+   "BLR_hourly_speed_profile": {
+    "rows_in_csv": 288,
+    "included": 288,
+    "held_or_excluded": 0
+   },
+   "BLR_traffic_speeds": {
+    "rows_in_csv": 102,
+    "included": 102,
+    "held_or_excluded": 0
+   },
+   "BLR_city_profile": {
+    "rows_in_csv": 47,
+    "included": 42,
+    "held_or_excluded": 5
+   },
+   "BLR_delivery_operations": {
+    "rows_in_csv": 33,
+    "included": 32,
+    "held_or_excluded": 1
+   },
+   "DEM_waiting": {
+    "rows_in_csv": 3,
+    "included": 3,
+    "held_or_excluded": 0
+   }
+  },
+  "sim_params": {
+   "CHG_charging_params": {
+    "rows_in_csv": 41,
+    "included": 41,
+    "held_or_excluded": 0
+   },
+   "CHG_swapping_params": {
+    "rows_in_csv": 47,
+    "included": 47,
+    "held_or_excluded": 0
+   },
+   "DEM_distribution_parameters": {
+    "rows_in_csv": 47,
+    "included": 47,
+    "held_or_excluded": 0
+   },
+   "DEM_waiting": {
+    "rows_in_csv": 3,
+    "included": 3,
+    "held_or_excluded": 0
+   },
+   "MKT_vehicle_specs": {
+    "rows_in_csv": 114,
+    "included": 64,
+    "held_or_excluded": 0
+   },
+   "SIM_model_coefficients": {
+    "rows_in_csv": 70,
+    "included": 6,
+    "held_or_excluded": 0
+   }
+  }
+ },
+ "excluded": [
+  {
+   "id": "BLR_city_profile-0020",
+   "dataset": "context",
+   "reason": "hold - missing URL"
+  },
+  {
+   "id": "BLR_city_profile-0021",
+   "dataset": "context",
+   "reason": "hold - missing URL"
+  },
+  {
+   "id": "BLR_city_profile-0028",
+   "dataset": "context",
+   "reason": "hold - missing URL"
+  },
+  {
+   "id": "BLR_city_profile-0031",
+   "dataset": "context",
+   "reason": "hold - missing URL"
+  },
+  {
+   "id": "BLR_city_profile-0036",
+   "dataset": "context",
+   "reason": "hold - tertiary source misclassified"
+  },
+  {
+   "id": "BLR_delivery_operations-0010",
+   "dataset": "context",
+   "reason": "hold - missing URL"
+  }
+ ],
+ "supplement": {
+  "supplement_cost.csv": 33,
+  "supplement_charging.csv": 24,
+  "supplement_adoption.csv": 17
+ },
+ "datasets": {
+  "cost": {
+   "records": 314,
+   "repo": 281,
+   "supplement": 33
+  },
+  "charging": {
+   "records": 104,
+   "repo": 80,
+   "supplement": 24
+  },
+  "adoption": {
+   "records": 170,
+   "repo": 153,
+   "supplement": 17
+  },
+  "context": {
+   "records": 467,
+   "repo": 467,
+   "supplement": 0
+  },
+  "sim_params": {
+   "records": 208,
+   "repo": 208,
+   "supplement": 0
+  }
+ },
+ "osm": {
+  "csv_rows": 56,
+  "json_objects": 56
+ }
+}
