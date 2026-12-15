@@ -1,0 +1,45 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+gig_workers_total,India gig workforce,6.8,,,million workers,modelled_estimate,India,2019-20,MKT-001,NITI indirect estimate; 2.4% of non-farm workforce
+gig_workers_total,India gig workforce,7.7,,,million workers,modelled_estimate,India,2020-21,MKT-001,NITI projection (Table 14 marks 2020-21 as projected); 2.6% of non-agri workforce
+gig_workers_total,India gig workforce,12.7,,,million workers,modelled_estimate,India,2024-25,MKT-001,NITI Table 14 projection for 2024-25 (1.27 crore)
+gig_workers_total,India gig workforce,23.5,,,million workers,modelled_estimate,India,2029-30,MKT-001,NITI projection; 6.7% of non-agri workforce
+gig_workers_total,India gig workforce,12,,,million workers,official_statistic,India,2024-25,MKT-002,"Economic Survey 2025-26 via secondary summary; close to NITI's own 2022 projection (12.7 M), so may not be an independent count"
+platform_delivery_partners_monthly_avg,Swiggy,243496,,,delivery partners,official_statistic,India,FY2022,MKT-007,Company KPI in RHP: avg monthly transacting delivery partners
+platform_delivery_partners_monthly_avg,Swiggy,322819,,,delivery partners,official_statistic,India,FY2023,MKT-007,Company KPI
+platform_delivery_partners_monthly_avg,Swiggy,392589,,,delivery partners,official_statistic,India,FY2024,MKT-007,Company KPI
+platform_delivery_partners_monthly_avg,Swiggy,691000,,,delivery partners,official_statistic,India,Q2 FY2026,MKT-003,Reported as 691 ('000)
+platform_delivery_partners_monthly_avg,Swiggy,649000,,,delivery partners,official_statistic,India,FY2026,MKT-005,"Annual report: avg 6.49 lakh monthly transacting delivery partners; >1,000 million orders delivered"
+platform_delivery_partners_monthly_avg,Blinkit,340000,,,delivery partners,official_statistic,India,FY2026,MKT-006,"Avg monthly active delivery partners (67k FY24, 141k FY25)"
+platform_delivery_partners_total,Zomato,1500000,,,delivery partners,news_reported,India,2024,MKT-029,CEO statement: 1.5 M partners in 2024
+platform_delivery_partners_monthly_active,Eternal (Zomato+Blinkit),1200000,,,delivery partners,news_reported,India,2026,MKT-034,Eternal CSO quoted: ~12 lakh monthly active across Zomato and Blinkit
+avg_delivery_charge_paid_per_order,Swiggy,56.01,,,INR/order,official_statistic,India,FY2024,MKT-007,Avg delivery charges paid to delivery partners per order; 58.27 in Q1 FY25
+qc_orders_annual,Blinkit,917,,,million orders,official_statistic,India,FY2026,MKT-006,203 M FY24; 424 M FY25
+qc_orders_annual,Zepto,640.2,,,million orders,news_reported,India,FY2026,MKT-041,Press compilation; Zepto unlisted (DRHP)
+qc_orders_annual,Swiggy Instamart,412,,,million orders,official_statistic,India,FY2026,MKT-005,+44.4% YoY
+qc_orders_quarterly,Blinkit,398.9,,,million orders,news_reported,India,Q2 FY2027 (Jul-Sep 2026),MKT-042,Secondary citing Eternal Q2 FY27; ~4.34 M/day
+qc_orders_quarterly,Swiggy Instamart,112.6,,,million orders,official_statistic,India,Q4 FY2026,MKT-004,
+qc_orders_per_dark_store_per_day,Swiggy Instamart,1093,,,orders/store/day,official_statistic,India,Q4 FY2026,MKT-004,"Based on active darkstore-days; was 1,260 in Q2 FY25 and 985 in Q1 FY26"
+qc_orders_per_dark_store_per_day,Swiggy Instamart,1260,,,orders/store/day,official_statistic,India,Q2 FY2025,MKT-003,
+qc_orders_per_dark_store_per_day,Zepto,2140,,,orders/store/day,news_reported,India,Jan-Mar 2026,MKT-039,"Tracker citing Zepto DRHP; Blinkit 1,425 same period per tracker (not a company figure)"
+qc_nov_per_store_per_day,Blinkit,756000,,,INR/store/day,official_statistic,India,FY2026,MKT-006,672k FY24; 766k FY25
+qc_dark_stores,Blinkit,2243,,,stores,official_statistic,India,2026-03,MKT-006,"526 Mar-24; 1,301 Mar-25; target ~3,000 by Mar-27"
+qc_dark_stores,Blinkit,2751,,,stores,news_reported,India,2026-09,MKT-042,Secondary citing Eternal Q2 FY27
+qc_dark_stores,Swiggy Instamart,1143,,,stores,official_statistic,India,2026-03,MKT-004,129 cities; 4.81 M sq ft
+qc_dark_stores,Swiggy Instamart,1240,,,stores,news_reported,India,2026-09,MKT-042,Secondary citing Swiggy Q2 FY27
+qc_dark_stores,Zepto,1139,,,stores,news_reported,India,2026-03,MKT-041,From DRHP via press
+qc_dark_stores,Flipkart Minutes,1000,,,stores,news_reported,India,2026-06,MKT-042,Company statement reported via TechCrunch
+qc_dark_store_avg_size,Swiggy Instamart,4168,,,sq ft/store,official_statistic,India,Q2 FY2026,MKT-003,Megapods increasing average size
+qc_delivery_radius,Blinkit,3,,,km,official_statistic,India,FY2026,MKT-006,"'typically within a 3 km radius from the customer' (descriptive, not a measured average)"
+dark_stores_city,Bengaluru,735,,,stores,news_reported,Bengaluru,2026-08,MKT-037,"CLSA: 5 platforms (Blinkit 180, Zepto 177, Instamart 143, Flipkart Minutes 119, BigBasket 116); largest city"
+dark_stores_city,Bengaluru,629,,,stores,news_reported,Bengaluru,2026-07,MKT-040,QuickCommerceMap: same 5 platforms; 86.8% of Karnataka's 725
+dark_stores_city,Bengaluru,926,,,stores,news_reported,Bengaluru,2026-10,MKT-039,Darkstoretracker: 6 platforms incl. Amazon Now; JioMart 196 counted separately
+dark_stores_city,Bengaluru,1347,,,stores,news_reported,Bengaluru,2026-12-04,MKT-038,"Rewalto: 7 apps incl. JioMart 194, DMart 11; 10% of India's 13,864"
+ecommerce_shipments_annual,India e-commerce (excl. grocery),,4.9,5.3,billion shipments,modelled_estimate,India,FY2025,MKT-022,Redseer for Shadowfax; delivered + RTO + reverse
+ecommerce_shipments_annual,India e-commerce,,4.8,5.5,billion shipments,modelled_estimate,India,FY2025,MKT-021,Redseer Express Logistics; ~4.4 bn in FY2024
+ecommerce_shipments_annual,India e-commerce,,6.8,7.4,billion shipments,modelled_estimate,India,FY2025,MKT-083,"Redseer for Meesho; forward + reverse; CONFLICTS with other Redseer totals, no reconciliation published"
+qc_shipments_annual,India quick commerce,,1.1,1.3,billion shipments,modelled_estimate,India,FY2025,MKT-022,Redseer; CAGR 29-44% to FY2030
+qc_gmv,India quick commerce,13,,,USD billion,modelled_estimate,India,FY2026,MKT-023,Redseer-Google; ~0.4 bn FY22; projected 70-90 bn FY31
+qc_gmv,India quick commerce,,10,11,USD billion,modelled_estimate,India,CY2025,MKT-024,Bain; 16-17% of e-retail GMV; 65-70 bn by 2030
+qc_gmv,India quick commerce,6.2,,,USD billion,modelled_estimate,India,FY2025,MKT-022,Redseer (INR figure in source text is garbled: '53 trillion')
+food_delivery_market,India online food delivery,,8.8,9.4,USD billion,modelled_estimate,India,FY2025,MKT-022,INR 750-800 bn; CAGR 17-22% to FY2030
+food_delivery_market,India online food delivery,9.3,,,USD billion,modelled_estimate,India,FY2026,MKT-023,Gross order value; hyperlocal total US$29-30 bn

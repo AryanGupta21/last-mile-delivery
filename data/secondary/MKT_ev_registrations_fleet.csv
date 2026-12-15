@@ -1,0 +1,31 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+e2w_registrations_annual,India registered e-2W,1203223,,,units,official_statistic,India,FY2025,MKT-008,"JMK from Vahan (1,434 RTOs); penetration 5.97%"
+e2w_registrations_annual,India high-speed e-2W,1209772,,,units,official_statistic,India,FY2025,MKT-010,"EVreporter from Vahan (1,378 RTOs) + Telangana; excludes low-speed"
+e2w_registrations_annual,India e-2W,1210872,,,units,official_statistic,India,FY2025,MKT-013,vehiclestats from Vahan; 6.2% electric share of 2W
+e2w_registrations_annual,India e-2W,1142107,,,units,official_statistic,India,CY2024,MKT-011,"Centre's VAHAN release; 10,91,113 in 2025 to 27 Nov"
+e2w_sales_annual,India e-2W,1300000,,,units,news_reported,India,CY2024,MKT-014,IEA citing trade press; ~6% of 2W market; CONFLICTS with Vahan 1.14 M for CY2024
+e2w_sales_annual,India e-2W,1300000,,,units,official_statistic,India,CY2025,MKT-015,ICCT; of ~21 M 2W sold (~6%)
+e2w_sales_growth,India e-2W,21,,,% YoY,official_statistic,India,FY2026,MKT-009,JMK; e-2W 57.8% of >2.5 M EVs
+e3w_registrations_annual,India e-3W (passenger+cargo),702799,,,units,official_statistic,India,FY2025,MKT-008,Includes e-rickshaws; E3W(Goods) 4.06% and e-rickshaw-with-cart 9.27% shares
+e3w_passenger_registrations,India e-3W passenger,609762,,,units,official_statistic,India,FY2025,MKT-008,
+e3w_cargo_growth,India e-3W cargo,26,,,% YoY,official_statistic,India,FY2025,MKT-008,JMK press note
+e_cart_registrations,India low-speed e-cart,65060,,,units,official_statistic,India,FY2025,MKT-010,
+e3w_penetration,India 3W,55.61,,,% of 3W sales,official_statistic,India,FY2025,MKT-008,vehiclestats gives 55.6%
+e3w_cargo_sales_penetration,India 3W cargo,53,,,% of sales,modelled_estimate,India,2024,MKT-017,Prosus own analysis of Vahan; on-road stock share ~22%
+e2w_stock_share,India 2W on road,1,,,% of stock,modelled_estimate,India,2024,MKT-017,"Prosus, assumes 15-year life"
+ev_registrations_state,Karnataka all EVs,173624,,,units,official_statistic,Karnataka,FY2025,MKT-010,3rd largest state; 85.4% e-2W
+e2w_registrations_state,Karnataka e-2W,148304,,,units,official_statistic,Karnataka,FY2025,MKT-010,2nd highest e-2W state
+e2w_penetration_state,Karnataka 2W,11.3,,,% of 2W sales,official_statistic,Karnataka,FY2025,MKT-010,vs ~6% nationally
+ev_registrations_state,Karnataka all EVs,177646,,,units,official_statistic,Karnataka,CY2024,MKT-011,"Centre VAHAN data; 1,69,704 in 2025 to 27 Nov"
+ev_registrations_state,Karnataka all EVs,303000,,,units,official_statistic,Karnataka,Dec 2025-Nov 2026,MKT-012,14.0% of all registrations; +51.3%
+e2w_penetration_state_month,Karnataka 2W,13.5,,,% of 2W registrations,official_statistic,Karnataka,2026-11,MKT-012,"23,130 e-2W; e-3W share 16.8%"
+ev_registrations_district,Bengaluru (district),100150,,,units,official_statistic,Bengaluru,CY2024,MKT-011,"7,354 in 2020; 91,693 in 2025 to 27 Nov; all EV classes"
+e2w_fleet_city,Bengaluru e-2W (all uses),43778,,,vehicles,survey_derived,Bengaluru,c.2021-22,MKT-036,"CUTS table; of which 2,169 e-2W used for delivery; e-3W 14,392"
+e2w_sales_global,Global e-2W,9.9,,,million units,official_statistic,Global,CY2025,MKT-015,8.4 M in 2024; China 73% and India 13% of e-2W sales
+e2w_sales_share,China 2W,55.6,,,% of 2W sales,official_statistic,China,CY2025,MKT-015,51.1% in 2024; India ~6%
+e23w_sales_share,Global 2/3W,15,,,% of sales,official_statistic,Global,CY2024,MKT-014,10 M electric 2/3W sold; >9% of global fleet electric
+delivery_fleet_ev_share,Eternal delivery partners,,12,13,% of delivery partners,news_reported,India,2025-12,MKT-034,Company assessment vs 6-7% in overall 2W market
+delivery_fleet_ev_partners,Eternal delivery partners,63435,,,monthly active EV partners,official_statistic,India,2026-03,MKT-034,From Eternal FY26 annual report as quoted; +70% YoY
+delivery_fleet_ev_share,Swiggy fleet,,10,12,% of fleet,news_reported,India,2025-08,MKT-034,AGM statement; ~10 M EV km/month
+delivery_fleet_petrol_share,"Flipkart delivery partners (survey n>6,000)",94,,,% relying on petrol 2W,survey_derived,India,2026-03,MKT-034,"46% willing to switch; barriers: upfront cost 26.6%, availability 22.8%, charging 14%"
+delivery_fleet_ev_share,Yulu at dark stores in its areas,35,,,% of riders at dark store,news_reported,India,2025,MKT-031,"Company claim ('over 35%'); Mint: Yulu powers ~1/3 of QC deliveries in Bengaluru and Mumbai (company claim, MKT-032)"

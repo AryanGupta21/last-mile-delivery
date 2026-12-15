@@ -1,0 +1,30 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+public_ev_charging_stations,India,29277,,,stations,official_statistic,India,2025,CHG-001,"Ministry of Power inputs, MHI Rajya Sabha reply 01-08-2025; stations not connectors; charge time not captured"
+public_ev_charging_stations,Karnataka,6097,,,stations,official_statistic,Karnataka,2025,CHG-001,Rank 1 of 36 states/UTs (21% of national total)
+public_ev_charging_stations,Maharashtra,4155,,,stations,official_statistic,Maharashtra,2025,CHG-001,Comparison state
+public_ev_charging_stations,Tamil Nadu,1781,,,stations,official_statistic,Tamil Nadu,2025,CHG-001,Comparison state
+public_ev_charging_stations,India,26367,,,stations,news_reported,India,2025,CHG-026,MHI reply 4 April 2025 as reported by Mint; end-March 2025
+public_ev_charging_stations,India,29151,,,stations,news_reported,India,2025,CHG-025,As of December 2025 per Rubix Data Sciences citing MHI (PIB 16 Dec 2025 per SBI report)
+public_ev_chargers_connectors,India,67657,,,chargers,news_reported,India,2026,CHG-025,Early August 2026; charger (not station) count
+public_ev_charging_stations,Karnataka,5880,,,stations,news_reported,Karnataka,2025,CHG-052,"The Hindu May 2025 citing central government data; differs from PIB Aug 2025 (6,097)"
+public_ev_charging_stations,Bengaluru,4000,,,stations,news_reported,Bengaluru,2025,CHG-052,"Reported as 'over 4,000' of Karnataka's 5,880"
+public_ev_charging_stations,Bengaluru Urban,4400,,,stations,news_reported,Bengaluru,2024,CHG-023,"Reported as 'more than 4,400' (Aug 2024, New Indian Express via Citizen Matters)"
+public_ev_charging_stations,Bengaluru,800,,,stations,news_reported,Bengaluru,2023,CHG-023,CSTEP study figure for 2023 as cited by Citizen Matters; order of magnitude lower than BEE/MoP-based counts (definition differences)
+bescom_charging_stations_installed,BESCOM (Bengaluru),310,,,stations,news_reported,Bengaluru,2025,CHG-023,Listed in EV Mithra app
+bescom_charging_guns_installed,BESCOM (Bengaluru),870,,,charging guns,news_reported,Bengaluru,2025,CHG-023,'around 870'
+bescom_charging_stations_functional,BESCOM (Bengaluru),166,,,stations,news_reported,Bengaluru,2025,CHG-023,Available in EV Mithra app on 14 Jan 2025 (54% of 310); some 'available' stations found closed on visit
+osm_mapped_charging_stations,Bengaluru bbox 12.80-13.20N 77.40-77.85E,56,,,OSM objects,survey_derived,Bengaluru,2026,CHG-049,"Crowd-sourced OSM count computed by this project on 2026-12-15; 11 tagged battery swapping (8 Honda e:swap, Sun Mobility etc.), 14 tagged motorcycle/scooter=yes; 0 with socket tags. ~1% of official count"
+public_charger_utilisation,India public chargers,2,1,3,% of capacity,modelled_estimate,India,2026,CHG-025,SBI sector report via Business Standard: 1-3% across most stations
+public_charger_utilisation,India public chargers,5,,,% of capacity,modelled_estimate,India,2026,CHG-025,S&P Global estimate via Business Standard (around 5%)
+public_charger_utilisation,India public chargers,4.5,4,5,% of capacity,modelled_estimate,India,2025,CHG-026,Deloitte India partner quoted by Mint: 4-5% (~2 h/day); energy-based definition
+public_charger_breakeven_utilisation,India fast chargers,13.75,12.5,15,% of capacity,modelled_estimate,India,2025,CHG-026,Operational breakeven range quoted in Mint; central value is midpoint computed here
+public_charger_utilisation,India public chargers,10,,,% (upper bound),modelled_estimate,India,2025,CHG-024,"Redseer: utilisation <10% for functional chargers; low-utilisation chargers average 2-3%; over half of ~30,000 public chargers non-operational"
+public_charger_utilisation_time_based,India public CCS2 car chargers,10,4.6,16,% of time occupied,survey_derived,India,2025,CHG-051,"Apr-May 2025 CPO data; daily mean 'just over 10%', min 4.6% at 05:00, peak ~16% at 14:30; car chargers only"
+public_charger_nonfunctional_share,Delhi sample,84,,,% of chargers examined,survey_derived,Delhi,2024,CHG-027,IEEFA field audit June 2024 (not Bengaluru)
+lev_ac_charge_point_max_power,Light EV AC charge point (IS 17017-22-1),7,,,kW,official_statistic,India,2024,CHG-007,"MoP Guidelines 2024 Annexure I; for 2W, 3W, 4W M1; BLE communication; IS-60309 socket"
+lev_ac_charge_point_max_power,Light EV AC charge point (IS 17017-22-1),3,,,kW,official_statistic,India,2024,CHG-008,DST note: 'AC charging up to 3 kW'; 240 V AC 16 A single-phase - conflicts with MoP 7 kW
+lev_dc_charge_point_max_power,LEVDC (IS 17017-25 / IS 17017-2-6),12,,,kW,official_statistic,India,2024,CHG-007,For 2W/3W; CAN communication; up to 120 V DC 100 A (CHG-008); NITI 2023 table listed 'up to 7 kW' (older)
+leccs_max_power_ac,LECCS (IS 17017-2-7 / IS 17017-31),7,,,kW,official_statistic,India,2024,CHG-007,Combined connector for 2W/3W; standard approved Oct 2023; 240 V AC 32 A
+leccs_max_power_dc,LECCS (IS 17017-2-7 / IS 17017-31),12,,,kW,official_statistic,India,2024,CHG-007,120 V DC 100 A
+bharat_ac001_total_power,Bharat AC-001,10,,,kW,official_statistic,India,2023,CHG-009,"3 connector guns of 3.3 kW each at 230 V; legacy spec, absent from MoP 2024 Annexure I"
+bharat_dc001_power,Bharat DC-001 (48 V),15,,,kW,official_statistic,India,2023,CHG-009,48 V for 2W/3W/4W; 72 V+ for 4W

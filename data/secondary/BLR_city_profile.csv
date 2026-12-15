@@ -1,0 +1,48 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+municipal_area,Greater Bengaluru Authority (5 city corporations),712,,,km2,news_reported,Bengaluru,2025,BLR-019,Deccan Herald: GBA jurisdiction unchanged from BBMP at 712 sq km. Conflicts: The Hindu 720.9 sq km (BLR-020); Census 2011 BBMP 710 km2 (BLR-022).
+municipal_area,Greater Bengaluru Authority (5 city corporations),720.9,,,km2,news_reported,Bengaluru,2025,BLR-020,The Hindu on BBMP dissolution (2 Sep 2025).
+ward_count,Greater Bengaluru Authority,369,,,wards,official_statistic,Bengaluru,2025,BLR-019,"Final delimitation notified 19 Nov 2025: Central 63, North 72, South 72, West 112, East 50. BBMP had 198 wards."
+corporation_area_central,Bengaluru Central City Corporation,78,,,km2,news_reported,Bengaluru,2025,BLR-019,Areas per DH categorisation as compiled; sum = 712.
+corporation_area_north,Bengaluru North City Corporation,158,,,km2,news_reported,Bengaluru,2025,BLR-019,
+corporation_area_south,"Bengaluru South City Corporation (Koramangala, HSR, BTM, JP Nagar)",147,,,km2,news_reported,Bengaluru,2025,BLR-019,
+corporation_area_east,"Bengaluru East City Corporation (Whitefield, KR Puram, Marathahalli)",168,,,km2,news_reported,Bengaluru,2025,BLR-019,
+corporation_area_west,Bengaluru West City Corporation,161,,,km2,news_reported,Bengaluru,2025,BLR-019,
+population_city,BBMP (municipal corporation),8443675,,,persons,official_statistic,Bengaluru,2011,BLR-022,"Census 2011; UA 8,520,435; Bengaluru Urban district 9,621,551."
+population_density_city,BBMP,11893,,,persons/km2,official_statistic,Bengaluru,2011,BLR-022,Census 2011 A-4 (area 710 km2).
+population_city_agglomeration,Bengaluru (UN Degree-of-Urbanisation city),13187000,,,persons,modelled_estimate,Bengaluru,2025,BLR-021,UN WUP 2025: 13.187 million (rank 24 globally); 2000 = 6.052 M; 2050 = 14.258 M. Different spatial definition than BBMP.
+registered_vehicles_total,Bengaluru (RTOs in city),12378317,,,vehicles,official_statistic,Bengaluru,2025,BLR-004,Transport Dept statement as on 31-12-2025 (cumulative register; not de-registered for scrapped vehicles).
+registered_two_wheelers,Bengaluru (RTOs in city),8460747,,,vehicles,official_statistic,Bengaluru,2025,BLR-004,Non-transport 2W as on 31-12-2025 = 68.4% of total register.
+registered_cars,Bengaluru (RTOs in city),2436094,,,vehicles,official_statistic,Bengaluru,2025,BLR-004,Non-transport cars as on 31-12-2025.
+registered_goods_3W,Bengaluru light goods three-wheelers,80108,,,vehicles,official_statistic,Bengaluru,2025,BLR-004,"Light goods vehicle 3W as on 31-12-2025; LGV 4W = 238,640."
+registered_autorickshaws,Bengaluru passenger 3W (A/R),371269,,,vehicles,official_statistic,Bengaluru,2025,BLR-004,As on 31-12-2025.
+two_wheeler_share_of_register,Bengaluru vehicle register,68.4,,,%,official_statistic,Bengaluru,2025,BLR-004,"Computed: 8,460,747 / 12,378,317."
+registered_vehicles_total,Bengaluru (RTOs in city),12168223,,,vehicles,official_statistic,Bengaluru,2024,BLR-005,"As on 31-12-2024; 2W 8,166,697 (67.1%)."
+new_registrations_dec,Bengaluru (RTOs in city),53398,,,vehicles/month,official_statistic,Bengaluru,2025,BLR-004,"December 2025; of which 2W 32,874."
+new_registrations_annual,Bengaluru Urban district (Vahan),772407,,,vehicles/year,official_statistic,Bengaluru,2025,BLR-007,"Third-party compilation of Vahan dashboard (3MotorCompany); 2W 519,044 (67.2%); EV 106,912 (13.8%). Not independently verified on Vahan."
+ev_share_new_registrations,Bengaluru Urban district (Vahan),13.8,,,%,official_statistic,Bengaluru,2025,BLR-007,As above; e-2W 16.7% of new 2W; e-3W 11% of new 3W; 2026 to 4 Nov: 17.4%.
+ev_registrations_annual,Bengaluru district,100150,,,vehicles/year,official_statistic,Bengaluru,2024,BLR-006,"MoRTH reply, Lok Sabha Starred Q68 (4 Dec 2025), from Vahan: 2020 7,354; 2021 19,631; 2022 58,450; 2023 91,128; 2024 100,150; 2025 (to 27 Nov) 91,693. Karnataka 2024 = 177,646."
+ev_registrations_annual,Bengaluru district,91693,,,vehicles/year,official_statistic,Bengaluru,2025,BLR-006,Partial year to 27-11-2025.
+new_registrations_annual_fy,Bengaluru,722000,,,vehicles/year,news_reported,Bengaluru,2024-25,BLR-008,"Deccan Herald from Transport Dept: 4.68 lakh 2W, 1.45 lakh cars in FY2024-25; ~2,000/day."
+vehicles_added_per_day,Bengaluru,1500,,,vehicles/day,news_reported,Bengaluru,2025,BLR-062,"HT citing Transport Dept; DH gives ~2,000/day for FY25 (BLR-008)."
+road_network_length,Bengaluru (BBMP roads),12878.84,,,km,news_reported,Bengaluru,2025,BLR-023,BBMP figure via Bangalore Mirror (Feb 2025).
+arterial_subarterial_length,Bengaluru (BBMP),1344.84,,,km,news_reported,Bengaluru,2025,BLR-023,"Arterial + sub-arterial; planned upgrade of 337 km ward roads -> 1,682.10 km major roads."
+road_network_length,Bengaluru,14000,,,km,assumed_in_source,Bengaluru,2024,BLR-024,"B-SMILE elevated corridor DPR (2025) states ~14,000 km and road density 8.2 km/km2; source of figure not given."
+road_network_length,Bengaluru,15000,,,km,news_reported,Bengaluru,2024-25,BLR-008,Deccan Herald; used to compute 823 vehicles/km road.
+road_network_length,Bengaluru,13000,,,km,news_reported,Bengaluru,2026,BLR-025,"The Hindu citing State Finance Commission report: ~13,000 km, stagnant for >10 years; 1,074 km new roads needed in 4 years."
+road_density,Bengaluru,8.2,,,km/km2,assumed_in_source,Bengaluru,2024,BLR-024,B-SMILE DPR.
+vehicles_per_km_road,Bengaluru,823,,,vehicles/km,news_reported,Bengaluru,2024-25,BLR-008,"DH: up from 761 in 2023-24; denominator 15,000 km."
+mode_share_two_wheeler_peak_hour_motorised,"Bengaluru residents, peak-hour motorised trips",23.5,,,%,survey_derived,Bengaluru,2015,BLR-003,"CMP 2020 household survey base year 2015: car/taxi 21.0%, 2W 23.5%, auto 7.7%, PT 47.8% of 1,259,633 peak-hour trips."
+avg_trip_length_two_wheeler,Bengaluru 2W trips,9.8,,,km,survey_derived,Bengaluru,2015,BLR-003,"CMP 2020: car 10.2, taxi 13.1, bus ~12, walk 1.0 km; BAU 2031 2W 16.8 km."
+two_wheeler_share_midblock_traffic,Bengaluru screenline traffic composition,52,,,% of vehicles,survey_derived,Bengaluru,2016,BLR-063,"ATO 'Bengaluru state of play' citing CTTP surveys: 2W 52%, car 25%, auto 19% at typical midblock/screenline locations."
+elevation_city_reference,Bengaluru,920,,,m above MSL,official_statistic,Bengaluru,n/a,BLR-064,Wikipedia infobox elevation (citing standard sources); B-SMILE DPR states ~900 m (BLR-024).
+elevation_MG_Road_area,"Central Bengaluru (12.9716N, 77.5946E)",910,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,Copernicus DEM GLO-90 via Open-Meteo elevation API; 90 m grid.
+elevation_Koramangala,"Koramangala (12.9352N, 77.6245E)",894,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_HSR_Layout,"HSR Layout (12.9116N, 77.6474E)",896,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Indiranagar,"Indiranagar (12.9784N, 77.6408E)",904,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Whitefield,"Whitefield (12.9698N, 77.7500E)",887,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Electronic_City,"Electronic City (12.8452N, 77.6602E)",939,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Yelahanka,"Yelahanka (13.1007N, 77.5963E)",905,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Hebbal,"Hebbal (13.0358N, 77.5970E)",903,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_Kengeri,"Kengeri (12.9177N, 77.4838E)",806,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above; lowest of 11 sampled points (south-west valley).
+elevation_Jayanagar,"Jayanagar (12.9250N, 77.5938E)",923,,,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,As above.
+elevation_range_sampled_points,11 Bengaluru localities,,806,939,m above MSL,experimentally_measured,Bengaluru,n/a,BLR-033,"Range across 11 DEM sample points; core delivery zones (Koramangala/HSR/Indiranagar/Whitefield) all 887-904 m, i.e. <20 m relief between them."

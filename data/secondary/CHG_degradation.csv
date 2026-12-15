@@ -1,0 +1,20 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+cycles_to_80pct_capacity,"NMC 18650 cells, 0-100% SoC, 0.5C/1C, 15 C",170,,,equivalent full cycles,experimentally_measured,Global,2023,CHG-061,Approximate; NMC fade decreases with temperature in 15-35 C
+cycles_to_80pct_capacity,"NMC 18650 cells, 25 C",460,,,equivalent full cycles,experimentally_measured,Global,2023,CHG-061,~460 EFC
+cycles_to_80pct_capacity,"NMC 18650 cells, 35 C",600,,,equivalent full cycles (lower bound),experimentally_measured,Global,2023,CHG-061,'over 600 EFC'
+round_trip_efficiency_variation_fresh,commercial LFP/NMC/NCA cells,10,,,% (max spread),experimentally_measured,Global,2020,CHG-060,"RTE varies up to 10% among fresh cells with cycling conditions; decreases >5% with ageing; LFP had highest RTE and highest cycle life; LFP fade rises with T (15->35 C), NMC fade falls"
+round_trip_efficiency_decline_with_ageing,commercial Li-ion cells,5,,,% (lower bound),experimentally_measured,Global,2020,CHG-060,'can decrease over 5% as a cell ages'
+cycles_to_80pct_soh,LFP 180 Ah cells at 50 C,1350,,,cycles,experimentally_measured,Global,2025,CHG-074,Stationary-storage cells; at 35 C SoH 86-88% after 1500 cycles; 35->50 C roughly doubles capacity loss
+soh_after_1500_cycles,LFP 180 Ah cells at 35 C,87,86,88,% SoH,experimentally_measured,Global,2025,CHG-074,
+calendar_capacity_loss_30_months,"LFP cells (Sony, BYD)",6.5,5,8,% capacity,experimentally_measured,Global,2020,CHG-073,~5% (Sony) and ~8% (BYD) after 30 months calendar ageing
+cycles_to_80pct_soh,"Samsung NMC cell, 35 C, 75% DoD",3000,,,cycles,experimentally_measured,Global,2020,CHG-073,Conference paper; lab conditions
+battery_warranty_soh_threshold,Ather (Eight70 and battery warranty),70,,,% SoH,manufacturer_claimed,India,2026,CHG-034,Battery replaced if SoH <70% (Ather algorithm) within coverage
+battery_warranty_years,Ather Eight70 add-on,8,,,years,manufacturer_claimed,India,2026,CHG-034,"or 80,000 km; 10 yr/100,000 km and 5 yr/60,000 km options; base 3 yr"
+battery_warranty_km,Ather Eight70 add-on,80000,,,km,manufacturer_claimed,India,2026,CHG-034,
+battery_warranty_km,Ather 10-year plan,100000,,,km,manufacturer_claimed,India,2026,CHG-034,10 years
+battery_warranty_km,Ola S1 base battery warranty,50000,,,km,manufacturer_claimed,India,2025,CHG-053,"3 years or 50,000 km; covers health degradation"
+battery_warranty_km,Ola S1 top-up warranty (max),125000,,,km,manufacturer_claimed,India,2025,CHG-053,"8 years or 125,000 km; replaced if health <70%"
+battery_warranty_soh_threshold,Ola S1 top-up warranty,70,,,% SoH,manufacturer_claimed,India,2025,CHG-053,
+vehicle_warranty_km,Mahindra Treo Zor,80000,,,km,manufacturer_claimed,India,,CHG-037,"3 years or 80,000 km"
+vehicle_warranty_km,Piaggio Ape E-Xtra FX Max,200000,,,km,manufacturer_claimed,India,2023,CHG-038,"5 years or 2,00,000 km 'super warranty'"
+usable_energy_share,TVS iQube pack,88,,,% of installed,manufacturer_claimed,India,2026,CHG-035,1590/1810 Wh; usable buffer relevant to degradation modelling

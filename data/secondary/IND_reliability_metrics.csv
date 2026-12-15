@@ -1,0 +1,21 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+on_time_within_promise,Blinkit,70,,,% of orders within 15 min (lower bound),news_reported,India,undated,IND-060,"Company FAQ, undated"
+avg_rider_speed,Blinkit fleet,18,,,km/h,news_reported,India,undated,IND-060,FAQ; avg distance ~2 km
+avg_distance_per_order,Blinkit,2.03,,,km,news_reported,India,2025,IND-015,ESG factsheet
+avg_driving_time_per_order,Blinkit,8,,,min (approx),news_reported,India,2025,IND-015,Implied ~16 km/h; no countdown shown to riders
+p50_delivery_time,Instamart pan-India,12.5,,,min,news_reported,India,2026-07,IND-019,12.8 in Mar-26; goal 11-12 by Dec-26
+p50_delivery_time,Instamart Bengaluru,11.3,,,min,news_reported,Bengaluru,2026-07,IND-019,12.9 in Mar-26
+p50_delivery_time,Instamart Hyderabad,12.5,,,min,news_reported,Hyderabad,2026-07,IND-019,13.0 in Mar-26
+in_stock_availability,Instamart,90,,,%,news_reported,India,2026-07,IND-019,86% Apr-26; target 93-95% Dec-26
+avg_delivery_time,Instamart,13,,,min (approx),news_reported,India,FY2026,IND-020,FY25 report said ~12.5 min
+avg_food_delivery_time,India industry average,43,,,min (approx),news_reported,India,2025-12,IND-061,Redseer via Business Today via ClickPost (tertiary); Swiggy ~30 min early 2025
+bicycle_substitution_delivery_time_increase,Kolkata hyperlocal food (simulation),3.9,2.93,4.88,min per delivery,modelled_estimate,Kolkata,2025,IND-073,Emissions -3.5 to -17.6%; central midpoint (our arithmetic)
+charging_swap_time_lost,Bengaluru EV riders,38,,,min/day,survey_derived,Bengaluru,2026,IND-072,Duplicate of rider file for reliability modelling
+charging_time_reduces_deliveries,Delhi-NCR EV riders,77,,,% reporting fewer deliveries,survey_derived,Delhi NCR,2026,IND-045,
+battery_swap_duration,Battery Smart network,2,,,"min (upper bound, claimed)",news_reported,India,2025,IND-039,"Company claim 'under two minutes'; rider quote 3-4 min at Yulu station (Outlook Business, not registered)"
+charger_utilisation,Indian EV charging stations,30,,,% utilisation (approx),assumed_in_source,India,2025,IND-044,Based on stakeholder inputs
+service_turnaround_claim,Zypp service hubs,60,,,min to resolve vehicle problem (upper bound),news_reported,India,2026,IND-035,Operator claim; no uptime % disclosed
+ev_fire_accidents_recorded,eDAR (all EVs),26,,,incidents 2023-2025,official_statistic,India,2023-2025,IND-064,"8 (2023), 9 (2024), 9 (2025); 23,865 EV road accidents; road-accident fires only"
+ev_road_accidents_recorded,eDAR (all EVs),10454,,,accidents,official_statistic,India,2025,IND-064,"5,594 (2023), 7,817 (2024)"
+e2w_recalls_2022,Okinawa,3215,,,vehicles,news_reported,India,2022,IND-067,"Pure EV ~2,000; Ola 1,441; ~7,000 total per IND-068"
+consumers_unconvinced_safety,"LocalCircles respondents (>11,000)",32,,,%,survey_derived,India,2022-08,IND-068,17% in March 2022

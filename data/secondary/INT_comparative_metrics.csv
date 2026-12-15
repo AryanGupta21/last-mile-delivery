@@ -1,0 +1,128 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+delivery_rider_daily_distance,food-delivery riders on e-bikes (one station),65.4,40,90,km/day,experimentally_measured,China (Changsha),2022-2023,INT-016,"GPS 1 Hz, ~46 riders, winter; low/high = range where most riders fall; 85th percentile 99.3 km/day"
+delivery_rider_daily_distance_p85,food-delivery riders on e-bikes (one station),99.3,,,km/day,experimentally_measured,China (Changsha),2022-2023,INT-016,85th percentile
+delivery_rider_working_radius,food-delivery riders on e-bikes,2.39,,,km,experimentally_measured,China (Changsha),2022-2023,INT-016,mean distance of furthest daily point from station; mean of all points 1.08 km
+delivery_rider_daily_distance,Meituan rider (interview),100,,,km/day,news_reported,China,2024,INT-004,'at least 100 km/day' per one rider; also says 40-km-range e-bike needs ~8 h charge and winter range lasts ~3 h
+delivery_rider_daily_distance,Shansong courier (interview),100,,,km/day,news_reported,China (Suzhou),2025,INT-069,"'8 h/day, over 100 km', swaps >=2 times/day"
+rider_orders_per_day,Beijing delivery rider (interview),45,,,orders/day,news_reported,China (Beijing),2023,INT-014,"2023 average; ~8 RMB per order; monthly ~8,500 RMB"
+rider_orders_per_day,Beijing delivery rider (interview),32.5,30,35,orders/day,news_reported,China (Beijing),2024,INT-014,2024: 30-35 orders/day at ~7 RMB/order; crowdsourced ~4 RMB/order
+extra_orders_per_day_from_swapping,Hangzhou rider (interview),15,,,orders/day,news_reported,China (Hangzhou),2024,INT-005,"claimed extra orders vs charging, at ~5 RMB/order"
+swap_invalid_mileage_reduction,eBaaS operator riders,6.2,,,km/rider/day,modelled_estimate,China,2022,INT-017,"vs modelled no-swap counterfactual; sample of 50,000/day from ~260,000 riders"
+swap_order_volume_uplift,eBaaS operator riders,20,,,%,modelled_estimate,China,2022,INT-017,>20% average daily orders per rider
+transport_emissions_per_order,urban takeaway delivery (fleet mix),0.057,,,kgCO2e/order,modelled_estimate,China (56 cities),2019,INT-018,transport only; 13.07 billion deliveries in 2019
+platform_active_riders_monthly,Meituan,3360000,,,riders,manufacturer_claimed,China,2024,INT-012,monthly average riders with orders (company-reported)
+platform_riders_with_income_annual,Meituan,7450000,,,riders,manufacturer_claimed,China,2023,INT-066,riders who earned income on platform in 2023
+platform_active_riders,Ele.me,4000000,,,riders,news_reported,China,2024,INT-014,>4 million active riders; national total >10 million riders
+rider_monthly_income,Meituan high-frequency riders,,6650,9344,RMB/month,manufacturer_claimed,China,2024,INT-012,
+platform_swap_subsidy_cumulative,Meituan,50000000,,,RMB,manufacturer_claimed,China,2024,INT-012,>RMB 50 million swap discounts; >100 swap firms; >150 cities
+platform_swap_subsidy_cumulative,Meituan,100000000,,,RMB,manufacturer_claimed,China,2025,INT-013,">RMB 100 million by end-2025; >200 cities; conflicts with Xinhua Dec-2025 '>10 million RMB invested, saved riders >40 million' (INT-068) - different definitions"
+ebike_rental_price,Meituan swap-model e-bike rental,199,,,RMB/month,news_reported,China (Zhejiang),2024,INT-005,'from 199 RMB/month'
+swap_subscription_price,Xiaoha swap (unlimited 30 days),299,,,RMB/month,news_reported,China,2024,INT-004,also 33 days 319; 90 days 839 (+12 days)
+swap_subscription_price,Zheli / China Tower swap (monthly),360,,,RMB/month,news_reported,China,2024,INT-004,reported as ~12 RMB/day; 360 = 12 x 30 conversion by us
+swap_subscription_price,Hangzhou rider unlimited plan,270,,,RMB/month,news_reported,China (Hangzhou),2024,INT-005,rider says 3-4 battery swaps/day covering 40-50 km (ambiguous per battery or total)
+swap_subscription_price,brands in Jinan (monthly packages),,229,329,RMB/month,news_reported,China (Jinan),2024,INT-006,China Tower 60V30Ah 299 RMB/30 days special
+swap_subscription_price,China Tower (2021),299,,,RMB/month,news_reported,China (Beijing),2021,INT-070,unlimited; rider swapping 2x/day
+swap_subscription_price,Xiaofeixia (Suzhou),260,,,RMB/month,news_reported,China (Suzhou),2025,INT-069,first month 190; friend/internal price elsewhere as low as 88 RMB/month (Xingyou)
+swap_subscription_price,market average,300,,,RMB/month,news_reported,China,2026,INT-015,~300 RMB/month; secondary aggregator
+swap_price_per_swap,China Tower 15-swap card,6.6,,,RMB/swap,news_reported,China (Jinan),2024,INT-006,99 RMB for 15 swaps in 30 days
+swap_price_per_swap,Jinan market,,3,6,RMB/swap,news_reported,China (Jinan),2024,INT-006,Daxiang 4.5 RMB pro-rated by SOC used
+swap_price_per_swap,Xiaoha 30-swap card,7,,,RMB/swap,news_reported,China,2024,INT-004,209 RMB / 30 swaps
+swap_battery_deposit,China Tower (battery rental),500,,,RMB,news_reported,China (Jinan),2024,INT-006,600 RMB for vehicle rental deposit
+swap_time,Zhizu cabinet,10,,,s,manufacturer_claimed,China,2025,INT-001,QR-code self-service swap
+swap_time,China cabinets (rider reports),60,,,s,news_reported,China,2024,INT-005,'under 1 minute'
+swap_cabinet_hardware_cost,generic e-bike swap cabinet,40000,,,RMB/cabinet,news_reported,China,2024,INT-004,"operator interview; annual electricity+site ~25,000 RMB; O&M ~1,000 RMB/yr; first-year >=66,000 RMB"
+swap_battery_cost,generic e-bike swap battery,2500,,,RMB/battery,news_reported,China,2024,INT-004,battery fleet renewed ~every 2 years
+swap_cabinet_selling_price,Zhizu cabinet sold to partners,8974,,,RMB/cabinet,manufacturer_claimed,China,2025,INT-001,"ASP 14,378 in 2024 (17 units)"
+swap_battery_selling_price,Zhizu Li-ion battery sold to partners,1951,,,RMB/battery,manufacturer_claimed,China,2025,INT-001,
+swap_cabinet_host_commission,cabinet host shop (Suzhou),1000,,,RMB/brand/year,news_reported,China (Suzhou),2025,INT-069,"'over 1,000 RMB per brand per year' plus referral fees"
+swap_battery_range_per_swap,China Tower LFP battery,40,,,km/battery,manufacturer_claimed,China,,INT-067,"'>40 km'; >2,000 cycles"
+swap_battery_range_per_swap,Zhizu 30Ah battery (rider),,30,40,km/battery,news_reported,China (Suzhou),2025,INT-069,rider reports 5-6 trips per battery
+swap_cabinets,Zhizu (self-operated + partner),22395,,,cabinets,manufacturer_claimed,China,2025,INT-001,"21,024 (2023); 22,435 (2024)"
+swap_batteries_in_network,Zhizu,416180,,,batteries,manufacturer_claimed,China,2025,INT-001,
+swap_active_users_annual,Zhizu,2015854,,,users,manufacturer_claimed,China,2025,INT-001,"943,280 (2023); 1,344,397 (2024)"
+swap_cumulative_swaps,Zhizu,646035255,,,swaps,manufacturer_claimed,China,2025,INT-001,cumulative >22.1 billion km => ~34 km per swap (our division)
+swap_cabinets,China Tower,77000,,,cabinets,manufacturer_claimed,China,2024,INT-002,"56,000 sites, 346 cities, 3.4 million batteries cumulatively deployed (end-2024)"
+swap_sites,China Tower,60000,,,sites,manufacturer_claimed,China,2023,INT-003,">60,000 sites; >300 cities; >1 million users"
+swap_daily_swaps,China Tower,2000000,,,swaps/day,manufacturer_claimed,China,2023,INT-003,">2 million/day; cumulative >1.1 billion swaps, >70 billion km"
+swap_daily_swaps,China Tower,1200000,,,swaps/day,news_reported,China,2021,INT-070,"2021 baseline; 260 cities, >40,000 sites"
+swap_market_share,China Tower,50,,,%,manufacturer_claimed,China,2023,INT-003,"self-claimed '>50%'; conflicts with 23.5% (2024, Zhiyan via INT-015)"
+swap_market_share,China Tower,23.5,,,%,news_reported,China,2024,INT-015,Zhiyan Consulting via Huxiu; definitional base unknown
+swap_monthly_subscribers,China e-2W swap market,4002000,,,subscribers,news_reported,China,2025,INT-015,"73.6% are delivery riders; market 14.72 bn RMB (2025), 97.9% subscription revenue; renewal >80%/month"
+swap_market_delivery_rider_share,China e-2W swap market,73.6,,,%,news_reported,China,2025,INT-015,
+ebike_stock,China,380000000,,,vehicles,official_statistic,China,2025,INT-010,"3.8 亿 = 380 million e-bikes in use (all users, not only delivery); 8.465 million traded in under H1-2025 trade-in"
+ebike_fires_annual,China,18000,,,fires/year,official_statistic,China,2021,INT-011,NFRA figure restated by Jiemian
+ebike_fires_annual,China,25000,,,fires/year,official_statistic,China,2023,INT-011,
+ebike_fires_period,China (May-Dec 2024),9175,,,fires,official_statistic,China,2024,INT-009,-46% y/y; 6 deaths
+ebike_fires_period,China (H1 2025),7048,,,fires,official_statistic,China,2025,INT-010,-44.7% y/y
+ebike_fire_rate,China,2,,,fires per million e-bikes per month,official_statistic,China,2025,INT-009,down from 5.6 before the 2024 campaign
+residential_ebike_charging_ports,China,39000000,,,ports,official_statistic,China,2025,INT-010,~20% of target configuration vs ~30% goal; 36.1 million reported Apr-2025 (INT-009)
+ebike_max_mass_lead_acid,GB 17761-2024,63,,,kg,official_statistic,China,2025,INT-008,"raised from 55 kg; plastic <=5.5% of mass; BeiDou + monitoring mandatory for commercial use; production 2025-09-01, sales 2025-12-01"
+swap_cabinet_target,Shanghai,20000,,,cabinets,news_reported,China (Shanghai),2025,INT-006,"capacity for >300,000 delivery/express e-bikes"
+swap_cabinet_target,Shenzhen,50000,,,cabinets,news_reported,China (Shenzhen),2027,INT-006,"500,000 slots within 3 years; e-bike stock:slot ratio 10:1"
+swap_ebike_target,Zhejiang delivery sector,20000,,,e-bikes,news_reported,China (Zhejiang),2024,INT-005,new swap-model delivery e-bikes by end-2024; cover 90% of dedicated riders
+swap_subscribers,Gogoro Network,665000,,,subscribers,manufacturer_claimed,Taiwan,2025,INT-023,"670,000 at Q1-2026"
+swap_locations,Gogoro Network,2700,,,locations,manufacturer_claimed,Taiwan,2025,INT-022,">2.7 thousand GoStation locations; 12,000 stations at 2,500 locations (Dec 2023, INT-025)"
+swap_batteries_in_network,Gogoro Network,1300000,,,batteries,manufacturer_claimed,Taiwan,2025,INT-022,1.4 million per Mar-2026 release (INT-024)
+swap_daily_swaps,Gogoro Network,370000,,,swaps/day,manufacturer_claimed,Taiwan,2026,INT-024,"conflicts with '>400,000 daily' (Dec 2023, INT-025) and '250,000/day' (undated about page)"
+swap_daily_swaps,Gogoro Network,400000,,,swaps/day,manufacturer_claimed,Taiwan,2023,INT-025,
+swap_cumulative_swaps,Gogoro Network,800000000,,,swaps,manufacturer_claimed,Taiwan,2025,INT-022,14.7 billion km cumulative => ~18 km per swap (our division)
+swap_time,Gogoro GoStation,6,,,s,manufacturer_claimed,Taiwan; India,,INT-031,vs tethered charging 'up to 30 minutes'
+swap_subscription_price,Gogoro single-battery plan,488,,,NTD/month,news_reported,Taiwan,2026,INT-028,unlimited swaps in 14 off-peak hours; per-energy billing otherwise; dual-battery NT$888
+swap_subscription_price,Gogoro Uber Eats delivery plan,969,,,NTD/month,manufacturer_claimed,Taiwan,2023,INT-026,"24-month contract; includes NT$5,000/month usage credit ~2,600 km"
+delivery_ev_trip_share,Uber Eats Taiwan,20,,,% of trips,manufacturer_claimed,Taiwan,2023,INT-025,target 40% by end-2025; outcome not found
+delivery_swap_user_share,Taiwan motorcycle logistics/delivery,26,,,%,manufacturer_claimed,Taiwan,2023,INT-026,Gogoro internal data to 2023-11-30; Taipei Times words it as 26% of delivery riders of e-scooters
+delivery_rider_distance_multiple,Taiwan delivery vs consumer riders,6,,,x,manufacturer_claimed,Taiwan,2023,INT-025,'more than six-times the distance'
+scooter_market_sales,Taiwan,708392,,,units,manufacturer_claimed,Taiwan,2025,INT-027,"management citing registrations; electric 49,228 (=6.9% our division)"
+e2w_sales,Taiwan,49228,,,units,manufacturer_claimed,Taiwan,2025,INT-027,"Gogoro+PBGN 68% of e2W; Marqstats estimates ~55,000 (~8%) (INT-073)"
+swap_stations,Gogoro India,20,,,stations,news_reported,India (Delhi; Mumbai),2024,INT-029,plan had been 120 by mid-2024
+pilot_batteries,Gogoro-Zypp pilot,340,,,batteries,manufacturer_claimed,India (Delhi),,INT-031,"5 logistics partner brands; 1,483 km2 coverage"
+impairment_india,Gogoro,5.8,,,USD million,manufacturer_claimed,India,2025,INT-023,non-cash impairment mainly unrealisable GST credit in India + 1.4 M exit costs
+courier_daily_distance,motorcycle couriers,,60,80,km/day,assumed_in_source,Indonesia,2025,INT-032,secondary compilation
+rider_daily_distance,"ride-hailing rider, 3 kWh e-moto",121,,,km/day,experimentally_measured,Indonesia,2021-2022,INT-045,n=1; +39% vs ICE baseline; 1.5 kWh pack only 48 km/day
+e2w_energy_cost_per_km,ride-hailing e-moto,31,,,IDR/km,experimentally_measured,Indonesia,2021-2022,INT-045,-89% vs ICE
+rider_net_income_change,ride-hailing rider with 3 kWh e-moto,68,,,%,experimentally_measured,Indonesia,2021-2022,INT-045,"net personal income IDR 223,888/day"
+platform_e2w_fleet,GrabElectric Indonesia,10000,,,vehicles,manufacturer_claimed,Indonesia,2024,INT-034,"covering 3% of platform distance (INT-032); >1,200 swap stations in 8 cities with SWAP Energi/KYMCO"
+platform_ev_fleet,Grab partners Indonesia,28000,,,vehicles,news_reported,Indonesia,2026,INT-035,"June 2026; ~14,000 a year earlier; government hopes 42,000 by end-2026; 450 M km cumulative (175 M km in 2025)"
+platform_ev_rentals,Gojek (Electrum),11500,,,vehicles,news_reported,Indonesia,2025,INT-035,"6,500 (2024), 2,000 (2023); GGGI reports 5,000 deployed Aug-Dec 2024 (INT-034)"
+swap_stations_national,Indonesia SPBKLU,1882,,,stations,official_statistic,Indonesia,2024,INT-034,"July 2024 (PLN 989, private 893); targets: 14,000 (2025) & 52,000 (2030) per GGGI; 10,000 (2025) & 15,625 (2030) per ASEAN table; 67,000 by 2030 per MEMR decree amendment"
+e2w_conversion_subsidy,Indonesia ICE-to-electric conversion,10000000,,,IDR/vehicle,official_statistic,Indonesia,2024,INT-034,raised from IDR 7 million (Feb 2024)
+e2w_target_2030,Indonesia,13000000,,,e-motorcycles,official_statistic,Indonesia,2030,INT-032,per Perpres 55/2019 as cited; MEMR Decree 85.K/2025 projects 2.9-3.8 million BEV motorcycles stock in 2030 (ICCT 2026) - conflict
+platform_ev_fleet,Grab Thailand drivers and riders,30000,,,vehicles,manufacturer_claimed,Thailand,2026,INT-036,April 2026
+e2w_rental_price,SLEEK EV via Grab (delivery riders),125,,,THB/day,manufacturer_claimed,Thailand,2026,INT-036,'from THB 125/day'
+e2w_share_new_registrations,Thailand,1.3,,,%,official_statistic,Thailand,2025,INT-037,"23,971 units; target 20% by 2025 under EV board; 555 public swap stations"
+e2w_sales,VinFast,406453,,,units,manufacturer_claimed,Vietnam,2025,INT-041,+473% y/y
+swap_cabinets,V-Green (VinFast),45000,,,cabinets,news_reported,Vietnam,2026,INT-028,"Sep 2026; 4,500 in Jan 2026; target 150,000; FiinGroup Dec 2026 reports ~80,000 (INT-039)"
+swap_cabinets,"V-Green (VinFast, attribution inferred)",80000,,,cabinets,news_reported,Vietnam,2026,INT-039,"brand name rendered as logo; context matches V-Green; target 150,000 cabinets by end-2026 across 34 provinces"
+swap_battery_capacity,VinFast swap battery,1.5,,,kWh,manufacturer_claimed,Vietnam,2025,INT-040,85 km range per charge
+swap_price_per_swap,VinFast/V-Green,9000,,,VND/swap,manufacturer_claimed,Vietnam,2025,INT-040,"battery rental VND 200,000/month per unit"
+swap_price_per_swap,Selex Motors,8000,,,VND/swap,manufacturer_claimed,Vietnam,2025,INT-040,">523,000 swaps cumulative by Aug-2025; ~100-120 stations"
+swap_cabinet_target,Ho Chi Minh City,20000,,,cabinets,news_reported,Vietnam (HCMC),2026,INT-028,by end-2026
+pilot_distance,Grab-Selex Hanoi delivery pilot,30000,,,km,manufacturer_claimed,Vietnam (Hanoi),2022,INT-032,3.4 tCO2e avoided
+swap_cabinets_city,Hanoi,1650,,,cabinets,news_reported,Vietnam (Hanoi),2026,INT-042,"in operation or being connected, Aug 2026; V-Green-EVNHANOI plan 7,000-10,000"
+pilot_total_distance,Bangkok swap-based e-moto taxis (50),759354,,,km,experimentally_measured,Thailand (Bangkok),2026,INT-047,"reported reduction 1,708.4 tCO2e looks inconsistent with this distance (see notes)"
+rider_daily_distance,Ampersand e-moto taxi,200,,,km/day,manufacturer_claimed,Rwanda (Kigali),2025,INT-050,3.7 swaps/day
+rider_daily_distance,Ampersand e-moto taxi,150,,,km/day,manufacturer_claimed,Kenya (Nairobi),2025,INT-050,2 swaps/day
+swaps_per_rider_per_day,Ampersand Kigali,3.7,,,swaps/day,manufacturer_claimed,Rwanda (Kigali),2025,INT-050,
+swap_battery_range_per_swap,Ampersand,,70,110,km/swap,manufacturer_claimed,Rwanda; Kenya,2025,INT-050,"battery life claim ~350,000 km"
+rider_energy_cost_daily,Ampersand e-moto vs petrol,2.7,,,USD/day,manufacturer_claimed,Rwanda; Kenya,2025,INT-050,petrol ~USD 5.50/day
+swap_daily_swaps,Ampersand network,18000,,,swaps/day,manufacturer_claimed,Rwanda; Kenya,2025,INT-050,"~5,800 e-motos; same article also gives 140,000 swaps/month - internal inconsistency"
+swap_daily_swaps,Spiro network,100000,,,swaps/day,manufacturer_claimed,Africa,2026,INT-051,">2,500 stations; +15% m/m claimed"
+swap_price_per_swap,Spiro Rwanda,2450,,,RWF/swap,news_reported,Rwanda,2026,INT-052,"up to 75 km per swap; petrol RWF 2,938/L for 35-40 km"
+swap_price_per_swap,Spiro Kenya,290,,,KES/swap,news_reported,Kenya,2025,INT-053,"riders report 200-450 KES/day energy vs 500-1,000 KES/day petrol"
+e2w_share_new_registrations,Kenya,7.1,,,%,official_statistic,Kenya,2024,INT-049,"4,862 of 68,804 new motorcycle registrations"
+e2w_share_new_sales,Rwanda (founder claim),85,,,%,manufacturer_claimed,Rwanda,2026,INT-054,Spiro founder; 40% of total motorcycle stock electric; earlier interview said 90% (INT-051)
+e2w_sales,Africa,70000,,,units,news_reported,Africa,2025,INT-054,"IEA Global EV Outlook 2026 as quoted by Mint; Uganda >30,000; Kenya >25,000"
+e2w_purchase_price,Kenyan-assembled e-motorcycle,2050,,,USD,assumed_in_source,Kenya,2024,INT-048,"vs USD 1,140 for 150 cc petrol (values via INT-049 summary)"
+annual_operating_cost,Kenyan e-motorcycle at 90 km/day,212,,,USD/year,modelled_estimate,Kenya,2024,INT-048,"petrol ~USD 1,950/year; 320 days/yr; 8-yr life"
+e2w_energy_consumption,Roam electric motorcycle,36,,,Wh/km,manufacturer_claimed,Kenya,2023,INT-071,0.036 kWh/km baseline; 2.9 kWh = 80 km; 5.8 kWh = 160 km
+delivery_clean_modal_share,iFood full-service orders,10,,,% of orders,manufacturer_claimed,Brazil,2025,INT-055,"FY2025: 45.1 M orders by bikes/e-bikes/e-motos; 83,000 couriers; target 50% by 2025 missed, reset to 50% by 2035; 2022 claim 22% incl. mechanical bikes"
+delivery_couriers_active,iFood,360000,,,couriers,manufacturer_claimed,Brazil,2025,INT-055,
+e2w_fleet,iFood e-motorcycles in daily use,850,,,vehicles,manufacturer_claimed,Brazil,2024,INT-055,"plus >3,500 e-bikes (Jun 2024 release); Voltz purchase programme paused after ~200 motos (INT-056)"
+e2w_rental_price,Vammo / Riba e-moto rental,240,,,BRL/week,news_reported,Brazil (São Paulo),2024,INT-057,unlimited swap plans
+cargo_bike_speed_ratio_vs_van,Pedal Me cargo bikes vs vans,1.61,,,x,experimentally_measured,UK (London),2021,INT-059,GPS-based comparison; ~6.8 vs 4 parcels/hour in central London
+cargo_bike_co2_reduction_vs_ev_van,cargo bike vs electric van,33,,,%,modelled_estimate,UK (London),2021,INT-059,Westminster summary; TfL cites same study as 96% fewer CO2/km vs e-van (INT-060) - conflict
+cargo_bike_co2_reduction_vs_ev_van,cargo bike vs electric van,96,,,%,modelled_estimate,UK (London),2024,INT-060,
+vehicle_co2_per_km,e-cargo bike,1.6,,,gCO2/km,modelled_estimate,UK (London),2023,INT-061,UK grid; diesel van 161.2; petrol van 144.9; e-van 37.1 g/km
+cargo_bike_cost_threshold_depot_distance,cargo bike vs van,3.2,,,km,assumed_in_source,Europe (via TfL),2024,INT-060,rounds <9.6 km and <10 parcels/stop
+cargo_bike_cost_threshold_depot_distance,EA cargo bike vs truck (10 parcels/stop),6,,,miles,modelled_estimate,USA (Seattle),2019,INT-063,<2 miles for observed route with 50 parcels/stop
+lca_co2_reduction_vs_diesel_van,e-cargo bike,250,,,gCO2eq/km,modelled_estimate,Italy (Padua),2022,INT-065,e-van 173 gCO2eq/km reduction

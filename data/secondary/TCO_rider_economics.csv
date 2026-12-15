@@ -1,0 +1,43 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+rider_gross_earnings_monthly,full-time delivery riders (>8 h/day),27814,,,INR/month,survey_derived,India,2024,TCO-020,"platform admin data; n subsample of 2,547"
+rider_expense_share,full-time delivery riders,32,,,% of gross,survey_derived,India,2024,TCO-020,mainly fuel and maintenance
+rider_net_earnings_monthly,full-time delivery riders,18761,,,INR/month,survey_derived,India,2024,TCO-020,
+rider_hours_weekly,full-time delivery riders (logged in),62,,,h/week,survey_derived,India,2024,TCO-020,only 23% of all riders work >8 h/day
+rider_net_earnings_hourly,full-time delivery riders,75.3,,,INR/h,survey_derived,India,2024,TCO-020,
+rider_gross_earnings_monthly,EV riders (full-time),32717,,,INR/month,survey_derived,India,2024,TCO-020,"motorbike riders 27,286; not causal"
+rider_expenses_monthly,EV riders (full-time),8347,,,INR/month,survey_derived,India,2024,TCO-020,"motorbike riders 9,316 (EV figure may include rental)"
+rider_net_earnings_monthly,EV riders (full-time),24370,,,INR/month,survey_derived,India,2024,TCO-020,"motorbike riders 18,167"
+rider_gross_earnings_monthly,"platform-stated full-time (10 h/day, 26 days)",26500,,,INR/month,news_reported,India,2026,TCO-040,"Zomato CEO statement; fuel+maintenance ~20%; net ~21,000"
+base_pay_per_order,food delivery (<= 5 km),,20,50,INR/order,news_reported,India,2026,TCO-040,plus INR 8-10/km beyond base distance
+payout_per_order_qcommerce,quick-commerce 1-2 km order,,12,25,INR/order,news_reported,India,2025,TCO-052,fell from INR 30-40 in 2024; 3-4 km up to INR 40; rain +INR 15
+earnings_per_trip,"Swiggy partner (one day, 31 Dec 2025)",38,,,INR/trip,news_reported,India,2025,TCO-039,INR 844 for 22 trips over 12h58m logged -> ~INR 65/h
+earnings_monthly,Zomato partner (Dec 2025),19756.94,,,INR/month,news_reported,India,2025,TCO-039,345 orders; 124h55m active; ~INR 158/h active (source); implied ~INR 57/order (our arithmetic)
+ev_running_cost_weekly,Swiggy rider on e-bike (self-reported),2000,,,INR/week,news_reported,India,2026,TCO-039,described as e-bike maintenance; likely rental - ambiguous
+earnings_per_delivery,Bengaluru delivery workers (modal bin),,21,25,INR/delivery,survey_derived,Bengaluru,2023,TCO-022,54.5% of Bengaluru respondents; fieldwork Apr 2022-Apr 2023
+net_earnings_daily,Bengaluru delivery workers (modal bin),,201,400,INR/day,survey_derived,Bengaluru,2023,TCO-022,48.4% of Bengaluru respondents; after fuel/food
+fuel_spend_daily,delivery workers 8 cities (modal bin),,201,400,INR/day,survey_derived,India,2023,TCO-022,57.75% of respondents
+vehicle_ownership_share,delivery workers 8 cities,80.6,,,% own vehicle,survey_derived,India,2023,TCO-022,14.4% rent daily/weekly/monthly
+working_hours_daily_share_10_12h,delivery workers 8 cities,55.1,,,% of respondents,survey_derived,India,2023,TCO-022,12-14 h: 19.8%
+working_hours_daily_share,Bengaluru food-delivery riders: 4-6 h / 6-8 h / >8 h,41.1,,,% working 4-6 h,survey_derived,Bengaluru,2025,TCO-059,6-8 h 34.6%; >8 h 15.9%; n=107 convenience sample (low reliability)
+earnings_per_order,Swiggy worker testimony (Thiruvananthapuram),25,,,INR/order,survey_derived,Kerala,2024,TCO-021,"unchanged 6 years while petrol rose INR 56 -> 108/L; gross INR 1,000/day -> INR 650 after fuel (35% fuel share)"
+rider_wage_assumed,last-mile delivery rider (opportunity cost),44,,,INR/h,assumed_in_source,Delhi,2021,TCO-010,INR 533/day for 12 h
+rider_income_assumed,delivery partner,30000,,,INR/month,assumed_in_source,India,2024,TCO-015,
+daily_distance_assumed,last-mile delivery 2W,115,,,km/day,assumed_in_source,Delhi,2021,TCO-010,317 days/yr; 12 h/day
+daily_distance_assumed,urban last-mile delivery 2W,,80,125,km/day,assumed_in_source,India,2024,TCO-015,280 days/yr
+daily_distance_observed,e-2W delivery pilot fleets,100,,,km/day,survey_derived,Delhi,2022,TCO-016,average reported utilisation
+daily_distance_claimed,petrol scooter delivery rider (rental-company claim),,80,100,km/day,news_reported,India,2026,TCO-041,fuel >INR 450/day claimed
+rider_daily_earnings,delivery riders (rental-company claim),,1000,1500,INR/day,news_reported,India,2026,TCO-041,Zypp CEO
+ev_rental_daily,Zypp e-scooter (rental-company claim),,200,250,INR/day,news_reported,India,2026,TCO-041,maintenance and swapping included
+ev_rental_daily,Zypp e-scooter (starting price),180,,,INR/day,manufacturer_claimed,India,2026,TCO-044,"unlimited swapping, insurance up to INR 2 lakh; 7,947 active riders in Bengaluru"
+ev_rental_daily,Bounce e-scooter (longer rentals),,230,250,INR/day,news_reported,Bengaluru,2025,TCO-042,"short durations ~INR 285/day; 2,300 of 3,000 scooters in Bengaluru"
+ev_rental_monthly,Bounce Daily (starting price),7499,,,INR/month,manufacturer_claimed,India,2026,TCO-043,"deposit from INR 1,000; km allowance varies; excess INR 1.30-1.50/km"
+ev_rental_weekly,Bounce Daily (starting price),1749,,,INR/week,manufacturer_claimed,India,2026,TCO-043,
+ev_rental_weekly,"Yulu DeX (starting plan, 350 km)",1059,,,INR/week,news_reported,Bengaluru,2025,TCO-038,"2-day plan INR 549 for 200 km; typical weekly outgo INR 2,000-2,500"
+ev_rental_weekly_typical,Yulu DeX riders,,2000,2500,INR/week,news_reported,Bengaluru,2025,TCO-038,based on average usage (company)
+rider_monthly_cost_rental_vs_petrol,Yulu rental vs petrol scooter fuel (single rider),9000,,,INR/month (Yulu incl. maintenance),news_reported,Bengaluru,2025,TCO-038,"rider estimated petrol fuel INR 16,000/month; target 36 deliveries -> up to INR 1,500/day; DeX capped 25 km/h"
+rider_weekly_earnings,Zepto rider (single self-report),21000,,,INR/week,news_reported,Bengaluru,2025,TCO-053,"387 orders; 12 h/day; petrol INR 300/day; orders mostly <2 km, max 3 km; low reliability"
+ev_lease_market_rate,e-2W lease (rural pilot),5760,,,INR/month,survey_derived,Telangana (rural),2025,TCO-019,"drivers accepted INR 1,500/month; most opted out at market rate"
+ev_switchers_leasing_share,Delhi-NCR delivery workers who moved petrol->EV,61,,,%,survey_derived,Delhi-NCR,2026,TCO-047,"DCC survey n=3,755"
+ev_charging_time_reduces_deliveries,Delhi-NCR EV delivery workers,77,,,% reporting,survey_derived,Delhi-NCR,2026,TCO-047,about one-third say route charging insufficient; 22% no charging access
+petrol_users_not_considered_ev,Delhi-NCR petrol 2W delivery workers,80,,,%,survey_derived,Delhi-NCR,2026,TCO-047,battery concerns 26%; upfront cost 22%; charging 12%
+gig_gross_daily_earnings_share,"Tamil Nadu 2W gig workers earning INR 400-1,000/day",69,,,% of respondents,survey_derived,Tamil Nadu,2025,TCO-061,n=145 2W users; gross

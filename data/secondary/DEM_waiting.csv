@@ -1,0 +1,4 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+wait_for_new_order,Active food delivery workers,22.3,,,min,survey_derived,India,2022,MKT-018,PDF p.68 §5.3.5 after completion. Tier means appear inconsistent with pooled result.
+daily_waiting,Food and grocery delivery workers,3.5,,,h/day,survey_derived,Bengaluru,2022,BLR-053,"A3.6 diaries. Included in working duration, no attribution solely to chargers."
+daily_breaks,Food and grocery delivery workers,1.1,,,h/day,survey_derived,Bengaluru,2022,BLR-053,A3.6 food and snack breaks. Do not add to shift without checking overlap.

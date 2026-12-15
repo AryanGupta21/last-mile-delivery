@@ -1,0 +1,34 @@
+gap_id,parameter,unit,respondent_or_source,reference_period,conditioning_and_required_measurement,experiments,evidence_anchor
+G01,active_distance,km,rider,last shift,odometer start and end with loaded and empty distance by zone,E2 E9,IND-072
+G02,availability,min,rider,last shift,online intervals and breaks with app overlap and hours actually paid,E1 E6,BLR-053
+G03,shift_outcomes,orders,rider,last shift,offers accepted rejected completed cancelled late and batched by segment,E1 E6,DEM-006
+G04,arrival_rate,orders/hour,operator,representative weeks,placement timestamps including rejects by coarse zone and weekday,E6 E10,DEM-002
+G05,service_intervals,min,operator,last observed jobs,ready arrival handover parking gate and failed attempt events,E6,DEM-001
+G06,delivery_radius,km,operator,by depot,service polygon and road detour ratio with dispatch rule,E6 E9,BLR-035
+G07,promise_and_lateness,min,customer,last order,promised window and actual arrival with substitutions or refunds,E6,IND-060
+G08,green_premium,INR/order,customer,last order,observed fee basket and willingness at varied delays including zero,E1 E10,IND-055
+G09,vehicle_class,category,rider,current,model variant registration year ownership lease and fuel type,E1 E10,MKT-085
+G10,payload,kg,operator,per tour,actual peak weight and volume with returns and legal limits,E4 E10,MKT-085
+G11,usable_capacity,kWh,operator and BMS,pack cohort,available capacity at departure and minimum safe reserve with chemistry,E4 E8,CHG-060
+G12,energy_at_wall,Wh/km,meter and rider,matched shifts,wall kWh distance and net charge change with grade load weather,E4 E7 E9,SIM-019
+G13,petrol_efficiency,km/L,rider and fuel slips,full tank interval,litres and distance by load and blend,E2 E7,TCO-009
+G14,charge_curve,kW,operator telemetry,each session,AC and DC power by charge state temperature and pack type,E3 E4,ORS-007
+G15,charging_efficiency,fraction,paired meters,each session,stored energy divided by wall energy with standby separated,E3 E7,CHG-077
+G16,site_capacity,ports,operator and observation,by site and hour,compatible ports open hours uptime shared load and external traffic,E3,CHG-049
+G17,energy_stop_delay,min,rider,last energy stop,detour queue connection service and exit including abandonment,E3 E5,IND-072
+G18,swap_inventory,packs,operator,by site and hour,ready depleted charging quarantined and failed swaps by pack,E5,SIM-015
+G19,swap_contract,INR/month,rider and operator,current,tier allowance energy overage taxes deposit and ownership,E2 E5,CHG-019
+G20,paid_energy_price,INR/kWh,rider and operator,last bill,location metered kWh total paid fixed and service components,E7,TCO-027
+G21,paid_fuel_price,INR/L,rider,last receipt,date grade blend and location,E7,TCO-029
+G22,purchase_net,INR,rider and operator,purchase invoice,on road price and subsidy already received or pending,E2,POL-001
+G23,financing,INR/month,owner,current,down payment principal APR term fees instalment and balance,E2,TCO-010
+G24,rent_and_maintenance,INR/month,rider,last month,lease inclusions service parts insurance and downtime days,E2 E8,IND-072
+G25,pack_replacement,INR,operator,service history,age km remaining health warranty payer and downtime,E8,SIM-001
+G26,residual_value,INR,operator,disposal,observed sale after age and km with pack ownership,E2 E8,TCO-009
+G27,rider_payout,INR,rider,last settlement,gross incentives tips penalties platform fees and reimbursed costs,E2 E10,IND-072
+G28,fleet_mix,vehicles,operator,last month,active and spare by class km orders and operating days,E1 E10,IND-001
+G29,travel_time,min,operator and trace,route legs,mode time zone weather and stop excluded travel distance,E9,BLR-001
+G30,grid_boundary,gCO2/kWh,CEA and utility,matched year,generation mix and grid delivery losses by boundary,E7 E10,CHG-002
+G31,life_cycle_inventory,kgCO2e/pack,OEM and LCA,cohort,chemistry manufacturing replacement allocation and end of life,E8 E10,CHG-041
+G32,adoption_barrier,category,rider,current,access to parking finance insurance charging and safety concerns by ownership,E1,IND-072
+G33,breakdown_delay,min,operator,by vehicle month,incidents recovery repair and reassignment times,E3 E10,TCO-010

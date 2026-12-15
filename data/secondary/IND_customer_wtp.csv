@@ -1,0 +1,11 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+willing_pay_more_sustainable_delivery,Indian online consumers (YouGov panel),50,,,%,survey_derived,India,2024,IND-055,All 17 markets: 28%; UK 23%
+willing_pay_more_sustainable_delivery,All YouGov markets,28,,,%,survey_derived,Global,2024,IND-055,51% not willing
+expect_companies_follow_state_ev_timelines,"Consumers 6 cities incl. Bengaluru (n=9,048)",42,,,%,survey_derived,India,2022,IND-054,38% want companies to lease/buy EVs for workers; 31% incentives; 90% believe transition influences others
+willing_wait_longer_sustainable,European online shoppers,58,,,%,survey_derived,Europe,2022,IND-056,DHL survey; 53% want greener retailers
+willing_pay_1_2_usd_sustainable,US consumers,35,,,% (lower bound),survey_derived,United States,2024-2025,IND-057,>55% among 18-34; >50% urban
+choose_faster_over_greener,"European online shoppers (n=8,000)",65.57,,,%,survey_derived,Europe,2026,IND-058,64.62% would choose green only if no extra cost; CO2-neutral option chosen by 3.91%
+accept_longer_delivery_for_sustainability,India convenience sample (n=76),55.3,,,% agree,survey_derived,India,2026,IND-059,Student thesis; 26.3% willing to pay extra for speed
+wtp_per_kg_co2,Norwegian female online shoppers,21,12,30,NOK per kg CO2,survey_derived,Norway,2021,IND-079,Choice experiment; central = midpoint (our arithmetic); ~20 NOK base group
+willing_pay_extra_green_delivery,Spanish/European/American respondents,70.25,,,%,survey_derived,Spain; Europe; Americas,2023,IND-080,Most chose EUR 1-2 (31.05%) or <EUR 1 (26.61%)
+wtp_offset_delivery_emissions,Young consumers accepting 4-day delay,0.20,,,EUR per delivery,survey_derived,Italy; Norway,2025,IND-081,vs EUR 0.02 for those accepting no delay

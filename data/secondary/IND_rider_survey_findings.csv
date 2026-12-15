@@ -1,0 +1,61 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+intent_to_switch_ev,"Flipkart Wishmasters (n>6,000)",46,45,46,% willing to adopt EV,survey_derived,India,2025-2026,IND-010,"'Last-Mile Leap' whitepaper; CNBC quotes 'nearly 46%', BW quotes 'almost 45%'"
+barrier_upfront_affordability,"Flipkart Wishmasters (n>6,000)",26.6,,,% citing as top barrier,survey_derived,India,2026,IND-011,Single most cited barrier
+typical_daily_route_length,Flipkart Wishmasters,60,40,80,km/day,survey_derived,India,2026,IND-011,Central = midpoint of quoted 40-80 km (our arithmetic)
+ev_motivation_cost_savings,"Flipkart EV riders (subset of n>9,400)",59,,,% citing cost savings,survey_derived,India,2026,IND-008,
+ice_riders_want_financing_support,"Flipkart ICE riders (subset of n>9,400)",55,,,% saying EMI/down-payment help would encourage switch,survey_derived,India,2026,IND-008,
+switch_intent_ratio_tried_vs_not,"Flipkart Wishmasters (n>9,400)",4,,,x higher intent among those who tried EV,survey_derived,India,2026,IND-008,'nearly four times'
+petrol_users_not_considered_switch,"DCC Delhi-NCR survey (n=3,755)",80,,,% of petrol 2W users,survey_derived,Delhi NCR,2026,IND-045,'nearly 80 per cent'
+barrier_battery_concerns,"DCC Delhi-NCR survey (n=3,755)",26,,,% of respondents,survey_derived,Delhi NCR,2026,IND-045,
+barrier_upfront_cost,"DCC Delhi-NCR survey (n=3,755)",22,,,% of respondents,survey_derived,Delhi NCR,2026,IND-045,
+barrier_charging_access,"DCC Delhi-NCR survey (n=3,755)",12,,,% of respondents,survey_derived,Delhi NCR,2026,IND-045,
+barrier_repair,"DCC Delhi-NCR survey (n=3,755)",11,,,% of respondents,survey_derived,Delhi NCR,2026,IND-045,
+ev_motivation_fuel_savings,DCC EV users,52,,,% citing as primary motivation,survey_derived,Delhi NCR,2026,IND-045,
+petrol_users_own_vehicle,DCC petrol users,96,,,%,survey_derived,Delhi NCR,2026,IND-045,
+ev_users_lease,DCC EV users,46,,,% leasing vehicle,survey_derived,Delhi NCR,2026,IND-045,45% own; 9% own vehicle but lease battery
+switchers_chose_lease,DCC petrol-to-EV switchers,61,,,%,survey_derived,Delhi NCR,2026,IND-045,
+charging_insufficient_on_route,DCC EV users,33,,,% (about a third),survey_derived,Delhi NCR,2026,IND-045,22% report no charging facilities at all
+charging_time_reduces_deliveries,DCC EV users,77,,,% saying charging/swapping time reduces deliveries,survey_derived,Delhi NCR,2026,IND-045,Key reliability/earnings input
+low_speed_ev_share,DCC EV users,70,,,% of EVs that are low-speed (non-registered),survey_derived,Delhi NCR,2026,IND-045,Not counted toward CAQM fleet compliance
+unaware_govt_incentives_petrol,DCC petrol users,68,,,%,survey_derived,Delhi NCR,2026,IND-045,~50% of EV users also unaware
+net_monthly_earnings,Bengaluru petrol riders (n=134),17446,,,INR/month,survey_derived,Bengaluru,2026,IND-072,Quota sample; self-reported
+net_monthly_earnings,Bengaluru owned-EV riders (n=100),24743,,,INR/month,survey_derived,Bengaluru,2026,IND-072,
+net_monthly_earnings,Bengaluru leased-EV riders (n=116),21966,,,INR/month,survey_derived,Bengaluru,2026,IND-072,"Lease/rent INR 5,066/month"
+energy_cost_monthly,Bengaluru petrol riders,7415,,,INR/month,survey_derived,Bengaluru,2026,IND-072,"EV: 1,337 owned / 1,525 leased"
+maintenance_cost_monthly,Bengaluru petrol riders,1665,,,INR/month,survey_derived,Bengaluru,2026,IND-072,EV: 692 owned / 301 leased
+ev_lease_rent_monthly,Bengaluru leased-EV riders,5066,,,INR/month,survey_derived,Bengaluru,2026,IND-072,
+ev_loan_emi_monthly,Bengaluru owned-EV riders,3069,,,INR/month,survey_derived,Bengaluru,2026,IND-072,"Petrol riders EMI 1,223"
+daily_distance,Bengaluru riders (n=350),98.9,,,km/day (SD 19.7),survey_derived,Bengaluru,2026,IND-072,
+working_hours_per_day,Bengaluru riders (n=350),9.2,,,h/day (SD 1.7),survey_derived,Bengaluru,2026,IND-072,26 days/month
+charging_swap_time_lost,Bengaluru EV riders,38,,,min/day,survey_derived,Bengaluru,2026,IND-072,Avg 2.6 km detour to charge/swap point
+charging_adequate_agree,Bengaluru riders,11.7,,,% agree charging adequate,survey_derived,Bengaluru,2026,IND-072,
+range_anxiety_peak_hours,Bengaluru riders,56.3,,,% agree,survey_derived,Bengaluru,2026,IND-072,
+battery_degradation_concern,Bengaluru riders,58.6,,,% agree,survey_derived,Bengaluru,2026,IND-072,
+long_swap_wait_concern,Bengaluru riders,61.7,,,% agree,survey_derived,Bengaluru,2026,IND-072,
+high_purchase_lease_cost_concern,Bengaluru riders,72.9,,,% agree,survey_derived,Bengaluru,2026,IND-072,
+no_social_security,Bengaluru riders,69.7,,,% with no cover,survey_derived,Bengaluru,2026,IND-072,
+petrol_intend_switch,Bengaluru petrol riders (n=134),44.8,,,%,survey_derived,Bengaluru,2026,IND-072,"31.3% undecided, 23.9% no"
+rider_daily_gross_earnings,Gig delivery workers (operator claim),1250,1000,1500,INR/day,news_reported,India,2026,IND-035,Zypp CEO; central = midpoint (our arithmetic)
+ev_rental_daily,Zypp e-2W,225,200,250,INR/day,news_reported,India,2026,IND-035,Includes swaps and maintenance per operator
+petrol_fuel_cost_daily,Petrol scooter 80-100 km/day,450,,,INR/day (lower bound),news_reported,India,2026,IND-035,Operator claim
+petrol_cost_per_km,Delivery petrol 2W,4.25,3.5,5,INR/km,news_reported,India,2026,IND-062,Industry estimate incl. older vehicles; central midpoint (our arithmetic)
+ev_rental_cost_per_km,"EV rental incl. swaps, maintenance, insurance",2.625,2.5,2.75,INR/km,news_reported,India,2026,IND-062,Industry estimate
+ev_tco_reduction_vs_ice,E2W and E3W cargo,50,42,58,% lower 10-yr TCO,modelled_estimate,India,2025,IND-044,"CII-CABL model; 125 km/day, 280 days/yr"
+ev_income_gain_share,Delivery partner (INR 30k/month),18,,,% of income,modelled_estimate,India,2025,IND-044,
+ev_upfront_cost_multiple,E2W vs ICE,1.5,,,x,modelled_estimate,India,2025,IND-044,E3W 1.9x
+ev_earnings_uplift_claim,Yulu riders,32.5,30,35,% more earnings vs petrol,news_reported,India,2025,IND-044,Company input to whitepaper; not independently measured
+net_monthly_income,Motorbike drivers (one platform),18166.5,,,INR/month,survey_derived,India,2024,IND-047,IDinsight; full-time subsample n=669
+net_monthly_income,EV drivers (one platform),24369.7,,,INR/month,survey_derived,India,2024,IND-047,"Significant vs motorbike (q=0.01); gross 32,717 vs 27,286"
+hours_logged_per_week,Full-time drivers (one platform),62.2,,,h/week,official_statistic,India,2024,IND-047,Platform admin data
+ev_adopted_share_platform_sample,"Borzo riders (n=6,000)",76,,,% using EV scooter,survey_derived,India,2023,IND-046,Platform sample; likely EV-skewed
+barrier_finding_charging,Borzo riders,41,,,%,survey_derived,India,2023,IND-046,Low range 21%; long charge time 18%
+motorbike_use,"PAIGAM/IFAT delivery workers (n=5,082)",62.8,,,%,survey_derived,India (8 cities),2023-2024,IND-048,"~13% bicycle; no battery bikes reported in Lucknow, Indore, Jaipur"
+ebike_use,NCAER food delivery workers (n=924),1.8,,,% used/using e-bikes,survey_derived,India,2021-2022,IND-049,"87.8% 2W, 9.6% bicycle"
+heat_impact_moderate_severe,GIGWA OSH survey (n=778),75.5,,,%,survey_derived,India,2026,IND-050,Heat exhaustion 61.8%; dehydration 50.4%; 75% say no platform heat policy; 58.9% reduce hours
+heatwave_delivery_reduction,Delhi/Gurugram riders control group (n=276 total),9.2,,,fewer deliveries per week,experimentally_measured,Delhi NCR,2025,IND-051,"Also -0.8 days, -1.2 h/day; with INR 200 cash: -3.6 deliveries"
+weekly_hours_median,Delivery platform workers,70,,,h/week (median),survey_derived,India,2023,IND-052,CIS multi-city survey
+work_10_12h_share,Tamil Nadu gig workers,45,,,% working 10-12 h/day,survey_derived,Tamil Nadu,2025,IND-053,37% work 7 days/week; 47.7% vehicles financed
+musculoskeletal_pain_12m,Panvel 2W delivery riders (n=111),87.3,,,%,survey_derived,Mumbai MMR,2023,IND-077,Low back 68.5%; 85% work >=10 h/day; 42.3% psychological distress
+rider_daily_hours,South India food riders (n=10),10.5,8,13,h/day,survey_derived,South India,2026,IND-083,"Qualitative; income INR 11,000-16,000/month"
+charging_downtime_qualitative,Delhi commercial drivers (106 KIIs),2.5,2,3,h/day charging time (quote),survey_derived,Delhi NCR,2024,IND-075,Single quoted respondent; not a sample statistic
+e3w_adoption_predictor_charging,E3W operators (n=450),0.329,,,standardised beta,survey_derived,India (6 cities),2026,IND-082,Preprint; economic benefit beta 0.289; R2=0.581

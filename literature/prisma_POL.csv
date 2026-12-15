@@ -1,0 +1,4 @@
+search_id,date,tool_or_database,query,filters,records_returned,screened_title_abstract,full_text_assessed,included,exclusion_reasons
+POL-S01,2026-12-15,Local PDF text review,POL raw prefixes 001 003 008 021 024 026 030 032 043,"Purposive India, Karnataka and Delhi policy comparison",9,9,9,9,"0 within selected set. Full text accessed, relevant clauses assessed. No historical search counts reconstructed."
+POL-S02,2026-12-15,"Web search, selected result",site:pmedrive.heavyindustries.gov.in PM E DRIVE 4424 August 2026 amendments two wheeler,Portal POL-004 corroboration only,,1,0,0,"1 duplicate scheme summary, POL-001 controls"
+POL-S03,2026-12-15,"Web search, selected results",Karnataka Act 29 2026 electric two wheelers three wheelers road tax exemption 2026 electric motorcycles,Tax status,,2,0,0,"1 consolidated law extract insufficient for class-specific advice, 1 duplicate policy copy"

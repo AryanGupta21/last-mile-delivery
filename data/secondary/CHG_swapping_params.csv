@@ -1,0 +1,48 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+battery_swapping_stations,India (all operators),3000,,,stations,modelled_estimate,India,2026,CHG-011,"CEEW: 'more than 3,000'; >250,000 EVs served; >350,000 batteries in circulation"
+evs_served_by_swapping,India (all operators),250000,,,vehicles,modelled_estimate,India,2026,CHG-011,"'more than 250,000'"
+battery_swapping_stations,Battery Smart,1400,,,stations,news_reported,India,2024,CHG-013,"JMK Oct 2024 '1,400+'; e-2W/e-3W; 1,600 per CHG-020 (2026)"
+battery_swapping_stations,Battery Smart,1600,,,stations,news_reported,India,2026,CHG-020,Aggregator; 50+ cities
+battery_swapping_stations,SUN Mobility,650,,,stations,news_reported,India,2024,CHG-013,Aug 2024; operator data via JMK
+battery_swapping_stations,SUN Mobility,110,,,stations,news_reported,Bengaluru,2024,CHG-013,Aug 2024 city split (Delhi NCR 450)
+battery_swapping_stations,SUN Mobility,2000,,,stations,manufacturer_claimed,India,2026,CHG-016,"Homepage '2000+ active swap stations' (undated; may include IndoFast JV); aggregator lists 1,484 (CHG-020)"
+battery_swapping_stations,Yuma Energy,125,,,stations,news_reported,India,2024,CHG-013,JMK Oct 2024; e-2W
+battery_swapping_stations,Yuma Energy,300,,,stations,manufacturer_claimed,India,2025,CHG-017,"OEM page '300+ stations', 1,500 charging units, 17 cities"
+battery_swapping_units,Yuma Energy,2000,,,swapping units,news_reported,India,2026,CHG-018,"'more than 2,000 battery-swapping units' (Sep 2026)"
+battery_swapping_stations,Bounce Infinity,64,,,stations,news_reported,India,2024,CHG-013,JMK Oct 2024; BaaS only in Bengaluru per CHG-019
+battery_swapping_stations,ChargeUp,360,,,stations,news_reported,India,2024,CHG-013,JMK Oct 2024
+battery_swapping_stations,VoltUp,150,,,stations,news_reported,India,2024,CHG-013,JMK Oct 2024
+swap_time,SUN Mobility QIS (2W/3W),2,,2,min,manufacturer_claimed,India,,CHG-015,'under 2 minutes'
+swap_station_throughput,SUN Mobility QIS (2W/3W),200,,,swaps/station/day,manufacturer_claimed,India,,CHG-015,'more than 200 battery swaps per day' (capacity claim)
+swaps_per_station_per_day,SUN Mobility Bengaluru stations,100,,,swaps/station/day,news_reported,Bengaluru,2024,CHG-014,Observed average quoted by IndoFast CEO (Dec 2024)
+swaps_per_month,SUN Mobility Bengaluru network,22000,,,swaps/month,news_reported,Bengaluru,2024,CHG-014,~733 swaps/day; inconsistent with 110 Bengaluru stations x 100 swaps/day (CHG-013) - see notes
+station_energy_per_day,SUN Mobility Bengaluru station,135,130,140,kWh/day,news_reported,Bengaluru,2024,CHG-014,'consuming 130-140 kWh daily' (per station implied); with 100 swaps => ~1.3-1.4 kWh per swap
+battery_pack_capacity,SUN Mobility swappable pack,1.55,,,kWh,news_reported,India,2024,CHG-013,"Primary capacities 1.55 kWh and 2.1 kWh; 1 pack per 2W, 2 per e-rickshaw, 3 per e-auto/loader (CHG-015)"
+battery_pack_capacity,SUN Mobility swappable pack (larger),2.1,,,kWh,news_reported,India,2024,CHG-013,
+swap_energy_price,SUN Mobility BaaS,40.7,,,INR/kWh incl. 18% GST,news_reported,India,2024,CHG-013,Energy-based billing
+swap_wait_share_instant,SUN Mobility stations,60,,,% of arrivals served instantly,news_reported,India,2024,CHG-013,3 of 5 customers get a battery instantly
+swap_wait_time_when_waiting,SUN Mobility stations,5,,,min,news_reported,India,2024,CHG-013,Remaining 2 of 5 wait ~5 min on average => mean wait ~2 min over all arrivals (derived)
+daily_swaps_network,Yuma Energy,50000,,,swaps/day,manufacturer_claimed,India,2025,CHG-017,"Company claim; 1,500K+ swaps/month"
+swap_service_time,Yuma Energy,1,,,min,manufacturer_claimed,India,2025,CHG-017,'1 min average service time'; 99.8% uptime claim; stations every 2-3 km where operating
+swap_time,Yuma Energy,2,,2,min,news_reported,India,2026,CHG-018,'each swap taking under two minutes'
+delivery_rider_daily_distance,Instamart delivery partners,90,,,km/day,news_reported,India,2026,CHG-018,'average of 90 km+ a day' => two swaps/day
+swaps_per_rider_per_day,Instamart delivery partners,2,,,swaps/day,news_reported,India,2026,CHG-018,
+time_saved_dark_store_swap,Instamart delivery partners,60,,60,min/day,news_reported,Bengaluru,2026,CHG-018,'up to 60 minutes of travel and waiting time each day' by siting swaps at dark stores
+swap_time,Bounce Infinity SwapUp,1.5,1,2,min,manufacturer_claimed,Bengaluru,,CHG-019,'no longer than 1-2 minutes'; also claims '10 seconds' for the physical exchange
+batteries_per_station,Bounce Infinity swap pod,6,,,batteries,manufacturer_claimed,Bengaluru,,CHG-019,
+baas_monthly_fee,Bounce Infinity BaaS,846,,,INR/month (excl. GST),manufacturer_claimed,Bengaluru,,CHG-019,Festive offer; includes 10 free swaps/month
+price_per_swap,Bounce Infinity BaaS beyond free swaps,99,,,INR/swap,manufacturer_claimed,Bengaluru,,CHG-019,Beyond 30 monthly swaps: INR 25/swap (as stated)
+price_per_swap,Battery Smart (e-2W),50,45,55,INR/swap,news_reported,India,2026,CHG-020,"Indicative press-reported, not official rate card"
+price_per_swap,Battery Smart (e-3W),125,100,150,INR/swap,news_reported,India,2026,CHG-020,"Indicative press-reported, not official rate card"
+swap_cost_per_kwh,generic BSO (2022),34,,,INR/kWh,assumed_in_source,India,2022,CHG-021,ICCT baseline; swapping becomes cheapest at >=140 km/day; at INR 20/kWh from 120 km/day
+swap_breakeven_daily_distance,e-2W ride-hailing use case,140,,,km/day,modelled_estimate,India,2022,CHG-021,Below 100 km/day point charging cheapest
+tco_last_mile_point_charging,e-2W last-mile delivery,1.0,,,INR/km,modelled_estimate,India,2022,CHG-021,ICCT baseline (tornado plots)
+tco_last_mile_battery_swapping,e-2W last-mile delivery,1.55,,,INR/km,modelled_estimate,India,2022,CHG-021,
+tco_last_mile_ice,ICE 2W last-mile delivery,2.38,,,INR/km,modelled_estimate,India,2022,CHG-021,
+tco_change_swap_vs_plugin,e-2W commercial at 100 km/day,16,,,% higher for swapping,modelled_estimate,India,2023,CHG-065,'can increase more than 16%' vs plug-in; private use (25 km/day) swapping 21-25% lower
+tco_change_swap_vs_fixed,commercial segments,16,12,20,% lower for swapping,modelled_estimate,India,2026,CHG-011,CEEW: 12-20% lower TCO with swapping (opposite sign to CHG-065 at high utilisation)
+tco_swappable_e3w,e-3W passenger with swapping,1.21,,,INR/km,modelled_estimate,India,2026,CHG-011,Without subsidy
+spare_battery_ratio,BSO float inventory,50,30,70,% extra batteries over those in circulation,assumed_in_source,India,2022,CHG-021,30-70% more batteries charging on standby (ICCT/NITI 2022)
+gst_battery_separate,Li-ion battery sold separately,18,,,%,official_statistic,India,2022,CHG-012,vs 5% for battery pre-fitted to EV / EVSE
+swap_vs_plugin_downtime,e-2W/e-3W swap,10,,10,min (upper bound),assumed_in_source,India,2020,CHG-022,AEEE: swap <10 min vs >=1 h plug-in
+battery_capacity,Nagpur e-3W swapping pilot,2.8,,,kWh,survey_derived,India,2020,CHG-022,"Case study: bulk charger 1.5 kW, 2-6 h charge, 15 kW connected load for 10 batteries"

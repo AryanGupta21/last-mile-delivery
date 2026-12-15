@@ -1,0 +1,592 @@
+file,bytes,sha256,inspection
+.DS_Store,10244,c9672133904c68bee6bf83bf886107ce8364c4363b73714c2928a54a7beeb6cd,
+data/raw/BLR/cmp_2020/CMP_Bengaluru_2020_final.pdf,7300026,ef22e3901afd47251d48910f9889b9e338ad36f1b5f1239d311548a09f5d786d,
+data/raw/BLR/imd_normals/imd_bengaluru_climate_1991_2020.pdf,39992,707ef58307ef720c098f5b3ded4bad55bb530808c7a3499d7b7e5d32c238d8b8,
+data/raw/BLR/lok_sabha_ev/LS_starred_68_2025-12-04.pdf,610775,e6df643154fdfe6a5c3caaeab3ea8e452c5d742a4b5d7294e1743d42eca86739,
+data/raw/BLR/open_meteo_archive/bengaluru_daily_2016_2025.json,132342,dc1a9eb25e3bb7102ec8f6555cdf69b3ce46f0ab4081490d965d57898b2283a8,<class 'dict'>9
+data/raw/BLR/open_meteo_archive/monthly_climatology_2016_2025.csv,909,1ebb9566e24333423bad7371bd8d98e36349acaad1f464446d6fffb86c06a52f,Counter({13: 12})
+data/raw/BLR/open_meteo_elevation/bengaluru_points.json,91,72222733521afc51c03b8a1ab8f88edb92a7efa73592ae2c0f9f7774b50fdb5f,<class 'dict'>1
+data/raw/BLR/tomtom_2025/bengaluru_city_page.html,2201401,d18a3685fb1f94725936b0bf54ce7eca6bf9afbd1308259ab4bbf47d0ed6da89,
+data/raw/BLR/tomtom_2025/bengaluru_hourly_profile_2025.csv,3217,6fba1c9cab5f59eceb81b3d659d71bf131a0afa1ea99ddc788022d55866578b8,Counter({6: 96})
+data/raw/BLR/tomtom_2025/bengaluru_tomtom_decoded.json,124078,c7412df243ddb8c64954bb6f04fd2503037e9c08d854d0f3e5edd853644f8f70,<class 'dict'>3
+data/raw/BLR/tomtom_2025/bengaluru_weekhour_2025_extracted.csv,12697,12e2162b029840aaf85cb31a51b974e5dc600ecf4f749e6d2989cf858b4a2b93,Counter({7: 336})
+data/raw/BLR/transport_dept_registrations/bangalore_registered_2025-12-31.pdf,436802,fe4a81847f98c1ebfd82190623b9d45f6806c940e6f86e794c2ba4e8c8ff4e13,
+data/raw/CHG/crossref/crossref_results.json,276102,6f6355cf7b6298ccd8d13ea3511d8f519ed8e4b6b23db3ca68aa3ddce9d15fbf,<class 'dict'>14
+data/raw/CHG/crossref/openalex_10.1016_j.tranpol.2025.103823.json,17208,a5e9da703cf59d94992eeaf85d823c2552d5582d082c650faf735851fe8bd7a3,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1016_j.trb.2017.02.004.json,21518,fea9c34ad1cda20334b67709a09702c5cef1f5f803d6ef0128d87e25f1fa9265,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1016_j.tre.2024.103568.json,26060,d125a719b1d3ad1c0633be8666117e278389c91870c1f94612069595c31e01cf,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1038_s41467-022-29620-x.json,24892,01244cbe6a5e18116235741353898ea535e5b5222b1a682a99cb7ab399820aaa,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1109_tte.2019.2897088.json,22992,2e574ee0426b13027b2802dd14d6cb4aa7da497a42d9218dc09be600963a0013,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1177_03611981231171916.json,15590,f83cf781dbf71f29f223ba9005261e65139452ffc7bc8852506e6402a5a6022f,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1287_trsc.2020.1018.json,19555,6ef60f244ae2c52ff1a51dae000b780ed4d723576ff7184afdb03a29f197ed04,<class 'dict'>62
+data/raw/CHG/crossref/openalex_10.1287_trsc.2021.1111.json,26540,b0c8ac80c2587bf47b322c54af3d65db49c2e8bbdbb767ce760c7178549ae385,<class 'dict'>62
+data/raw/CHG/ocm_blr_2026-12-15/ocm_blr_nokey.json,78,b4e6994124effa5ad2c8a5c46eb5ec469c6f7cfd7a922430c5afb30b66b06524,error Expecting value: line 1 column 1 (char 0)
+data/raw/CHG/ocm_blr_2026-12-15/ocm_http_status.txt,10,9b757cd84ceae69ac9fa74f81309cce701788c8195b7df1ed069def81bed0edd,2
+data/raw/CHG/overpass_blr_2026-12-15/overpass_charging_blr.json,13513,994aa281efe09d65691697f92a12b0729a02e43fbabec13fe5ed0261ad5529a2,<class 'dict'>4
+data/raw/DAT/amazon_lmrrc/License.txt,19342,48f99d700291c586c53ceed67e424e4513ef0a2ba1b61d1472d4113086d820c9,407
+data/raw/DAT/amazon_lmrrc/Readme.txt,422,1325a6079ad41da79c150dd34bf20b866ce26330e3dac2d28f8753e0f812a54d,8
+data/raw/DAT/amazon_lmrrc/new_package_data.json,717877,27fc132c7f9de5498301844e27e0d57eba7898bd2f2a247c51742d5b87400c95,<class 'dict'>13
+data/raw/DAT/amazon_lmrrc/new_route_data.json,178703,5b6292cf03ed6abc1a8e37a61405c05e14751dc2820a0856f04fd14563f362a3,<class 'dict'>13
+data/raw/DAT/bbmp_wards_datameet/BBMP.geojson,2103364,4a1186d15da9396c259a2c01b135ee5e903948d45de6e91c49e0ddd72f359a7b,<class 'dict'>3
+data/raw/DAT/bbmp_wards_datameet/Readme.md,580,1aab13f8a484f307846ee67128ac7757ee3cde560fae25d4037866f1a7021791,19
+data/raw/DAT/evrp_wcci2020/extracted/E-n101-k8.evrp,2094,6c1627cba4fbc0de38d1358684c5b25642a584eb26d7df289f340a5747f5a79e,
+data/raw/DAT/evrp_wcci2020/extracted/E-n22-k4.evrp,932,9b3b86f34e0e32acad213305639bd66da09d478234fb70f491eec1cc834760ef,
+data/raw/DAT/evrp_wcci2020/extracted/E-n23-k3.evrp,958,5dc0c45212f87ba8022f11dae7446f25a2d3f42eccee4bf836e7118f723879ea,
+data/raw/DAT/evrp_wcci2020/extracted/E-n30-k3.evrp,1044,b41950461c8bbf3891b06710f075a0819e6efe01b4cd028ec9c81b45c7d4609c,
+data/raw/DAT/evrp_wcci2020/extracted/E-n33-k4.evrp,1107,cb3700f9e26fe8a3664430a295eb67e7dff384bb288e756a2ff58167862b05c5,
+data/raw/DAT/evrp_wcci2020/extracted/E-n51-k5.evrp,1301,acf6a6172ee458379e49d2ae606e1c956cd610df32eac96e7b2a88193919eaba,
+data/raw/DAT/evrp_wcci2020/extracted/E-n76-k7.evrp,1701,b6f87dc8a5668c92bb21dcb2f9924239e0dea7ba4aabd55a8f04b4244813ada6,
+data/raw/DAT/evrp_wcci2020/extracted/X-n1001-k43.evrp,19266,d7e5c106979d7ffdac481acfdc5f92bd8ed141e1325f863e5a947665d891dff7,
+data/raw/DAT/evrp_wcci2020/extracted/X-n143-k7.evrp,3051,8465ca7614f5a88d7d00b59216d548bd03a0542598d3abed9cae6e55f9163a59,
+data/raw/DAT/evrp_wcci2020/extracted/X-n214-k11.evrp,4574,14e9ebb177582c9f5da58b5cf6f69d4db1b691f79a0456485baa917a332835a4,
+data/raw/DAT/evrp_wcci2020/extracted/X-n351-k40.evrp,7814,45e2778befe878ca3780b5dd07c4d902da6e452b5b459fc647c8c96881a99fdd,
+data/raw/DAT/evrp_wcci2020/extracted/X-n459-k26.evrp,9709,bcdfdacd993f7b2a0f60b90f7386ab45f124f14ca0d87194b513333db0ae9649,
+data/raw/DAT/evrp_wcci2020/extracted/X-n573-k30.evrp,11168,7907af60b3a343defaeff59292ba3937812658c5d5177b519c8bc92c1ca3e7a6,
+data/raw/DAT/evrp_wcci2020/extracted/X-n685-k75.evrp,14157,32d50f0a7d2a21c057aaad003c8a7663aaff313fa3f3525c6a42762dac8f98ef,
+data/raw/DAT/evrp_wcci2020/extracted/X-n749-k98.evrp,15527,7f257410af57ad35edf6af638d05dcaba9e8b9260f46e55db131883ee2c295a2,
+data/raw/DAT/evrp_wcci2020/extracted/X-n819-k171.evrp,16729,40f69ce9936cc392ddaa83e81988c3b4eb2d395b7b231b06ff4585744493a2e5,
+data/raw/DAT/evrp_wcci2020/extracted/X-n916-k207.evrp,17700,4052d5e900e842adf76f73e5d8874249586815870e283b2cb88b26fe513585b8,
+data/raw/DAT/evrp_wcci2020/zip/evrp-benchmark-set.zip,63092,cae9767ba39ed417efe54ad72d9bd291ef89e087d3502d54921cd55776024ca9,
+data/raw/DAT/grubhub_mdrplib/0o100t100s1p100_couriers.txt,2505,9d6426710d4c0db7491e873957581f4abae55d6a229a2876dd60a3ccdc42430e,114
+data/raw/DAT/grubhub_mdrplib/0o100t100s1p100_instance_characteristics.txt,2181,88094267eb34c9d300b5e2e0f2bb4c26ed980ddfa6f0607f17f3a2752a7baeae,37
+data/raw/DAT/grubhub_mdrplib/0o100t100s1p100_instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DAT/grubhub_mdrplib/0o100t100s1p100_orders.txt,13574,f712b17ce955eaf3051e3a60d58262a59bb96cbd505cb4dc721b24ddb6d527cc,506
+data/raw/DAT/grubhub_mdrplib/0o100t100s1p100_restaurants.txt,1658,731b80cd67d1e4280dee614b38b028a596d33cea2ae995ffb8a8b680a12b0356,117
+data/raw/DAT/lade/README.md,9957,f05130057d53d5ddc49fb87ed886d574a49899c31798f29df97ce2b90762d90c,181
+data/raw/DAT/lade/delivery_jl.csv,4736342,12e2cf4664dd5b4475d39dddee8872f5a03b3082f08f0eece7f103baee6c6e73,Counter({17: 31415})
+data/raw/DAT/meituan_tsl/License.txt,1961,469f53d91ee9d0dbdf7b60146bfdbcee57732db4f2b6bb13c41bfdf28c30daab,10
+data/raw/DAT/meituan_tsl/background_and_data_20240321.pdf,110760,897a8c49878b85c6f82e415fcf2f65c555760a2cd1e69133a6616caa28c63cf8,
+data/raw/DAT/meituan_tsl/dispatch_waybill_meituan.csv,510861,90a395115b707fa720a44a1cfb54b71bd5669c180d684a2c54e211650ad9e1a8,Counter({4: 15921})
+data/raw/DAT/meituan_tsl/tsl_meituan_2024_data_report_20241015.pdf,44526,a4d49654da7b22f610c16974d588fe893585c6af4a4f6b0b3794e5614bd917b3,
+data/raw/DAT/meituan_tsl/wang2025_data_paper.pdf,5764462,eccb2536b2805f4bb6dfe97d9d4fcc47a961c52641088e8d0b7f25f4a3eeb5d3,
+data/raw/DAT/osm_charging_blr/overpass_charging_bengaluru.json,13226,8f806ccfeb2c62ab5f506aad8aed0c6ce9f16120e4a79e58af7156ca4b5a4890,<class 'dict'>4
+data/raw/DAT/osm_charging_blr/query.txt,292,d4ce327d41e1d1d6ba60b220d272622e8f02c924e72ca5fa2d776f9fec0a930d,1
+data/raw/DAT/schneider_evrptw/mendeley_metadata.json,2551,345fc4b8c152d48356fd433b5c7dbe5a498dd585c6b20fc8647978cf5e9f955a,<class 'dict'>27
+data/raw/DAT/ved/LICENSE,11346,9856fba4809707af8aa4a3a224a881c8dc2a06f487ab4b6644cab5647934c388,
+data/raw/DAT/ved/README.md,3044,c0f216828cd727635cea6fe46931033e9cdc823f7066f8b3685364aacb56d3bd,46
+data/raw/DAT/ved/VED_Static_Data_PHEV_EV.xlsx,9763,e0f2b4d7a360074c17fd00068d8d8bf898f0e650f0cdda43c7e10883f6bf9340,
+data/raw/DEM/crossref_2026-12-15/doi_10_1007_s00291_022_00666_z.json,21183,d17278e4c7bb2d7e9dc8468248e5426fa42c9a722182a4faa10fa78929679cb8,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1016_j_cor_2019_03_008.json,17789,5d8fec394ae9769d653af8fc5ac31d58eba6c764d71caea2c858656e38a8f224,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1016_j_trb_2019_06_006.json,23591,0fafb0806ff83cb7590c2a74dd8e9094eb7eba6db2bfd597784008d73e4ca8bc,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1016_j_trb_2021_01_004.json,20421,223b55bd0025358aba50ce6f9155f73435858da39002af5956a6fea2a962c386,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1038_s41598_020_68810_9.json,17021,5f5f32c72895f3a9f914a931f295e85dbe265ea866cb2a451d4a2a65658575a8,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1145_3394486_3403307.json,17249,c9459de83b0f1d5390c389c16d4a2d2b5661c820a5b7dce0e485a823c6885d7a,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1145_3494530.json,12278,52ac3cbe725ceb638183e2f7e4ca45b3c6be5e8f600944deb6e64d5e04758af0,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1287_mnsc_2020_3741.json,9617,a8ace2ac5a5b8913cc4179e028af6d015778c9ff3faf7528c4bbbd847551a113,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1287_msom_2022_1112.json,4936,f58b577f1763903e24de29dc507155265336b8b41edd77a50d181d47b106af71,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1287_msom_2022_1171.json,7460,1a94d7de4bdb51b38332e5cc8868b16f5f6ca97414ed6eed277d246005066c52,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1287_trsc_2018_0887.json,7454,2a1ef558654c83e4f0f6461644fa6c6d1c97be0a581eb45e25c60f4f7de38327,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_1287_trsc_2020_1000.json,7564,21c68441f67997cc321577c71464aeb5158feaa12c8b9adebdb4b19b19c35ba0,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/doi_10_3390_s17122822.json,24867,964f1fadbcf016151242e6d0bb4f81c500399f856caa5a861d2a7d5dbece36c4,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Batching_and_Matching_for_Food_Delivery_in_Dynamic_Road_Networks.json,20295,08bfa471be10194c3a1effb4d75348335851caa74539380ced4355bfc4cb3cc5,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Bus_travel_time_prediction_log_normal_auto_regressive_modeling_approach_Dhivyabh.json,38167,1dfcaac7007969dd6f48a8da1a391955a309a34353fc459d59f93c94ad2c9f66,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Electric_vehicle_routing_problem_with_machine_learning_for_energy_prediction_Bas.json,42331,7ceef1638ce4d995c7450e6c06292b197aad422d84f10069dc325457d75a042e,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Examining_travel_time_distributions_and_reliability_indices_for_bus_routes_India.json,16767,2de8c953ca10ab31ad76181244e82d639015b953f9c2e2e7348e8e84a98ef4f8,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Mapping_the_last_50_feet_delivery_dwell_time_residential_building.json,10535,c7443f5ab81371c3595ea439101d6bc80dd364ce83874a743c870903ad82652c,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_Meituan_order_dispatching_food_delivery.json,5821,8349d2672fd1fbf2a7c8b2ae3a36af419642da8b4afee01ccdf1c53692a1b41f,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_delivery_dwell_time_parking_walking_urban_freight_final_50_feet.json,10650,cc57d731ac7a3448801b46f394c57c56ab5d5c0ec35e4242eb8420b6e9368222,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_dynamic_service_area_sizing_in_urban_delivery.json,30378,9a32cbecd11643c55bed95a45a6de83f2bf794b767481c7005c125d23638727e,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_food_delivery_preparation_time_prediction.json,15270,813499bf1861a2f9c1773ea0e38d38baf7de99bf8d821cec539af05af80c81a0,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_instant_delivery_demand_forecasting_spatiotemporal.json,25232,596758f1b847afeca22ac04a8f87944b89b61071f8f355e6f7e917836f193283,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_meal_delivery_routing_problem_Reyes_Erera_Savelsbergh.json,17788,fa9a3680e8257507e2937cd59ea61c665e8ae78be19be2102dcfa9855609a485,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_quick_commerce_dark_store_delivery_time_India.json,17839,00f88bdbffaac5703e3e6e4ddec324391f5dab14fa20b3d66d021bd6682009b2,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_quick_commerce_ten_minute_delivery_India_consumer.json,9141,43d58feee7ee420a087a09d9ae79c713fe37cb86d5d4a604f754264ef22ce70d,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_same_day_delivery_dynamic_dispatching_routing_random_demand_on_time_grocery_stor.json,22553,3b44f690f083a6bf0bfbe3bb3993e0e3b1f89f851592dd00800d1d85d97ad74e,<class 'dict'>4
+data/raw/DEM/crossref_2026-12-15/title_trip_travel_time_reliability_issues_and_proposed_solutions_lognormal.json,11965,f11c041f8892867ee362f88577bd9697829b09a8fde325218d51d1fb5b6d9d13,<class 'dict'>4
+data/raw/DEM/mdrplib_instances/0o100t100s1p100/couriers.txt,2505,9d6426710d4c0db7491e873957581f4abae55d6a229a2876dd60a3ccdc42430e,114
+data/raw/DEM/mdrplib_instances/0o100t100s1p100/instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DEM/mdrplib_instances/0o100t100s1p100/orders.txt,13574,f712b17ce955eaf3051e3a60d58262a59bb96cbd505cb4dc721b24ddb6d527cc,506
+data/raw/DEM/mdrplib_instances/0o100t100s1p100/restaurants.txt,1658,731b80cd67d1e4280dee614b38b028a596d33cea2ae995ffb8a8b680a12b0356,117
+data/raw/DEM/mdrplib_instances/1o100t100s1p100/couriers.txt,2086,71ff7caba8f4d90ec8d0062e101a5c2a1d3980295540e44d623b51ae540845a2,95
+data/raw/DEM/mdrplib_instances/1o100t100s1p100/instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DEM/mdrplib_instances/1o100t100s1p100/orders.txt,14530,845eaa724d69f8f064574c836ab3249c38fb4ee666219e28fe01f0e28557c39f,539
+data/raw/DEM/mdrplib_instances/1o100t100s1p100/restaurants.txt,1738,3111efdb8a4b989064684cd7944f840590e9ee727d79414129229870414b0515,121
+data/raw/DEM/mdrplib_instances/2o100t100s1p100/couriers.txt,4417,f9942329688b0ade03321fd574cb5917962bc0d2d41a4eb8f97470e48a54b2c3,195
+data/raw/DEM/mdrplib_instances/2o100t100s1p100/instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DEM/mdrplib_instances/2o100t100s1p100/orders.txt,19249,6188da7b0fcfcc68d7c77c5e9b354d11449731ea5c93e34d4c3fc059389a2425,709
+data/raw/DEM/mdrplib_instances/2o100t100s1p100/restaurants.txt,2192,53cb059f30c637cfe1b17a0a159d19405f4d5c9c47572f7199ba6955d8ae26d1,152
+data/raw/DEM/mdrplib_instances/3o100t100s1p100/couriers.txt,5075,6e1cce9d0d4c63f1ca84082bcc6ed67d8dabc496f2e4d1a9f615aa7c02d58d5d,221
+data/raw/DEM/mdrplib_instances/3o100t100s1p100/instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DEM/mdrplib_instances/3o100t100s1p100/orders.txt,26359,39a4209bcea8fb218fc84c4576af58b8ec2212a680da28b613b74b0b07883465,968
+data/raw/DEM/mdrplib_instances/3o100t100s1p100/restaurants.txt,2470,c11443600d4f85a339de52671ca4636bc468acbc8a2faa34724fa61325785a6c,169
+data/raw/DEM/mdrplib_instances/4o100t100s1p100/couriers.txt,4152,02f87290ac6a1e24581b787561d741ffd9a4099791f96c9e6ab2bdd5bed65bd8,183
+data/raw/DEM/mdrplib_instances/4o100t100s1p100/instance_parameters.txt,166,7e91b831c3e30b019498165423a3b760d9a9b32cb6f9bb9df0a6d054118ce8e2,2
+data/raw/DEM/mdrplib_instances/4o100t100s1p100/orders.txt,32285,aa92c6c8b12955073f507f71bd641d60d5d4406ef415c9aab3340cdadd54a2ec,1186
+data/raw/DEM/mdrplib_instances/4o100t100s1p100/restaurants.txt,2301,e5bc92af2938093a73663ea08798dc3d4c72e6df6210d9febc4abceec8f6ef7b,160
+data/raw/DEM/mdrplib_instances/5o100t100s1p100/couriers.txt,8024,9b134202b166d916a05a663f12e4345c7cbe0803bf4750208f5048667b2cb2b2,331
+data/raw/DEM/mdrplib_instances/5o100t100s1p100/instance_parameters.txt,166,a61778297b3beacb1a1002191272c8c5493fb37604e52c85ce220462324d9179,2
+data/raw/DEM/mdrplib_instances/5o100t100s1p100/orders.txt,80816,92a4aaa94b2372f3f59646bd393f0acd4e3f162d7113582638612ff7c8afec6c,2725
+data/raw/DEM/mdrplib_instances/5o100t100s1p100/restaurants.txt,3941,18afc69582af1eb1aad5aa6173b6697a02ac2c600a57998c624c7b79b5680b17,239
+data/raw/DEM/mdrplib_instances/6o100t100s1p100/couriers.txt,5685,0b309d86369be1f0705ef17c61f65233bbdb1f362e2085a522b9abf08630bcba,235
+data/raw/DEM/mdrplib_instances/6o100t100s1p100/instance_parameters.txt,166,a61778297b3beacb1a1002191272c8c5493fb37604e52c85ce220462324d9179,2
+data/raw/DEM/mdrplib_instances/6o100t100s1p100/orders.txt,49275,fec19966592b59728a40d97f4afef17080427bc14f544c46ab56c3946564c9f3,1672
+data/raw/DEM/mdrplib_instances/6o100t100s1p100/restaurants.txt,4251,bffa01092fd58a54afb22f874bf993e093962d8732b30a2052e25b99a7349d88,257
+data/raw/DEM/mdrplib_instances/7o100t100s1p100/couriers.txt,9790,ef50e5f44d51b4a4e1733342c4485a7f4eca8c0c811771296b5a8ab354aada85,405
+data/raw/DEM/mdrplib_instances/7o100t100s1p100/instance_parameters.txt,166,a61778297b3beacb1a1002191272c8c5493fb37604e52c85ce220462324d9179,2
+data/raw/DEM/mdrplib_instances/7o100t100s1p100/orders.txt,95760,b8d924ffd04bab2f0e646956394b4ef075ebecb6af9ac820de1991defa3d0f08,3214
+data/raw/DEM/mdrplib_instances/7o100t100s1p100/restaurants.txt,4208,4dd491d1c0329484029c71703e601a5726b1e7427c95c6994a71c7ffb632e3f2,255
+data/raw/DEM/mdrplib_instances/8o100t100s1p100/couriers.txt,11203,5a6b27d6dd975f983ae30de513cd995f08871ca4681cb33abe21b001b0b7efb1,458
+data/raw/DEM/mdrplib_instances/8o100t100s1p100/instance_parameters.txt,166,a61778297b3beacb1a1002191272c8c5493fb37604e52c85ce220462324d9179,2
+data/raw/DEM/mdrplib_instances/8o100t100s1p100/orders.txt,72858,5abd2e81d6dbe34e941af7ccb8d90cf6bfa27d725a3e32cc04f7703b64a976c0,2445
+data/raw/DEM/mdrplib_instances/8o100t100s1p100/restaurants.txt,5379,538073bf6be1a0727150fe07d3f881b498bae3df67de7df6fc280664ae559976,324
+data/raw/DEM/mdrplib_instances/9o100t100s1p100/couriers.txt,10221,2a8895065e3d217568530d33856f2c256f6dfa02118dafa8582cb4b0e9cec5a9,424
+data/raw/DEM/mdrplib_instances/9o100t100s1p100/instance_parameters.txt,166,a61778297b3beacb1a1002191272c8c5493fb37604e52c85ce220462324d9179,2
+data/raw/DEM/mdrplib_instances/9o100t100s1p100/orders.txt,51377,6c6728330639f9c9f4a885d181d21d66bb90b294fe00f95438f77098009020fb,1747
+data/raw/DEM/mdrplib_instances/9o100t100s1p100/restaurants.txt,4473,dfa01e61a8d79d6db67216ca304557e45583ff7bd301c9d767c20e9d269ae3a6,271
+data/raw/DEM/mdrplib_instances/DEM_mdrplib_summary.txt,7215,9a339ed8f10bbd466f3eb2b50def0a8a605fc172afbd9824c90163dab2e17a4b,23
+data/raw/DEM/mdrplib_pdf/MDRPInstances.pdf,138797,34d9a5c1bf4852683bb9cc6cb5ededfe1c42cb26613aa290993dfe2baa8a5d10,
+data/raw/IND/crossref_2026-12-15/10_1016_j_retrec_2023_101335.json,13718,4a36f64a702b3e3745f4ddabdc0f41b90cae11027414fb0d78752401a489a655,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1016_j_rtbm_2021_100730.json,36991,d209e4fdb8f02687c3927f08af1d72517e3d93d434a07c883509bf6bfb21f6ef,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1016_j_trpro_2025_12_122.json,3726,a91c20d1b70e814e75a4ebd4507aeb6480816fcdec5dfa3c7fb76b5a05cbf62e,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1080_15568318_2021_1975326.json,11500,7a88532b2171ccedaa05cd970aa26692a2242fd510d731b22e88c0bf895689af,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1080_17482631_2026_2644577.json,11406,d7cffa8749f013b49ff381e7a4d80675c124b6933d5cad23e0b9989a4f84599d,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1109_iitcee67948_2026_11394677.json,6543,cdd78e56202d881d092cacdbb5037560d22344e359cb650fb533274e3f025789,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1177_03611981231176812.json,25197,4974c6b9372001e4df0d5c2da04b94861adb44fb84771a5613e4b3c50baf6da4,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_1177_09711023241308416.json,17385,d12e5f806c7e4dbe010c04965a7b44c0a03f458e13b31de899176d9e701bc033,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_21203_rs_3_rs_11466877_v1.json,4513,570ddd5612d870a2d33cc331ae6ac3e4f99e6f247711a0cd7bea10954e753ede,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_28991_HEF_2025_06_04_06_.json,4483,cb1c8abdfcc5590f42ade4ea1b7865c011c5f0478427689a17612bf4c5f6b16b,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_3390_su151612161.json,29368,740e52632a0b133d99b16c0139997fbda371394a29899f6684deb32ca43cac40,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_46830_wriwp_23_00175_.json,18656,2594bb982794519c72deb1c5eb71fd7461e5182af5685acd0a8d8ac2132a4018,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_62576_aeee2w.json,7915,f90f8cf09d6fe34dc0d036d5947b0b29a7bbd9af9fa4af22c934b3f6199c8a01,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/10_63363_aijfr_2026_v07i05_8083.json,4105,53aa65fc439d73ec69de35c86e056c566cdaeea636d2b6b57921278c396dc537,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/q_An_investigation_into_the_major_barriers_to_the_adoption_of_.json,50297,61b1d70bd620e84aab750a322ad6be6be727210aa07947257b1ae6fd276d6a63,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/q_Musculoskeletal_health_and_mental_well_being_of_occupational.json,10236,aecd3f9eda2f9c0cdc1a7e9805540ec1f754a1299420585c1a72806ae7eb35d5,<class 'dict'>4
+data/raw/IND/crossref_2026-12-15/q_wtp_italy_norway.json,16881,6a45d5dff7d6133f6982e1ce799a5bc6ce8d935a012d943f9683cf8b5218ef05,<class 'dict'>4
+data/raw/INT/asean_lev_guidelines_2024/asean_lev_guidelines.pdf,4412012,dfb13c5a7c9566d4550b82ad95a6ee3b41f69556e03d0491a8e0cd705900ce8f,
+data/raw/INT/crossref_2026-12-15/10.1007_s12544-017-0246-8.json,15751,33eece5366ebcdb9615a7f7fdbc562b8f33ffe5b7f2393f9b95eccbb262b0ed9,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.1016_j.energy.2024.130252.json,21373,b425a15bf70bd8d5fbaedc6cc4e2b8fe4b7b6b3e9a00daeea3f97dab5befc5ab,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.1016_j.esd.2024.101573.json,14984,d224dd913ed1fb7d1affc701c8234342759038d0f78ad54822e2dae82ce921b1,<class 'dict'>41
+data/raw/INT/crossref_2026-12-15/10.1016_j.trpro.2025.03.146.json,6699,c0a4cf0e5b5b0e425eeffba59988ef862e711c0ac15492ae20904f0d4ffd02ce,<class 'dict'>41
+data/raw/INT/crossref_2026-12-15/10.1038_s42949-024-00175-8.json,18463,4d1ee35ceeabb068d70b04e633b50f2c32a879a460090ded8e56b079330028b8,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.1145_3696410.3714503.json,13195,cc50bbfd74b714d9048c7091e914168f8c689bed48dbc20a28734aa2595f7a8e,<class 'dict'>38
+data/raw/INT/crossref_2026-12-15/10.1155_2022_8351412.json,9727,01081d68181c2ca7cc22d1b8676a9b0d1aa94a5d09b0f947682fd51b2040ec1f,<class 'dict'>40
+data/raw/INT/crossref_2026-12-15/10.1177_03611981221086632.json,10576,326eae56794168a772d381613dca342c438a48c7963d31be52e636ace22dd4bc,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.1186_s12544-019-0349-5.json,10113,ebec762ec838b76117c9a76e2efb4ec679c34df116392a23797d5baa1ea3a8a8,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.1186_s12544-021-00491-5.json,27813,e8b8dfbeb3d18aa2d17bd9318ee0f2b49d59659231e4541565b4d40ce4838403,<class 'dict'>44
+data/raw/INT/crossref_2026-12-15/10.14716_ijtech.v14i1.5454.json,2581,2a3a5cbe3ee47d4503f89a300d56d443983bbf75aee89b96472ce3ff869aba0f,<class 'dict'>34
+data/raw/INT/crossref_2026-12-15/10.17159_sajs.2026_26442.json,11215,11ac313d8d4bd61e79b53a04e4045dcebba7b64a224f6b87b1721b424d04c848,<class 'dict'>39
+data/raw/INT/crossref_2026-12-15/10.3390_en15207817.json,19883,1732316bc416ee95955b97173c413ef2a3a7aa1828102196b40d6bed8b3985fc,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.3390_su141911891.json,23413,e7ae637e0909486f03ddcc42225b6719c5827a8bbad8ea9a0d885c316e5f17d0,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.3390_su152316227.json,15548,93f690621f6a7dedb1b5b02fbac79e4b4cdd88669cb52db2d65a47a6305ba952,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.3390_su18063099.json,26391,1e61115d24b17a9bbc18c9039616d2d109391ca3d90d955ab5e47c69b6ba5460,<class 'dict'>42
+data/raw/INT/crossref_2026-12-15/10.3390_wevj17030160.json,17636,e169cf0829e61291bb7321b8116a9c41ecd3f188697ce3426931d3a2b8a8f90a,<class 'dict'>42
+data/raw/INT/ifood_impact_report_2023_25/iFood_RS23-25_ENG.pdf,21468417,a0138d99d9fe507eaec294b84c169fb10737203eeb4a5977530316e93e34b32f,
+data/raw/INT/itdp_cmc_sea_lmd_2025/regional_highlights.pdf,3272596,7790a228cee54f31191de451a66b256e00cce3479b90288e840f7d95299b28af,
+data/raw/INT/meituan_csr_2024_en/csr2024_en.pdf,4769108,ac1488af9a949866237470c60fc64aa5823bc935c2a7d23ec29d2101d3009ea7,
+data/raw/INT/tfl_cargo_bike_guide_2024/cargo-bike-guidance-july-2024.pdf,10233248,2bed9a0ed48390c5dd99889f436535dc0b30e33a6ceaebfa0368a447eeb24e06,
+data/raw/MKT/crossref_2026-12-15/10.1007_s10098-022-02324-y.json,21355,07b677b1b17fcbed7eb963ff5856f0ed9109aa05cfb90a28e32e03c5eec8ce94,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1007_s11356-021-14805-6.json,18989,48da06394c02e92122e3dd3b57bc9cc2e440c46522d41443e3b73cc399845c99,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1016_j.heliyon.2024.e40803.json,12628,b3ac1082f7f810be2173a0059d2d51a7460153ae5e5217659af21223c247055a,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1016_j.retrec.2023.101333.json,15493,51dabb76651c91a66b251f680445c42f3f14351edd7314419b6674231086b0e1,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1016_j.scs.2021.103167.json,15431,67d7cc0c2c178f04aa9e9734db5d2ac2ea23ef3a196633744605a12a401689a7,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1016_j.tranpol.2024.05.004.json,28844,4d3563d1875af9b8685371f9c2469bc03ca145a234307383c41a43aca7a113c2,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1021_acs.est.1c07718.json,24325,deb40970ae1a27fcfe0cf09008248fefb922d730166a61dc5be933d7c28a7a53,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1038_s41467-022-29620-x.json,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,error Expecting value: line 1 column 1 (char 0)
+data/raw/MKT/crossref_2026-12-15/10.1038_s44284-024-00172-z.json,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,error Expecting value: line 1 column 1 (char 0)
+data/raw/MKT/crossref_2026-12-15/10.1093_ce_zkad094.json,15506,6b79f6d95b5fe31191a9cf3ed6be1bdb0a984bcead7a24a5e4e9219a84aebf99,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1101_2025.11.11.25340043.json,9406,4288287f81a01eaeddd110328a31ed3aae3e0b08fb0cad00f3f31ebd2a682670,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.1109_iitcee67948.2026.11394677.json,6164,9ef7efaa39d6e2c32a315ba7c5b3abb833f8304fbaa21364e2cfb32e0217ecd1,<class 'dict'>4
+data/raw/MKT/crossref_2026-12-15/10.48550_arxiv.2507.11584.json,19,ae8462e3af85ca7577aaa97ff22a194f9dfd7fada58cf4944b53d2fdfa7b1f92,error Expecting value: line 1 column 1 (char 0)
+data/raw/MKT/openalex_2026-12-15/e-rickshaw_energy_consumption_kWh_per_km.json,17173,ad54161164ae31fffdcedb56e5b66a00ae7e626729fef9f9104d3d45d71874ed,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/electric_scooter_real-world_energy_consumption.json,21426,2b510f5c87cf7bb9c97d0337c37934d1b863012490951e73531bf14180e2410e,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/electric_three-wheeler_energy_consumption_India.json,19995,4a51bb1da302dc03eb64a281ff00cfba4d3f56c3a44b956faea37811d57c2b91,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/electric_two-wheeler_delivery_India.json,19355,07301aa8e644e7d34d76ec03dd3cde372ee11ec527c98abdd2d70cd1e0f14be8,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/electric_two-wheeler_payload_energy_consumption.json,16940,713e254aac4a7d69d4ffd5a6f53acb1434c6dd7d73cd7d16e163c1ae5d90833e,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/food_delivery_gig_workers_Bengaluru.json,20080,e837819444c0262887c76224db8b74f06a53b93042aa63df7a05ea017cbd6a82,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/food_delivery_trip_distance_India_platform.json,17040,fd494153981ee340ccd9dabedf725b1e3925a4b72db63777cfdf079b0bb8c729,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/gig_delivery_riders_electric_vehicle_India_survey.json,16266,f82c51c6b323b41d1b4f6548929dad4c2b71b5538b3f01aa319443869d4db0fa,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/instant_delivery_riders_order_distance.json,17647,2ad3db66ae81553b6ea2bf479e5876b3b75221c73179b7884da8199e2232ed9e,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/last_mile_delivery_electric_vehicles_India.json,21488,f09ee4d3368018880939778126044355ed1c82368367a70a1f9b6e334dc86555,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/quick_commerce_dark_store_India.json,19458,e4fefb84584e3bd89b6f1c9f852b6e03c8c5e16572478b5f3d30e2782d7b0a8f,<class 'dict'>3
+data/raw/MKT/openalex_2026-12-15/two-wheeler_fuel_economy_real-world_India.json,16997,fdff8facf521a5e0fb45edaae247c0f75da96a71cace586cadce750dfd53f490,<class 'dict'>3
+data/raw/ORS/crossref/10.1007_978-3-031-82439-5_34.json,14717,51c34320ae8269459f97bde75fa91be7196a9b33de6c5cd9b84c08f3e028ae47,<class 'dict'>4
+data/raw/ORS/crossref/10.1007_s13676-018-0136-9.json,12481,1a8409cd9a296c2f29a4f11ca04bcee18cc6b3b2e5e00d741bf7d3498c5beb74,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cie.2021.107650.json,61503,17b05cd36c798861a3c9ae02adc27794fe9580521b18aa1dac6e7854d8a8221f,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cie.2025.110999.json,21483,8dc95d7b5cbbb16a28f4415e8c87e4a56222fd5bb7c3c0d121bb03d9947b5030,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cor.2018.11.005.json,19789,ed2cbfb8d1e7855f94217584750949ca5b1522edb86e8128d5f889c668b8113f,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cor.2018.12.013.json,11447,c657cd80737ba10f6a654e47defdf9c80aacf759c3cff51b57fb2a11faf59df6,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cor.2019.02.014.json,36857,4e5e525dafde7236e069c7441dfbbcf4ec272443be96fa3c69ae2710472f1509,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.cor.2020.105060.json,18189,2f5ed329df48a767b97583ddc9861771550c509d732c8a35cba3e61c966fbffe,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2015.01.049.json,24374,d4d05ac66d0c451554be8c1ad4cfd9a5ffb551f1db03ec51182bc08787abbf93,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2016.01.038.json,19654,91595d9915650bc40eb4f304c00f66607128f6b97eec28080a0dc175d37f0cee,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2018.06.025.json,15641,05afdbc3cb48a06d48d3fa05f745284c3947c4ccdfa854e7b5d2a720dab5d096,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2018.07.002.json,27832,a0c6561c79eb6999c977dcb3b0121fd010ca7624af4584d0422d704104cfde54,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2019.01.067.json,14630,add6ecbcf079a0ee5738cfcf72520790113853120aeb2d4396798479063e379d,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ejor.2023.06.037.json,20791,acab6490cf7841d832f12776a6f1ddaa0a3ff6a8034b3a117ddc4079d0f74bc1,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.energy.2024.130252.json,21454,dfdf411855a215e13dbc92e79482147350a6e3ab78fc5597a8b49f311d02fa58,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.eswa.2020.113593.json,17721,d137ce975b04cd362ce39b91320e506f3926970f6cae75045bf575a6d27e5a35,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.geits.2023.100106.json,26318,11f9de15c30e8d4428067a45f09544577e3b33277fc36ed6c382415a51ac23d6,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.ijpe.2020.107899.json,110482,842dee477f5b4e7193bcb52a5bf9d933d772dadbc614ce57fcbb613e983509b0,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.jclepro.2023.136155.json,20501,8b839e3607faa2a497e9b9892cf996460c91c06ae782b3050de2f330433aa865,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.jclepro.2023.137525.json,27932,b4eb081ebe029a1238ba5493a304270426aef57fa8842123363af8e4b52786f8,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.procs.2020.03.159.json,12723,37efe3e34bdb7b1533e0794a52f86c439182fcdb8a1685d969ee170b55fbee8e,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tra.2025.104450.json,28221,79687c639d5391b69b646968bd12f630ad65af00832aabe05ce3f9e35eeeba69,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trb.2016.11.009.json,15863,f3c683409e0c0c0428769bdea47a541ce4a5db7f86e92f4a01d04231ab65d58b,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trb.2017.02.004.json,17301,1e36510c4b94d913fd7d8f8604dbece94aa25294ce49bfac6aee8910ea029449,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trb.2019.06.006.json,23591,0fafb0806ff83cb7590c2a74dd8e9094eb7eba6db2bfd597784008d73e4ca8bc,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trb.2020.06.012.json,21683,fb626bdcbbe31c92bb9c356c0e748099bb63c575315671c3d19356ee1519895c,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trb.2020.12.007.json,23027,77e4d47d759ea11e40adb4ae32ea4df0f04458523d1d1d0899fc61f70a691a4f,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trc.2016.01.013.json,12311,f74269408961ba43d045952c68f9ffc269ac577d711fd4f445307b06d5958c35,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trc.2025.105480.json,26625,160d0d40f50b9a7be586f352bf824e214ac90ce53d5cd6fec90a8076d91bf928,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trd.2018.12.017.json,21311,c1aedd56f199819e9a3f876bf2f2118f0ae2c0f973d44d453b5c19fb680ffa47,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trd.2019.01.006.json,19184,ea4f0563d3fa55af6ee4e7f874716af6321b1ae5569705054c5d9b3e0f3307c4,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.trd.2019.07.025.json,23430,15a58a8e4ad7906968f5a89b3f9b3bfb247eb3ab89c96f08539ea6c8919b7ab8,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2011.08.001.json,14984,bd3e37bd5dbb2af974d36c2640fbf339992b74e1ebf8c89b03878c71e49351cd,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2012.07.003.json,11531,287ca0e391b889b47fac3a0e9afca03a6fd087afbb05e7bdf0cbe23829f3dc5b,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2014.09.003.json,10871,9d80e0c3100031d47495adb1961ec0d2e29beb02a958dbec35ce5af4704d9019,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2021.102269.json,21084,2b8f824d966acc0f4ee0af204ec810a502c170ef36e2a90a9ff0fe9004f30abf,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2021.102496.json,22019,459adf286943819f98c464e70a1374358945a4c1a8e5cedc46d0f99d9d3df252,<class 'dict'>4
+data/raw/ORS/crossref/10.1016_j.tre.2025.104268.json,29664,5a017765b6e1455b0901ad165c5b69174ac38c66f7d41901ca8048b1dae8ef54,<class 'dict'>4
+data/raw/ORS/crossref/10.1080_15568318.2020.1847367.json,9110,236cbf3a46de8bca3c71ef5c98e3a4601f7af1df8f1ed6539b93bb1c8cf82c29,<class 'dict'>4
+data/raw/ORS/crossref/10.1108_techs-05-2026-0113.json,20153,cc7d4a7fb4b9e312af3c224945edffafb3bee27f34a5e028f97c8f3cb56e312f,<class 'dict'>4
+data/raw/ORS/crossref/10.1109_TITS.2021.3105232.json,8512,482f5a055644b7b9bbf48b4e0fad17d18554bd908aebf7a9a69ee871661ecc7e,<class 'dict'>4
+data/raw/ORS/crossref/10.1145_3564121.3564125.json,11984,0bc1965b7d6aedf44bc1ace97882a42e663bdd202f2fcba5558aee613659a412,<class 'dict'>4
+data/raw/ORS/crossref/10.1145_3570991.3571049.json,10720,6a203bae822c95f1fa27599724846b028f85734c48addcb091a8bebb747303d2,<class 'dict'>4
+data/raw/ORS/crossref/10.1155_2015_302867.json,11517,103c4fdeb9cb5cf02005ffd6a3ed586f66acb3a82a4ccb8c4a6e857db39dff43,<class 'dict'>4
+data/raw/ORS/crossref/10.1155_2019_5075671.json,17464,8c5be87ed0d259671dea3d7c4bebec5e226c738bf92d4ec6929f40998051d147,<class 'dict'>4
+data/raw/ORS/crossref/10.1186_s12544-019-0349-5.json,10194,cf4afb1f55f2895e6f4f4dbcad6e48df9886575eda22809ae96f7182f0ca8db9,<class 'dict'>4
+data/raw/ORS/crossref/10.1287_trsc.2013.0490.json,10233,3b6a4ea55c914b4d375b0c7be3258508611b09b87952666ce42e5d33359ad50d,<class 'dict'>4
+data/raw/ORS/crossref/10.1287_trsc.2015.0646.json,13097,c83a39e995c06fb865f2589a6baa388d1fd712081888de5d05e307d5b6baee36,<class 'dict'>4
+data/raw/ORS/crossref/10.1287_trsc.2020.1018.json,6232,638978d3d608a900158a9a7771425841bfd389c8e85d2b0a501ff28e333d69d7,<class 'dict'>4
+data/raw/ORS/crossref/10.1287_trsc.2021.1111.json,9540,dcf7ea1c587a47ff6b322cb431096b8e33a63e77f3f1b53a5584ee06d3f4d684,<class 'dict'>4
+data/raw/ORS/crossref/10.2139_ssrn.7606966.json,12451,b7e2cf9fd84968570c01aa48b2e67a4bff08ee702e73ba32d6f34d4986959146,<class 'dict'>4
+data/raw/ORS/crossref/10.3390_en17051141.json,34422,0880e08ba997830f39f6f827979dd39c47d29c01b4e72514396bc08cd3401172,<class 'dict'>4
+data/raw/ORS/crossref/10.3390_wevj16010052.json,19434,d469972d9d3c42fc3589cd4263bdadd99d787683d36010a7f0bd21432710e88b,<class 'dict'>4
+data/raw/ORS/crossref/10.3934_jimo.2024120.json,2240,e6adab03d6c899d3335b79fdc498eeaca8c28e36ff7ea05f9301df1314545881,<class 'dict'>4
+data/raw/ORS/openalex/10.1007_978-3-031-82439-5_34.json,14288,22e8a500c37dc2a74f82840121d65632f64a7edd8f44ed3b96e6b18d39df4dda,<class 'dict'>62
+data/raw/ORS/openalex/10.1007_s13676-018-0136-9.json,17037,c430628c8368f1aa757ee4afe7335b51f27a4c013431128e452ceb42ea6b92fc,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cie.2021.107650.json,24493,b5615c950cbb94795b241135383440a6571a28f0791a2b92198ce56804e01ed2,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cie.2025.110999.json,16495,63d1e8193d7bebc0eb4be19c667c28e11cf8298963fb3885550d00dfa9f23c18,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cor.2018.11.005.json,20848,4d1e481ab90bda88606ccee94e19d6f076e7c408cf315ccf0b05c609ac4924df,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cor.2018.12.013.json,21470,6b44f79ff03858b6b85cf5a1ff601f9e529eabb8f78b74ee84ded02cf29e79ca,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cor.2019.02.014.json,20429,6f3224c3aa54fc4de670f351ce24ee7129ba360184de351a757146436f1dc14b,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.cor.2020.105060.json,17928,48d541519a4b221ec0d3bd72ac504478e4fa0ad3a862a58ab5f4312d6f4cc47e,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2015.01.049.json,19624,b9e1481798a89b7851c5aad2f9555bc6f74f346126aac54150509e820371f5c1,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2016.01.038.json,26846,9359145b75c5132cc36cd08d00d15cc06d8411285105938a90b5a49ab7c807bb,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2018.06.025.json,25793,120dd01efc7e57195d12916970bd482101553dc0c3730d45145726414c20b1e8,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2018.07.002.json,20044,5b9a2620c26a2a5947ef99087e43247d81cdbf228c8920542979d3b6f014a3f4,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2019.01.067.json,20865,eec16050bb5794a30749d5b0ef4997152cb9954c1e93e6dc1df67f3f938af5b5,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ejor.2023.06.037.json,20514,ee4f271fb3cf7e37a675e535d94d47a2615bf2b4f9333b49f9056144d6e9b987,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.energy.2024.130252.json,22558,02dcec9d68a7a6d4edb8c874b776901f9bd21b8ff173df3a1c709fe3ab4abda3,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.eswa.2020.113593.json,15868,43e05171f25da324aeb4e5fc0f9bbf7a9a57c8747734c08c71752bb5de180fd9,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.geits.2023.100106.json,23617,2e2afd3e92611835f33d699fe645382a6aec9bc6e738d84f5c91fa90ec449e44,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.ijpe.2020.107899.json,29675,7d823d459beecbf67ad42990c54f053799d6021327bd095d66e163ba5245b969,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.jclepro.2023.136155.json,22987,c3b237f43c7482a1ca5a8609deafbe38090bfcb1af4177418eb161009545d5ae,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.jclepro.2023.137525.json,21637,139623542739698c68defeb3e71e3060b2d9e23a5681c0ff6f1d6d38ad5217f4,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.procs.2020.03.159.json,23920,7d799f89fca263e568a868cfd6e0556f912629478507d19314ff0ed6618437b1,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tra.2025.104450.json,22672,498e9ce67883af63a295e43fba959eaf98d168887e093b88ceb737dc7483d130,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trb.2016.11.009.json,17714,db58a459ee03d2910fd878c5d22f0a7ffec69fd4239d16edf0aea6e0d416c42e,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trb.2017.02.004.json,22707,fcbf6df609fb77f6addd40534fb02225bea0d0ed426681abc60eb47920800c46,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trb.2019.06.006.json,22351,7ff59b1702d5e915af4e29999c4ae4358ff25b44db19952c4c81fe517d35ae0b,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trb.2020.06.012.json,17877,7861495eb58ded2f69ed4b5fcc1c46c63edc25eb0a0f131c5bcccd2bb4d86746,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trb.2020.12.007.json,19927,b75f233f0086abfae000bb4444835588b66ca3502af50477c542787e74032e50,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trc.2016.01.013.json,19900,d5c694b47b6b3d22330c06e73c3ff2858abf8f9b700cc90afb559172be8f5175,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trc.2025.105480.json,29734,2e41be18e4e94f6f13dc43db976d7d64e113f4b232fe784a1464963400f81665,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trd.2018.12.017.json,21127,75e037aa95d8d77bd0b2a9dc95fb7bc779ab41258f242bfc0305d3e49aab293f,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trd.2019.01.006.json,19729,f5b7e9a48f49afed7f27f63fc97229d33f64b226ea257ec3b6b0100d16b299a9,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.trd.2019.07.025.json,19804,f5dd2b21d30a76694c54c5e20ad22e481b7fd96bc4da60d1ebdac8719d0972f8,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2011.08.001.json,15493,ea2e7a0388957d5f5ec7676e62c22676121f245e0e3292fd42eb2560fc5eb1a2,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2012.07.003.json,15734,38f49c2c0255bfff4ec30f57134c7d09ad4c1f04604f4ceb25c2505a238f249d,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2014.09.003.json,18462,2e518107429426fac1bc2190964e575e21a648b00f73e7120ac5d0c549d0f70a,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2021.102269.json,17722,b95a20f4c349a55017cb067cd894d376db7fe023079225aea59fabab8f5d214f,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2021.102496.json,23812,78c2da570f65b57e8f1cc1c38e4401c09c0ca1289872c31ab91114868f696ed9,<class 'dict'>62
+data/raw/ORS/openalex/10.1016_j.tre.2025.104268.json,21021,c8927643a38078cb087d5c55e12399e95ad78a78a68e70d82028df1f5c9ef470,<class 'dict'>62
+data/raw/ORS/openalex/10.1080_15568318.2020.1847367.json,23469,520a32a8aaae1606485fefff7cd0c7cdcbc1c6cd08822b393384584243ffb218,<class 'dict'>62
+data/raw/ORS/openalex/10.1108_techs-05-2026-0113.json,20663,424633b8054fec9e5a353995837be8980519a40963cb4a8e7e018d61daa61847,<class 'dict'>62
+data/raw/ORS/openalex/10.1109_TITS.2021.3105232.json,18393,333584ad71cc710fb7111c8b88ea4f43f3f495a93ab238a07768316ce4973062,<class 'dict'>62
+data/raw/ORS/openalex/10.1145_3564121.3564125.json,18944,862ac5fc5550259abd7d9dd538cd68a74efa48170f8af32c537a4a23c098bc84,<class 'dict'>62
+data/raw/ORS/openalex/10.1145_3570991.3571049.json,21363,66abd12765232fa639919d380d0e7a8522e650af15bcd8ea62642ee9f9d2a125,<class 'dict'>62
+data/raw/ORS/openalex/10.1155_2015_302867.json,27555,be1b3974b8502a0e5815b058027b7c694c60865bd89ca617cab68ff8a404e486,<class 'dict'>62
+data/raw/ORS/openalex/10.1155_2019_5075671.json,24026,35c5903bf33e6611c1044dc7648311d6c22a31c43bfbebd257a66290a2475528,<class 'dict'>62
+data/raw/ORS/openalex/10.1186_s12544-019-0349-5.json,18471,5ecf43e9b2deb56de8a69bbfd202578c26c1d510d6e62cdc516724c4f86fdbdd,<class 'dict'>62
+data/raw/ORS/openalex/10.1287_trsc.2013.0490.json,22477,d53c0b183839850839b578f6b8b60c89f1646f11c2a71bafc69b63d1b5601129,<class 'dict'>62
+data/raw/ORS/openalex/10.1287_trsc.2015.0646.json,19805,f16bbc269cdff3c649b855fef7d99079f53630a63085998ffe8224648ac06297,<class 'dict'>62
+data/raw/ORS/openalex/10.1287_trsc.2020.1018.json,20784,7cf4eebfd21c60db072180e41c1d079a1683c4e85709e0db6868d9756a1ba2fa,<class 'dict'>62
+data/raw/ORS/openalex/10.1287_trsc.2021.1111.json,28235,d81075d97b4e0934bf64982ab09718f0f34e20cad6f3f55c7044039fb0447838,<class 'dict'>62
+data/raw/ORS/openalex/10.15722_jds.24.02.202602.31.json,18517,cbba7e710e103aee6506584398f6e16638a5ffff99dfc9c81ee99d91c29ef6b6,<class 'dict'>62
+data/raw/ORS/openalex/10.2139_ssrn.7606966.json,14819,e427a9b2556f5b844494efae77a326f242e7a8f414308901dd1b6918c92841ca,<class 'dict'>62
+data/raw/ORS/openalex/10.3390_en17051141.json,26670,f6c3edc61e1702914e6432f6101d5e65605b3974852a953a60583dd918ffa1b1,<class 'dict'>62
+data/raw/ORS/openalex/10.3390_wevj16010052.json,21707,b2ec5634f15611e588901abd5d6314fea2ab50afa32592e28ad598c2696ed3af,<class 'dict'>62
+data/raw/ORS/openalex/10.3934_jimo.2024120.json,18160,a9430ea51e40254d7aa84b5d6a149833e1ab9423726cf9876a01e13cff9cb0ce,<class 'dict'>62
+data/raw/ORS/openalex/10.48550_arxiv.2609.07689.json,21464,2dd7b16b4849930f06823bf77f2c35e96f639316621d66740f4d7aba0ebf99e0,<class 'dict'>62
+data/raw/ORS/openalex_search/agent_based_simulation_electric_delivery_fleet_charging.json,298992,8b0d33d01e8f3db26fcbe2d5a2eaf7868c141689e157cd2843f97ab234a6f789,<class 'dict'>3
+data/raw/ORS/openalex_search/battery_swapping_vehicle_routing_problem.json,277748,6218d9a29bb931330019e2f397d78a0970fab1ad46452cf52e96400ed20f0760,<class 'dict'>3
+data/raw/ORS/openalex_search/deep_reinforcement_learning_electric_vehicle_routing.json,283051,2bda0e9b782316d7e8f0c92d5db772dbe76a99e296bec2f04121cb9c8125ce9a,<class 'dict'>3
+data/raw/ORS/openalex_search/discrete_event_simulation_electric_vehicle_delivery_fleet.json,309426,4bcd3cb3c0a60296b4269336cf8a544fda393c188531ceb04caa1b97e4bd0a08,<class 'dict'>3
+data/raw/ORS/openalex_search/e_rickshaw_routing_optimization.json,248172,bb9d666942f529281898a82f4eb319b36fca4913a8d5d68fe2154d5fcdc99764,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_motorcycle_delivery_routing_battery_swap.json,292232,507183698cca317412b9dd4fe0fc42d822cda8cf2e11c77cd1baee1715443d83,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_scooter_food_delivery_battery_swapping.json,299706,c9b5bbf3fbdd78c79d7be30d47a59fa1d5e81807bb3375b4094cc85cc9fd1995,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_three_wheeler_routing.json,302479,8ca010cddabe82bfc687f7ddee3adab5cff1c8da626d83c30f6426b706507d67,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_two_wheeler_delivery_routing.json,283107,a302aeaa37efd4f7e4ee8c07e1cb5597ad49899e349b9caa9dda9de1ba9a0da3,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_vehicle_last_mile_delivery_review.json,314110,faa8241bf2ca6af9976a91a4f3fa003f252c8b39a837c94b9aa3992b8adeca27,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_vehicle_routing_ambient_temperature_energy_consumpt.json,317410,367d82cfec4983004f8fbe98604b020585bf4a92946b182c2dc98e550dc168fe,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_vehicle_routing_battery_degradation.json,295301,b64b8972cbf542f4bf4bc282e7a3cf2be9d95a8a05b513340a57069da5e6dcfa,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_vehicle_routing_india_case_study.json,294242,11b26ad5637981cc54dabbf66fe3b7a046b60d46e1a3bad2c8ea4d9974146713,<class 'dict'>3
+data/raw/ORS/openalex_search/electric_vehicle_routing_problem_survey_2023.json,347271,514fdec120703f956dd8c3c8633655d8bca11fa8da14cec8afbdcfe9c620eb3d,<class 'dict'>3
+data/raw/ORS/openalex_search/india_electric_vehicle_last_mile_delivery_optimization.json,314954,b6f18f236258f149db7269f507338cb4bf73788343f8af9a39b150a0acd81d3a,<class 'dict'>3
+data/raw/ORS/openalex_search/meal_delivery_electric_vehicle_battery.json,321780,892905e10815618a19e8b0708a0abccf451582a2a3a646dfdea9b33c1a7c64e2,<class 'dict'>3
+data/raw/ORS/openalex_search/time_dependent_electric_vehicle_routing_congestion.json,291843,12e18eae7fbae881f116a5688a52f3cb770cecc3ffe5d4e37f11d2242ad496ae,<class 'dict'>3
+data/raw/ORS/pdf_hiermann2016/paper.pdf,740640,c06c766ecc818eaf0d3840080e4fca34e4a6573eb09c0a69eebec1f754533907,
+data/raw/ORS/pdf_hiermann2016/paper.txt,195716,ecd69bb1aa811a63dba7a9255f691f751e9bc67154ce255f3623a93255419826,2302
+data/raw/ORS/pdf_keskin2016/paper.pdf,362400,7476b3f37dc3df52bbac8491e223c98e2c39dc318d528f78b4aa04eb141103b6,
+data/raw/ORS/pdf_keskin2016/paper.txt,77329,0e0b5fde78db8da73e469c6e0d24f8da5893e541abc85761223400f6e5a5ddf2,1243
+data/raw/ORS/pdf_kucukoglu2021/paper.pdf,2423450,ec64e128c97e6b05501bf1a6b823da3fc751f577000abd706da8ee34d44aeeca,
+data/raw/ORS/pdf_kucukoglu2021/paper.txt,187054,bc3ee5cfa4bc53e7b7c6d4ced9b555f5cd447c5a8a4c7e8ebbf683eb7fae48ab,2409
+data/raw/ORS/search_batch1.txt,25059,a3cac10a9c98ee5e3576c73e8c30c9eab51bef8c6d5de01d7066f220fa3824cf,136
+data/raw/ORS/search_batch2.txt,27039,80b431976f3219e923b149bc80e9562df179d2782dee4c4960e1c7999eb09e64,153
+data/raw/ORS/semanticscholar/batch1.json,55815,36bbcf56da4a55fba4b33815dd34f72ff977ba09bf4f138a3a2b8a0d671d5a54,<class 'list'>26
+data/raw/ORS/verify_batch1.txt,6209,e6ae648910d56bcda4ff76846a13ea97b0e07304a225df6f9a53aca7ccadce2a,22
+data/raw/ORS/verify_batch2.txt,10641,53b512736aad044b2b98177d665b38801a9504b57d38d7377e368fe480f23c7f,34
+data/raw/ORS/verify_batch3.txt,10544,47064cd47e67a96c22fd9148666d34823bd4a66125aaa8765bd6d52fb703ef95,28
+data/raw/ORS/verify_batch4.txt,15964,b720a6a7aed95ee1b865a020a244222373e9e3c59f498f0764aec36c9636154c,30
+data/raw/ORS/verify_batch5.txt,9182,6c9e4517341ee900822abe4fa633348dbc571f02ab4ed9664400ca94a86a6a51,20
+data/raw/ORS/vrprep_montoya2017/extracted/readme.txt,1728,57cd831d143a9324d6d398f6e82a7b43dbecda9a5a88c1820195f6b34f31d795,32
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c10s2cf1.xml,3635,7f42c642fcb4b2eee638a10afddc8ffc715ee8b5e5b11a51b42eca148a38dee4,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c10s2ct1.xml,3637,1c470bcb38924ef74d017a4ce2fd1877a7e69efdd36681a770fa8cd80040ef03,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c10s3cf1.xml,3798,174de089e106d6b635d4fc8dcfdd04674553cf124b6d1e1b77796cb2f1e77756,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c10s3ct1.xml,3804,7603570fb7f28ec3fe8835b892c19c08a95de54ffd8d896953b3bd09193a5320,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s16cf2.xml,34979,a5f21f6ae4cc666b14d2c75818db3981888bcd04c56cfb64147638d7889b1908,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s16cf4.xml,34974,9ca7101c0a7c4dd50b1226516f15e761eef587390e8d76c6fffc94cd7061319a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s16ct2.xml,34982,d9eb053d6325892736428cf42fd8c37535283631059bf9f15c9ef0b1324f270a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s16ct4.xml,34975,9f09d049e8c351a41531646c9a9e384ffffb79c55fa036d9940375bc5233e52c,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s24cf2.xml,36315,df274f63e01c80d482504af49a0751d03fd4aaf382382cec659c7e2f676bfb02,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s24cf4.xml,36312,e3668cc092bd1516679bd18c118ead3891cb2ed1c417a2231763beae93126c6e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s24ct2.xml,36320,6e296307e67351739523c879cff2b2a0f1ddd2d1ba51aba94a8c32750a5d4b54,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c160s24ct4.xml,36313,d7817aacdc76341e3d4cd298ad1763d373a1734189b297f6e1f93fafde6ad535,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c20s3cf2.xml,5635,9d49b89529a98a7015e644e051fce5a3c43d71d4cdcc561e511027c283d2cfc2,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c20s3ct2.xml,5634,bba384b827106f2767ecb33d71d42238f5868d782a5aff40636ea95fb44e34e3,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c20s4cf2.xml,5800,49d251944e2c15f9f6dd9236301ed9cdd56dbd1ae8a692206e65f9fb89e2e2c8,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c20s4ct2.xml,5799,7e6249ba5964fd35837b4590cbd31e640bb457459fa5f7cc3e9010efa5adecbe,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s5cf0.xml,10978,cb89872ed06a2bdf67bc4bb26909470c1b79582efc3de7a081d58bf5fdc41c32,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s5cf4.xml,10302,118ee881de86e46fb84df4d337c2b547bd1cfe614a4cab40ee232511b933540a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s5ct0.xml,10978,1f7a17d69c0f27f823a6106e2df0d9ce725b478894e03463939257653376daf5,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s5ct4.xml,10305,755c0962a701ce6fe6e18a41d2a66f3c336720f96ba008e9621db399b12abeb1,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s8cf0.xml,11477,f34e19dc4438843ac829c449694f1b13a1d0039e84f5b0079bd0d90a59df3018,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s8cf4.xml,11479,1346f55c1fcb7dd89e0491d54a2aa292299288902d812c1031d730c45885f8d4,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s8ct0.xml,11476,a3306102b1374de332078af8a36f6b26e630c68e5ba6d7438d932cb81ae5c9c8,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c40s8ct4.xml,11480,28a7d9b25a20033855ab1d30927aa2b7e896760dd585c1e7550020e7cabea714,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s12cf0.xml,19489,eb959b6edb43cf2b15a717ffdfc789292fed58d7d42372a933fb1d502876f233,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s12cf1.xml,19469,6332e6ec565e1d1b284420ec31283da83ba9042e00cac603421eb84f25061d85,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s12ct0.xml,19491,a7da6d510d95bde66e1882be66941e875e9e496f51807463fe9e36078a2c892f,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s12ct1.xml,19464,295a13cca840fbbb1fe35a06ddd61a309b8e14ddeff82d72d9ced0ef0d2c675b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s8cf0.xml,18821,f64defab63b3ff258c77ead8191d63b92c718968c597e33495893d1c44b71bb9,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s8cf1.xml,18803,1efdb3237ef2bd56481f68cf2ba7bb85ea8e317b0a72c03c8d51177ac4c7c8ca,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s8ct0.xml,18821,a568d663292feb77129897ac7f3009b085a295eaa85a951d20aa7540291fd033,
+data/raw/ORS/vrprep_montoya2017/extracted/tc0c80s8ct1.xml,18803,77cc4d9da89539a8763f82e973976de6a741b06e1932564503bd9b04613a6ea1,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2cf2.xml,4316,c9da08228e4c54c8e9ce9e4b4215077850e29d29b15a332fbf4dbcdafd0a6ce2,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2cf3.xml,4307,5f989ce1a4651c6656b30189d7939de9dfe135d138e2cd839e90b7cff558859e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2cf4.xml,4316,cbe35204058554127bf4e5423dcc794b89e8e2c6347b5095b59fe4f46eea1efd,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2ct2.xml,4318,0fd22061757a600f217a965985671985dacd43457aca28569cb0630ccb75a721,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2ct3.xml,4307,d0e5cc07a7c6fcae19918ec5882276c580ef392b7d1c01d7f5b20c9d722964b3,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s2ct4.xml,4316,56d0dc35fcbf9bd712a18c0c529d652367faafa96f82f9fc71d319027d0d7ca0,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3cf2.xml,4481,f4c1e3a2a04624b10173ffeac093deb7e06d31ba4e3d0f48a082c0c1251ed552,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3cf3.xml,4473,c104c73c4297756d13134842e0f8eed3d73fb057dff943cd7a13eb9052f5540a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3cf4.xml,4483,c58ead573e7a4e8b73ccd0b218c3da9d0294fc88ce9259b0acb7a69501a18c2b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3ct2.xml,4484,c6176fb2954f6ce84a76c5cd30ee50d64bdc4f4c42c4ee7aeef7532ca0ef0ead,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3ct3.xml,4473,b1d31c47c9a5f93cc6d6e673223d602bb95d89eddb54c883e2e4c69864e405db,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c10s3ct4.xml,4481,207de48c398c5a93846a78cf55bbfdcd1fbd317ce31a3e96a83b15a142d6954d,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s16cf0.xml,35011,eb4c75703bc9249f41d498725453e825f257e2772ef648b3f919c5a0b9bd26f4,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s16cf3.xml,34988,87f5ce338022f3da234dd159df66f627d18607aa2b6db7cc162e4eb9774e0303,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s16ct0.xml,35013,b945f47ee2acdc6f3a6312c39121bbbede1b4f6912acbd253beb8e9ea30df6bd,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s16ct3.xml,34988,85d43735c805883b0c2839b11d38b0896a8f67806bc270344f6d8951d51cedff,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s24cf0.xml,36356,3291007a62e89ce521314c942f09c029112ef971f280cf4acbcae7b42ba5a67a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s24cf3.xml,36328,03a5c766a58879b214dcf43cc018fd92820d74e9139680ad3ce2c648ffc171fc,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s24ct0.xml,36359,b4d80be0c81a8d019d04fe6a48bb5a9de941b9f2b5f65335cfd9e0d13198322a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c160s24ct3.xml,36331,42a46864bb442e8d4eeb9831b8470e6450333f839b5bf5a5e952db5b42ab28da,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3cf1.xml,6315,36aba8e568148c171be06e7d4ac9fe81824528d46cd4d708eba6ccdb4873e70b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3cf3.xml,5638,e0df46aad7996ccc84b7118c96f0f3b3244daffb0d156173e8a7aefe0290313e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3cf4.xml,6323,ff018c8040af112f9fae215a3885b3145d96e2f38eb1b5be96123d8566e8636f,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3ct1.xml,6316,aafd02f8e4307de521fd3fa8b91fd1de8ff1315362ba4b118ef9e2cb689d09d1,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3ct3.xml,5638,542c97e94dbfb3d2550d059dafde33fd36d05cbbc79ad19a2c9a747cd4ffd10a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s3ct4.xml,6325,66957eb1e438d9b2617fd3851a5c5028700ed3e91bc759a82a814fbfbf1a4559,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4cf1.xml,6481,cf76dc5a07e4e7e2d893bde4174aea490f93734fe270856308c92cc8771d4a36,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4cf3.xml,6481,33ea60e5ffde5dd84338fc15197feb5b92547ddf36867db074d0a2bde1df95fd,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4cf4.xml,6490,92d663daf434182831da6877472a2da7c1739c66b5b1aa6efe3b0f17b954d240,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4ct1.xml,6482,4445b825c2207c8a113bd54b81c28b8c1801e032b35a4e0a33443ec7f3963828,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4ct3.xml,6481,a228152cd4898d6a2204852b32241626c297339217efb2921101f1ad2f6a8887,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c20s4ct4.xml,6489,375fd92f559f36201f57a31bb5937b95da774fcee7054c2f00f23c2e6e71077d,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s24cf2.xml,66085,3cd3363b65b20fd594bb52176d8583a66d9431ac97b38a6bd1c932bd3d03aab8,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s24cf3.xml,66055,020e0f847c4cf002089ada2bc521018896940c85c4e8b700cc0c861ab5f72acd,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s24ct2.xml,66084,248fb5b57247dae7c160f553fd9cc4fd0e46fa2f4942c7b033c9d6dcf6dc5694,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s24ct3.xml,66050,2ffac3c228b55360427c98fd9a7260219b5e367c10f8a4c3d9690e8faa782f47,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s38cf2.xml,68429,893fe2a11fdfe6e0275277bf4c35bd63fa19d5edf679671b0d251308bd9ce39d,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s38cf3.xml,68399,cb9e074ede2429bd004dc055124af5b172445b16c8848824cfe6d9527db46231,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s38ct2.xml,68436,ebd88b7ed9bddc08f3d476e8236c73e85c3025b7fcb060f707532538466a67b7,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c320s38ct3.xml,68394,98730bd918870fd6a2470430dc81baf95214f982fe1e6b30b7e377f714fc5224,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c40s5cf1.xml,10306,5a4a672e08f7e1240cc8b3ba28d17f551558c834bcbabcb09d14cc4e0384e8f6,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c40s5ct1.xml,10305,66e04e4111ebc8db6e8a51cb1b85db81abf8c324bafa4addd2ecc7980f87f849,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c40s8cf1.xml,11483,50dcf9bd98dff9d7a57c97a2bef4967700ddd5ab69c7e5666094fbb7fc9b5490,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c40s8ct1.xml,11482,af073376ac90d435aa416c9e0e603aff1f341867bc2ef2a57844390762e3a846,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c80s12cf2.xml,19467,1c1335c2d161deb0e547d836a0d146e23fd6cbd253145dc2fd35348363937cd8,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c80s12ct2.xml,19469,f3fc6161f1b328bd4a7e5fa32d9e019203613fe02fb86cfe2c8c0a182a4d625b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c80s8cf2.xml,18799,7c717a134574c007c9da8a588e25f6a3fc9441568c0797c54a83f5ec02758e2e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc1c80s8ct2.xml,18800,16cf3a419116c6074299281910eb39e19ef192c9566cc805945924f7a441bd2b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c10s2cf0.xml,4314,0789e105bfb8c6c91c58099f32ae4a0bcde07a3cf04dd267200a7b9454fc0dc7,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c10s2ct0.xml,4313,24dcdbe18a0f71b86c0cf9f7ad8ca32c2d74f835da94678ccd77dbb60d829a91,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c10s3cf0.xml,4481,443b3551f35d336ebccbedf56885a1aa75f881ed96ea2a344879a37f9570db3d,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c10s3ct0.xml,4479,71aab8ba023cdeaef26be509104128c1159a8db65eaf9e73199bbc3a1d2e8542,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c160s16cf1.xml,34984,6d9a6ebe6a27c66a495a767bd6046e925bbb2dbf85f9f591d93107ad23b879eb,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c160s16ct1.xml,34985,b7b01198aa2bf8e80e6e3a085edfc5879930e5d5bf3594c63df69055bfb7a669,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c160s24cf1.xml,36322,bf51807858083d4f88eead6beb0f3c9cecac0573de9be2534b718a5e753e3338,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c160s24ct1.xml,36326,6eff028831c1d9704eea72d4520671552471118e0661330217bae82f839fc212,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c20s3cf0.xml,6320,64cd14d41a5673d2be2d95b8cb3ff2344dd282e95e7a7b2b37487104291ea0fe,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c20s3ct0.xml,6321,befc7a1a88711b0ba0b0d92407e3d4fd35d648ec7c933ef93e86abf549b21c1f,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c20s4cf0.xml,7165,886ad7442f92b3b0984974d52ed8209923661dcfb44165e2ed541827942b7bcc,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c20s4ct0.xml,7165,a250edffe9265d594bf3c28472bfa4b56aed3c35fe941e96099a5fc080f5021b,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24cf0.xml,66072,f4f1226b4598d57f52887c47e46f79031a5630c42b8fbbb114b0990558f2b902,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24cf1.xml,66080,023115edb7fc710dfecd74b8a05d60e7db1dbf735f28e2f351b4da157fa11b86,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24cf4.xml,66071,26e31f354bd59caaea2125315d4e2100021a0df2f8a3ea842a5041d71be494c5,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24ct0.xml,66074,671d53514a7d67a11c7490d70ef3d383ba01ab853700d09c197c87519059b97e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24ct1.xml,66080,54d1516bd42b0beb83737e3352254cbcf30d7d1345ef7924a28f1a361d6ca7c0,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s24ct4.xml,66077,fcb478be07d0fb6cd7d37e7463244cf209e3ba2fd4d911bc124542d6ffe12fee,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38cf0.xml,68419,ef7f84a81197389ffe0f6473c34d24444842a2849da69e434460999f1ad96854,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38cf1.xml,68421,40d916ebf3edb3584337ab3b9e7bc8441d68dc5b142aa2073e6486a5ee19b87a,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38cf4.xml,68419,36bfaeb829c2d96f79ea49493fc0c591084de20ac555388e61242056b89111c4,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38ct0.xml,68427,90acbed95558579ba2d0b4af3b94d255c8f635909ad01afec94eb3f32c0833df,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38ct1.xml,68425,9c1ae59df12c0c9c458914d58eed5c7c254ded448bbd37bb437a11512da2af49,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c320s38ct4.xml,68428,df3a7d8d2f404e5dc76fddcb0c105046c005bb2db5a5a1bf39631fcd55a5e2fc,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s5cf2.xml,10297,3ff064c12fb102cff3cd013420034bfade8d1d8e22eaa89f74d2a739c462c423,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s5cf3.xml,10986,1cbd9f9737e6fbc1b0d470658d394f91eb0afa84e58af25ced2d5517b41a4d31,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s5ct2.xml,10294,d9c4aaf31a2de71a098f7b0ffb0c1cc447ca6de3f82d5a367c6ca81a2711e74d,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s5ct3.xml,10988,306ede685049d486fa511c979ff7e57f69e57fcdd8c377a42229d6ab98443362,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s8cf2.xml,10796,3b95a0311f9698a44723251dde52914ed6c00fc357bc411ba421be0062216c6c,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s8cf3.xml,11484,0702bfb5eee2466a861d618777da8170159a1be6bea5cf47c2f12f5b98679038,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s8ct2.xml,10795,42180ce40d010d19bcddc7f81e8de708dd1967a9a6649712de12f920128a7b23,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c40s8ct3.xml,11486,d87ed8d5f54a4344230592ababba3d7eba3cee8fba8fd2cf1099d9893e015302,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s12cf3.xml,19464,08615b6bfc23735a3966906150ec94f2a0241e41227243be68f8747bc3d9d94c,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s12cf4.xml,19486,d97a838f8ba2eb262a05e9795f149fa0f781fe93ae634cf5b3874ace095971cf,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s12ct3.xml,19467,208a8ff90b2da52287606076ce24b297e9f00ffed268d8b51bdbf64c4863ef7e,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s12ct4.xml,19486,2f2f2bdb5f9cc184e243adfea7627c9928518619e420cb21607a2d5f8d0e4912,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s8cf3.xml,18798,b6c2b48fd5b5387f68e6e6e061e6d7a589c6923fe8ba6bcda5622f81eb6c3567,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s8cf4.xml,18818,e065295fe3f1b5dbbde9b5eb5d23f3bab303b760781a2b295942ea7a957ddc75,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s8ct3.xml,18799,9c684ea813f8891a747d9e0decb276cebfa65f46c940ad89497eace8ad98a971,
+data/raw/ORS/vrprep_montoya2017/extracted/tc2c80s8ct4.xml,18817,6898856168eb78c866b25330c1ce5eecd919ec3e4827d774ac3272de02a44368,
+data/raw/ORS/vrprep_montoya2017/montoya-et-al-2017.zip,316002,10ddfb088a02eef875cc0616410919e1358794bb8e26b6789b617667b488122f,
+data/raw/ORS/vrprep_montoya2017/page.html,44811,c375f7a8b4654b36791957cb36b31490d6a949c28b9920ac2e9158a9ff743a8b,
+data/raw/POL/POL-001_pmedrive_gazette_2026-08-10/SO4424E_2026-08-10.pdf,706834,3e52a4194522d8ad6e60669ff70c824f9c678580b3b9f16a9734047c0967ba07,
+data/raw/POL/POL-002_mhi_ls_1406_2026-07-28/lsauq_1406.pdf,248663,320be19990dba0aac344b688cd08ee82119c910990ad2f53d142077ac24136af,
+data/raw/POL/POL-003_mhi_rs_2330_2026-08-07/rsauq_2330.pdf,387043,ef62211c1d5140b8807c5bb9d0072d823d131d924efbb85fa7982f78bf550f41,
+data/raw/POL/POL-005_emps_gazette_2024-03-13/emps-2024.pdf,1812260,62769b82d3ee384baba07357929ff18dc485ddc047b2b8738d8050bcc0d3a855,
+data/raw/POL/POL-007_rs_committee_324_2023-12/RS_DRSC_324.pdf,1833817,91894d7b600575d9e61cea03bb512da7c3556866c84c1e4b31b2e0323a9a3055,
+data/raw/POL/POL-008_cag_report10_2026/CAG_Report_10_2026.pdf,8387571,fbf3487bb71caf4726dba012f3989361301fc018f1b31bc8d3cac58c3535279b,
+data/raw/POL/POL-013_mhi_ls_458_2026-07-21/AU458.pdf,237598,841d1778a57cf6f9737c812bfe369e56f20946dcb0c34451a2e4a90f76f0d050,
+data/raw/POL/POL-014_mhi_rs_1526_2026-07-31/AU1526.pdf,225664,3662030a2fda998198f5486daef1f347253db7a37e2b75be78bd2dcf5aba3a1e,
+data/raw/POL/POL-017_morth_ls_2815_2024-12-12/AU2815.pdf,346494,dbbf96c4fc907d88aa4c914df7d612abe006105c9840a377795c9d672368b1fc,
+data/raw/POL/POL-019_morth_aggregator_guidelines_2025/MVAG_2025.pdf,3371285,af3010c6c2a35b417ff803483a62373dc0165fc2f24b8ac953d0376e95979b17,
+data/raw/POL/POL-021_karnataka_kcmp_2025/KCMP_GO_2025-02-11.pdf,2157287,121a1b16891ef017ecde1bae5ebc09745f7734e37d138c662e9d9f724033e835,
+data/raw/POL/POL-024_karnataka_gig_act_2025/Act72of2025KA.pdf,1259215,2c02bacea28ca795be852b3b519487bab898b9dbbcfc1adacc272df7c8b6896e,
+data/raw/POL/POL-026_kerc_tariff_2025/KERC_Annexure9.pdf,247059,57a678e6ae04498ebd2edbcb1f472e805d7bf2658347cced5b6921fb6225652b,
+data/raw/POL/POL-030_delhi_aggregator_scheme_2023/DL_gazette_250308.pdf,1281097,f8e098195768e3a56ec5d07fffc1b3fa5260a6caa284bda7b861395b4ac5b76b,
+data/raw/POL/POL-032_delhi_ev_policy_2026/delhi_ev_policy_2026-30.pdf,481451,894361e8b8181a55391fcff1db17f83f19b5ddb3a18c47e35aace9e539e4a02f,
+data/raw/POL/POL-033_delhi_ev_policy_2020/Delhi_EV_Policy_2020.pdf,946530,f94466e46a7b019351b27a8c22719ad2f4345c2ad3211d4c90916cc802dcccfd,
+data/raw/POL/POL-036_maharashtra_ev_policy_2025/MH_EV_Policy_2025.pdf,791760,a0f87168a51239e4ab112b6db5556d00a27fcfb5c1a16681a5388f8fdfa3b665,
+data/raw/POL/POL-040_shoonya_at_4/Shoonya-at-4-Brief.pdf,8549332,4c0666c52d2a2ca55a1082d183bffa27f7391f7dc2f9ec6d1fd891a6b670ed1d,
+data/raw/POL/POL-041_ev100_progress_2026/EV100_Progress_2026.pdf,34649624,4f085a7c87786a1bdbba5f6e41623717f4fd6397c2a67ad8509c0867399a685a,
+data/raw/POL/POL-043_icct_fame2_2024/ICCT_FAME_II.pdf,1409893,058fe43eb2b521a40cc4d701bece41187bebd1b384c6af53f806c6fbc589038e,
+data/raw/SIM/crossref_2026-12-15/10.1002_est2.70030.json,10445,aa5e79df53e35972d2c94d62cacb476249b21a230a32ef47ea6cf88452a5080d,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1007_978-3-662-45079-6_3.json,5558,25c10e1368aca8283048c8b7b40617f49945fda2204fb84caf8ca84ecdde3b02,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.apenergy.2013.10.043.json,14271,f1cb3000aefcde2c855680a597a146ef2905d85c0033ec56579e0c9b797849e8,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.heliyon.2024.e40803.json,13230,0809c6ed8c6c65f33d22db73e8bfd6bc226fc93ad7beb18882e55cf534fada33,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.jpowsour.2010.11.134.json,10511,dd959100060b382e5e9898f5d00fb6ebd4e6a2b1ec246dfafe9b04ef722d81cb,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.jpowsour.2014.02.012.json,8977,27944718d1a7e87c8d40d26ce1afdc14d2464ec53042c30fa2c01559fd516f40,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.peva.2017.12.004.json,12302,beceefb02d199776e4d0688e747f8927a9800dda6f98ab5055d384e02f2bed73,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.procs.2020.03.101.json,10672,36d83f8f52add364d52c5a64c89804002d8f602f54ec9e3c4f50e140b636e53b,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.procs.2020.03.159.json,12723,37efe3e34bdb7b1533e0794a52f86c439182fcdb8a1685d969ee170b55fbee8e,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1016_j.tre.2021.102269.json,21084,2b8f824d966acc0f4ee0af204ec810a502c170ef36e2a90a9ff0fe9004f30abf,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1038_s41598-025-23748-8.json,26658,658403a86928173014d01a642101063c1d30032507949c18e72015dd3cbd60dd,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1038_s41598-025-93775-y.json,19212,1e47bb8e5c096b3809245b1c417e595ea3ca6117d84e78dbc8734fe7bbc326ea,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_EVS.2013.6914753.json,4223,3020af5ebbfc9826065793d3c0c0e96cf19126f8a54e1889f824ee345bd01da4,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_ITEC-India.2017.8333832.json,4535,9912a2959ff18d23819429f60ab88a40569461a49c74f688ea0b12043da7286e,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_ITSC.2018.8569938.json,7562,24358839d7343c26c763eaa68ed974dbe6fc0ec8a1a72c92b4b251283d396135,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_TSG.2011.2159278.json,6593,a7da1b370ae4f54c64835e5ea3337b643863773a4e42088a4250c55b1c4ab7dd,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_TSG.2016.2578950.json,9349,38e3d2fc61f31bfd907d75ba80c30adf2936d8964ac7e62bb2c14ab2106c7656,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1109_WSC57314.2022.10015316.json,5537,58e2f60abcfafb99e41b0b7867ac0adeaa2b25dababcb3a5764774f12cdf06ed,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1186_s12544-021-00491-5.json,27894,77c81536a0689f6dcf3df9295832eb63fcf84edccf4e51bb22ab1fe05e32770f,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.1287_trsc.2017.0781.json,7690,23549b9d1540f121a65c22ea61a4893c5a5814f285695d27de8802f9ef1b63ff,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.2514_1.C036209.json,6788,e20ee647655e3bdb872b77246c3e886f97ad0563a7cbf72a86252becdc3fe571,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.3390_en16073244.json,15813,b63e918023716f32e36159c67d1bbfd984284c4336b386113ddd7877403b8fbd,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.3934_energy.2026005.json,10764,720cfc746e733d02e66e9cbb91b9ca8e3284ced5d4d3ee690fd6e6e3bcf009ab,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.4271_2015-32-0707.json,10189,e0ed77ea38d7f867e4a1a10fd845da05d98f9bd0bed22d958029f263f5267c2f,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.5334_baw.14.json,2790,1cf57e70b737588483e450d2f68d5f06194d413ccff256ab488fcbf365e1f1d2,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/10.5334_baw.json,14092,32da18b932b2e6d3dcfb75d63fa8a8335030c3bb914861b1502d822d78f83c32,<class 'dict'>4
+data/raw/SIM/crossref_2026-12-15/query_results.txt,3326,6c78e4095bf765e39d4b068d4c93b4a805b3eb6b90b96287b16e6de9bc355fd7,20
+data/raw/SIM/crossref_2026-12-15/verify_log.txt,546,ea577d02de2da19acd2ea8cfce4618c7413cb918dabbfa003deb991af60b6e8b,2
+data/raw/SIM/schmalstieg2014/core.json,232518,6820301062cf4fbe6f136d07b4efb0076c644d561d511504089c004143430f04,error Expecting value: line 1 column 1 (char 0)
+data/raw/TCO/ceew_2025_tco/cost-of-ownership-ceew-2025.pdf,2909821,b6237aa2256b71e8c7085d1490b2a88be860f96c8b7f1bb12dd9f6078c2796d4,
+data/raw/TCO/crossref_search/electric_vehicle_last-mile_delivery_India_cost.json,8247,b6b320616406dc4650f2569a1886d7dc61f127e2f45316632cdeb033cb60b4c8,<class 'dict'>4
+data/raw/TCO/crossref_search/gig_workers_delivery_electric_two-wheeler_India.json,6252,f5d6d4e177f30fbb3e491b923c8154793823e6524305cd2df1b3b8b99b1c4caf,<class 'dict'>4
+data/raw/TCO/crossref_search/total_cost_of_ownership_electric_delivery_vehicles_last_mile.json,12299,b61109b51978fc34d52200052ad196f3aa700871e13587ac741072ae8ed0aa0b,<class 'dict'>4
+data/raw/TCO/crossref_search/total_cost_of_ownership_electric_three-wheeler_India.json,11635,c81f5f2662fcd878a944006775c9b097e219afe2516455ad924999176baa52e0,<class 'dict'>4
+data/raw/TCO/crossref_search/total_cost_of_ownership_electric_two-wheeler_India.json,11943,d4f3606eb600c3f673c9365725900436f7289a8ffd41f650df43218f09fd18c3,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1016_j.jclepro.2023.137933.json,22834,3d250a0c6c041edfada1954fc6d446f23a865de0f40c2561eea93973393aa294,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1016_j.tranpol.2024.05.004.json,30190,52e7a0cc04dc01830008926be09229afffdb562604a88e40b99ad546c3496ed2,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1109_icue55325.2022.10113504.json,6642,40add4c9b2a4a2031a59b1353c6825832fd8c2d318f09519a1c429916bed9758,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1177_0361198120947089.json,11150,3d1a4e37414b2c3fdb5d34d42697c7d42bc2edc649d273b3533c73ca0134b70a,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1177_03611981221077087.json,19210,ff042b5461b0eee92b3270d4936733191e29a584e395ac45ccc34bbd789d339d,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1177_03611981231171916.json,19774,fb6190dfce0cbf18ec5618b03dd1bfbe9e5c66afa66706998a24352f71800f00,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.1177_24551333241294145.json,10936,057ccd76849f016f438ff130875d3f041e5b73ecd348ea9e2a3a0e3594ef7969,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.3390_wevj16010052.json,19434,d469972d9d3c42fc3589cd4263bdadd99d787683d36010a7f0bd21432710e88b,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.3390_wevj16100554.json,29843,d1b36df3dcdbf464946a54a242a1b96ea75d59e46b58706ea28c3ed37ffa6b25,<class 'dict'>4
+data/raw/TCO/crossref_verify/10.4271_13-05-02-0014.json,40220,ccebc76ba025617498a89e197fd441e46630034f5e8f7316642c65fc23c74040,<class 'dict'>4
+data/raw/TCO/icct_2021_swap_vs_charging/cost-compare-india-ice-2ws-nov21.pdf,695443,5f4b9f59bd907608511bfa4a989b94fe7fed0937676ee744a8ddd826f48d3595,
+data/raw/TCO/kerc_2025_tariff_annex9/TariffOrder-2025Annexure-9.pdf,247059,57a678e6ae04498ebd2edbcb1f472e805d7bf2658347cced5b6921fb6225652b,
+data/raw/TCO/loksabha_2026_pmedrive/AU1406.pdf,248663,320be19990dba0aac344b688cd08ee82119c910990ad2f53d142077ac24136af,
+data/raw/TCO/nrdc_asci_2025_hyderabad/hyderabad-fleet-electrification-2025.pdf,8370557,6ea7995c3a6c0f99d7d1d0748e8e82f1fc4fc36696bffd72f9941febb80fab1f,
+data/secondary/BLR_city_profile.csv,8084,4d63ee4e6a2b5efc58983e6b112d0701d26043c5758752d455d1f9895c46de71,Counter({11: 47})
+data/secondary/BLR_climate.csv,32931,9d09834b8a7d6e0336eead4e4cb8b4b1137170dca52e8d8b8aea9322530934f1,Counter({11: 124})
+data/secondary/BLR_delivery_operations.csv,7743,1e4468710d4f1a82dd4d4c89c830f2ba169c6807f59188398414cbc50c38e640,Counter({11: 33})
+data/secondary/BLR_hourly_speed_profile.csv,119979,119e925a37f5b96a8bfbea707f041eaa55573b636429b735b8cffceb83689c28,Counter({11: 288})
+data/secondary/BLR_road_safety.csv,4913,89ffaab8fac3f830d7eabe8694aac55ecd12a7a1be8d36a4ae80ccb727b90538,Counter({11: 26})
+data/secondary/BLR_traffic_speeds.csv,32081,a9935241eff86cf24ce0ee434e995add5f82c93d7dfb50d767894fdc90f7a4d2,Counter({11: 102})
+data/secondary/CHG_bengaluru_charging_stations.csv,14666,ee1e6ca42516f4a8464a52be4fdb743d28ee2a4d2c487b5001d46152cc9b1768,Counter({22: 56})
+data/secondary/CHG_bengaluru_charging_stations.json,36840,1f3e0e09e974876345679876fc274c00b78480d3ef6bb86dc26cc6d61070af4a,<class 'dict'>6
+data/secondary/DEM_distribution_parameters.csv,10555,4f12fb2e1cec5035164433d3b51b2c33db195f0b5b880456dd58f832321b6bb6,Counter({11: 47})
+data/secondary/IND_company_ev_pledges.csv,10588,82f7292924c5331fbeb043dcf64fd32084a57e4a65d40981df5ae0a9ff76b612,Counter({11: 70})
+data/secondary/IND_customer_wtp.csv,1785,10ed906f4b3f0acdea0af179c572115bda7fd1e890b772299e1fcaf858307ed2,Counter({11: 10})
+data/secondary/IND_reliability_metrics.csv,2872,d4a00fe85b063a92f394e0c78833ab30058ebd5ce61d58a22658d0c2651648db,Counter({11: 20})
+data/secondary/IND_rider_survey_findings.csv,8366,70d33d3bdc3e8f9a179c59f6515161228b7936cf39457136cd5e427cc6a1566c,Counter({11: 60})
+data/secondary/SIM_model_coefficients.csv,11980,adb6eac217418c81fb2f1123b9928ef140358fcf50f1e62fea92f279859d2439,Counter({11: 70})
+docs/DATA_SCHEMAS.md,5886,dfabb1437d5336d0bbf0ee2fdbb100dcd63c7ceefbc40e84535b10f4b3a9f63d,111
+docs/PROJECT_ROADMAP.md,3570,3244b75d852ca049b7a446afa5ffbdcf109d3411d4494dd3d8557855e242c1da,43
+literature/matrix_DEM.csv,8040,522bbd137a6278245df33f1755a3602e7ed272c48bca2feaab81f7240c9f384b,Counter({17: 8})
+literature/matrix_IND.csv,12020,70b9d98365cda803a2ba38183bc1f9b128415672a8ae0c9a2b96365deb1a2e52,Counter({17: 17})
+literature/matrix_ORS.csv,40705,b891326d82c3501601f5595c83e4b211b195c4d17e0e1b7f233b64c617135d4c,Counter({17: 49})
+literature/matrix_SIM.csv,9202,6c511a616cb96595066f28d5e161d6c3009b70e36cd9c93db57bd75a1f2eac60,Counter({17: 10})
+literature/prisma_DEM.csv,5059,3dd74dfd9830283b0917063237079773e2864471b1f0abf705fbce2b1805f46b,Counter({10: 17})
+literature/prisma_IND.csv,4841,5bf4010a7ca174b28c0d7ff1f3990357e3a1d87283ccf918c38c5dfec79323e3,Counter({10: 19})
+literature/prisma_SIM.csv,2553,861cb21d8b9a238f2f74799ed6523a369ea2c72cf98a28516551d989904e48cd,Counter({10: 12})
+registry/sources_DEM.csv,9809,df45357c06a30caeaafa27fd51345617e1907af4b6be414ba08c32c83b37ea28,Counter({15: 18})
+registry/sources_IND.csv,35138,0d537be1227635192e3068a97a02e2ad6ea794466e3361a2fe39ce748ba95663,Counter({15: 86})
+registry/sources_ORS.csv,32379,8a9757951ae1710f6b9953b51ab50594f8db37d004c516cb40112dea5d09a462,Counter({15: 54})
+registry/sources_POL.csv,39350,fa00336b52094358125aec10908bfd8f850dc1db28f82206e505307c76899226,Counter({15: 95})
+registry/sources_SIM.csv,13878,1168a97772c7ecdffc21ce60083b9663ac058979d9c64f5e31325b5f273f2d6f,Counter({15: 28})
+scripts/collection/CHG_build_tables.py,81861,4d57bb0113b33425cedaff4698fae06cd28bc384decd485ac3d13cf60ea0cae9,
+scripts/collection/CHG_crossref_verify.py,2185,3d371ffbecac945a778dc9195fe0078a96674a1a0ce1050958444b11931b99a3,
+scripts/collection/CHG_fetch_overpass_ocm.sh,1254,1c7fd8d320fbbcb69f83e43f9db82df36dbbe52faf621a7a908d91899390c007,13
+scripts/collection/CHG_process_overpass.py,2445,38ae2fedd2bfa627b6fcc2d760000b11fdb482910885224578ee7a61253256ff,
+scripts/collection/DAT_check_urls.sh,365,94d2b1283c57add2abc0d989e727ed6b70a0fa19e9a6b5c0d66736263e8a0a7a,8
+scripts/collection/DAT_inspect_samples.py,2650,7f9f79fe4a45ad1699265787c2041f822f82b4e8607cf75dbf9d7e4792118b51,
+scripts/collection/DEM_analyse_mdrplib.py,3202,a5d658f4b25f50da542aa7f44d729dcd6fb32aaa3c664e2a361ab45590d3a5bb,
+scripts/collection/DEM_fetch_mdrplib.sh,407,1629f645ac34c9e169263faacba3aa01762eb660679ee7e768f5d6288488023c,10
+scripts/collection/DEM_verify_crossref.py,1480,b8feef81284605a2234980b6fc5a28efd902e7903a6bc42709d32c12ad422e16,
+scripts/collection/IND_crossref_verify.py,2307,66418378e45f0856d901c2c16cf708b6fab3f64108a064baef949d0816b7a5db,
+scripts/collection/INT_build_tables.py,73418,430957eea396e47bf8c754930eda429a9e15aec6069c593eec8df89378285d1a,
+scripts/collection/INT_crossref_verify.py,1373,df7ccdd61cd328dc9c23686ff4c5225f4eaa3b2bab9753a9aaa9b9fd758d28de,
+scripts/collection/INT_crossref_verify2.py,964,db2e1ebeb32553da02bbfb9384598bacac32a3d455e9e45ad02716c68d4b4f8c,
+scripts/collection/MKT_build_tables.py,82727,07a9b4b1ee6fdde3633531a6559027a496d6a98fb71cb9a878d52ee4d636b972,
+scripts/collection/blr_build_hourly_and_climate.py,3355,63db3ebd61ef0ff51d99856b609684277dfd2eb73a8a3d72f67238d1a38657c5,
+scripts/collection/blr_climate_monthly.py,2076,9c380d032184e5572104ae390b4776252df1ee82ee728e04edea93824418c6f4,
+scripts/collection/blr_tomtom_extract.py,1519,20bc1bb82b7ca4ecd67462ee53228ea16c270afde445da81bbc7ca653b419220,
+scripts/collection/blr_tomtom_profiles.py,1828,3cf68c8d4c857b8ef0016b354fd7a29f393f80bf56ace7b0e6e28490437e3739,
+scripts/collection/blr_tomtom_props_explore.py,637,2c9e95a4e944e36636deaa73e6f7047fc5f7de73b516a66655ca849a8b848f53,
+scripts/collection/blr_write_secondary_manual.py,33227,d5bbbfe6a33088a1288e98d16c69db5c4b40356bbe4ba7655406a21d09cf0d32,
+scripts/collection/download_POL.sh,3400,8931801fdb9c05a3632442e3e8ac4421dad9abc5f102d889cd1ceb62498d91fd,43
+scripts/collection/ors_build_tables.py,62304,cc7491692dfd502e660937f81b657fad45e6099626c98631f3b59ffe1ded972a,
+scripts/collection/ors_openalex_search.py,1110,111550d9affb8101a8302a45288d84bd86a705d2728161737426f29d4c583e96,
+scripts/collection/ors_s2_batch.py,970,8fdf0a280a2f07d74c1128388f2ca53f551704e972a1e8c070fd5ba06ae2406f,
+scripts/collection/ors_verify_dois.py,1898,07bc25a143858163c26cb269d47ca1c71f0c93e2aa3160ff5aa8205c45f5ab86,
+scripts/collection/sim_crossref_query.py,688,b4f0259f884cd83a34e24dc10fe26d083c57da304f7aa5745bef2fe5e94221a2,
+scripts/collection/sim_verify_crossref.py,954,141a761f258c7f29afebcb08fedd542d6cda7f5dcafcdfe4fbb4ca78604a1cce,
+scripts/collection/tco_build_tables.py,83622,2c5e45f69cff582fe87f16b347573d0f73f5c53944789cbae4b1dfb2f1c8b35c,
+scripts/collection/tco_crossref_verify.py,967,a6cef25a85620a8193928a179c5f1dce35a225ce778b8cb657a0a4febd91babe,
+scripts/collection/tco_download_reports.sh,1132,e120eb5a92406a4f6e31e989557617a493b7901f92556471ef9388f994fa3ec8,9

@@ -1,0 +1,7 @@
+# Research changelog
+- 2026-12-15 · Inventoried original files, identified dormant research, preserved originals and recorded parse failures.
+- 2026-12-15 · Recovered CHG, MKT, TCO and INT exports from the existing table writers. Verified selected claims against ICCT, KERC, CEA, Bain, YouGov, MDPI and Swiggy evidence.
+- 2026-12-15 · DAT catalogue and POL clause review saved. Matched the foundational ORS papers to archived Crossref works, recovered search excerpts and recomputed MDRP summaries. Located BLR-035 and BLR-045 in Mint. Corrected POL-058 in consolidated registry.
+- 2026-12-15 · BLR crosswalk and independent traffic and climate checks complete. Checked 433 public HTTPS links with HEAD, recovered eight additional Crossref works, traced nine more BLR citations, checked AIJFR Tables 3–4 and corrected the review's monthly operating sums. Added a paired range report, charger efficiency claim, launch price and petrol factor. Compiled the inventory and separated checks from inherited evidence.
+- 2026-12-15 · Archived and checked NCAER p.68, ICCT Table 1, Piaggio, Swiggy and Mint. Added waiting-time rows, 33 missing inputs, fieldwork requirements and E1–E10 designs. Recomputed monthly and rush-hour checks. Consolidated the literature survey, international comparisons, QA and completion summary. Eight held rows remain excluded.
+- 2026-12-15 · Prepared GitHub handoff, clone-only validation and missing-archive guard. Research counts unchanged.

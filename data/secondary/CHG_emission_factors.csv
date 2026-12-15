@@ -1,0 +1,59 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+grid_emission_factor_weighted_avg,India grid FY2024-25 (CEA v21.0),0.71,,,tCO2/MWh,official_statistic,India,2025,CHG-002,"Incl. RES and captive injection, adjusted for cross-border transfers; CO2 only; 1234.19 Mt / 1739.06 BU"
+grid_emission_factor_operating_margin,India grid FY2024-25 (CEA v21.0),0.961,,,tCO2/MWh,official_statistic,India,2025,CHG-002,Simple OM
+grid_emission_factor_build_margin,India grid FY2024-25 (CEA v21.0),0.512,,,tCO2/MWh,official_statistic,India,2025,CHG-002,Incl. RE
+grid_emission_factor_combined_margin,India grid FY2024-25 (CEA v21.0),0.736,,,tCO2/MWh,official_statistic,India,2025,CHG-002,50:50 OM/BM
+grid_emission_factor_weighted_avg,India grid FY2023-24,0.727,,,tCO2/MWh,official_statistic,India,2024,CHG-002,CCTS baseline year; unchanged in v20-v22
+grid_emission_factor_weighted_avg,India grid FY2013-14,0.774,,,tCO2/MWh,official_statistic,India,2014,CHG-002,Decade trend start (Annexure I)
+grid_emission_factor_weighted_avg,India grid FY2025-26 (CEA v22.0),0.675,,,tCO2/MWh,official_statistic,India,2026,CHG-003,Latest; 0.678 excluding imports; v22 restates FY2024-25 total CO2 as 1235.96 Mt (0.710 unchanged)
+grid_emission_factor_operating_margin,India grid FY2025-26 (CEA v22.0),0.963,,,tCO2/MWh,official_statistic,India,2026,CHG-003,
+grid_emission_factor_build_margin,India grid FY2025-26 (CEA v22.0),0.446,,,tCO2/MWh,official_statistic,India,2026,CHG-003,
+grid_emission_factor_combined_margin,India grid FY2025-26 (CEA v22.0),0.705,,,tCO2/MWh,official_statistic,India,2026,CHG-003,
+grid_wtt_emission_factor,India electricity (ICCT 2021 assumption),767,,,gCO2e/kWh,assumed_in_source,India,2021,CHG-041,"Life-cycle incl. T&D losses, IEA STEPS mix"
+ice_2w_fleet_avg_tailpipe_co2,new ICE 2W fleet FY2018-19,41.2,,,gCO2/km,modelled_estimate,India,2019,CHG-041,Fleet average from fuel consumption
+tailpipe_co2,ICE scooter 109.5 cc,43.4,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,TTW; 2.2 L/100 km
+tailpipe_co2,ICE small motorcycle 97.2 cc,38.3,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,TTW; 1.8 L/100 km
+lifecycle_ghg,ICE scooter 109.5 cc,60.9,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,"WTT 12.8 + TTW 43.4 + vehicle 4.7; 120,000 km lifetime"
+lifecycle_ghg,Electric scooter 2.9 kWh,37.5,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,WTT 31.7 + vehicle 4.2 + battery 1.7; 3.7 kWh/100 km; 38.4% saving vs ICE
+lifecycle_ghg,Electric motorcycle 3.5 kWh,35.7,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,34.1% saving vs ICE motorcycle (54.2)
+lifecycle_ghg,ICE small motorcycle 97.2 cc,54.2,,,gCO2e/km,modelled_estimate,India,2021,CHG-041,
+e2w_energy_consumption,Electric scooter (ICCT assumption),37,,,Wh/km,assumed_in_source,India,2021,CHG-041,3.7 kWh/100 km; e-motorcycle 41 Wh/km
+lifecycle_ghg_reduction,Electric scooter vs gasoline (2021 registration),44,38,50,%,modelled_estimate,India,2021,CHG-042,Range depends on grid trajectory; 50-70% for 2030 registrations
+lifecycle_ghg,Petrol scooter (private),74,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,ITF
+lifecycle_ghg,"Electric scooter (private), constant energy mix",50.2,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,"46 under Intended Policy Scenario, 44 Net Zero"
+lifecycle_ghg,Petrol scooter (shared),71,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,Shared/high-mileage use case closest to delivery
+lifecycle_ghg,"Electric scooter (shared), constant energy mix",47.6,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,
+lifecycle_ghg,Diesel 3W commercial,177,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,Lifetime 49 tCO2e
+lifecycle_ghg,CNG 3W commercial,128,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,Lifetime 36 tCO2e
+lifecycle_ghg,"Electric 3W commercial, constant energy mix",85,,,gCO2e/vkm,modelled_estimate,India,2023,CHG-043,"75 under IPS, 70 Net Zero; lifetime 24 tCO2e"
+tailpipe_co2,2W fleet Bengaluru,47,,,gCO2/km,modelled_estimate,Bengaluru,2021,CHG-045,48.8 km/L x 2272 gCO2/L (from Peshin et al. 2022)
+tailpipe_co2,3W fleet Bengaluru,125,,,gCO2/km,modelled_estimate,Bengaluru,2021,CHG-045,21.5 km/L x 2692 g/L (CNG factor from Peshin et al.; unit labelled L in source)
+daily_distance,2W Bengaluru fleet,40,,,km/day,assumed_in_source,Bengaluru,2021,CHG-045,"14,600 km/yr"
+daily_distance,3W Bengaluru fleet,120,,,km/day,assumed_in_source,Bengaluru,2021,CHG-045,"42,000 km/yr (as stated)"
+lifecycle_ghg,ICE 2W class-1 (109 kg),73.8,,,gCO2eq/km,modelled_estimate,India,2022,CHG-063,Production+recycling ~1.1 tCO2eq; e-2W ~20% lower GHG
+lifecycle_ghg_reduction,Electric 2W vs ICE 2W,20,,,%,modelled_estimate,India,2022,CHG-063,
+lifecycle_ghg_per_vehicle,Electric 2W models (India market clusters),5179.6,3690.5,6668.73,kgCO2e per vehicle,modelled_estimate,India,2025,CHG-071,"15 yr x 9,750 km/yr (=25-46 gCO2e/km derived); central value is midpoint; +19% under coal-based mix"
+lifecycle_ghg_reduction_freight,BEV freight fleet (2W/3W/trucks) Chennai,50.3,,,%,modelled_estimate,Chennai,2022,CHG-064,Complete LCA with real-world emission factors
+bs6_reduction_co,BS-VI vs older freight vehicles,20.3,,,% tailpipe CO,modelled_estimate,Chennai,2022,CHG-064,HC+NOx reduction 74.5%
+emission_factor_nox,2W 4-stroke petrol (in-use),0.39,,,g/km,assumed_in_source,India,2022,CHG-062,"Peshin et al. Table 3 (preprint); PM 0.011, CO 1.403 g/km"
+emission_factor_pm,2W 4-stroke petrol (in-use),0.011,,,g/km,assumed_in_source,India,2022,CHG-062,
+emission_factor_nox,3W CNG (in-use),0.07,,,g/km,assumed_in_source,India,2022,CHG-062,PM 0.012 g/km
+grid_co2_reduction_needed,India states,45,38,52,%,modelled_estimate,India,2022,CHG-062,Grid CO2 cut needed for widespread electrification to make sense (all vehicle classes)
+grid_pm_intensity,India grid 2020 (ICCT estimate),190,,,mg/kWh,modelled_estimate,India,2020,CHG-046,Cited by CATF
+grid_nox_intensity,India grid 2020 (ICCT estimate),3910,,,mg/kWh,modelled_estimate,India,2020,CHG-046,
+upstream_pm_per_km,Electric 2W,6.5,6,7,mg/km,modelled_estimate,India,2022,CHG-046,"vs BS-VI 2W limit 4.5 mg/km (limit, not real-world)"
+upstream_nox_per_km,Electric 2W,125,120,130,mg/km,modelled_estimate,India,2022,CHG-046,"vs BS-VI 2W limit 60 mg/km; emitted at power plants, not at street level"
+upstream_nox_per_km,Electric 3W,252.5,245,260,mg/km,modelled_estimate,India,2022,CHG-046,vs 85 mg/km limit for conventional 3W
+annual_energy_use,Electric 3W,3000,,,kWh/year,assumed_in_source,India,2022,CHG-046,
+battery_production_emissions,NMC 622 (Bieker 2021),68,,,kgCO2e/kWh,assumed_in_source,India,2025,CHG-044,Assumption compiled in ICCT review
+battery_production_emissions,generic (ICCT 2W briefing),69,,,kgCO2e/kWh,assumed_in_source,India,2021,CHG-041,
+battery_production_emissions,NMC 111 (Gadepalli et al. 2023 / ITF),93,,,kgCO2e/kWh,assumed_in_source,India,2025,CHG-044,
+battery_production_emissions,NMC 622 (Abdul-Manan et al. 2022),124.5,,,kgCO2e/kWh,assumed_in_source,India,2025,CHG-044,
+battery_production_emissions,NMC (Das 2022),164,,,kgCO2e/kWh,assumed_in_source,India,2025,CHG-044,
+battery_production_emissions,LFP (Das 2022),297,,,kgCO2e/kWh,assumed_in_source,India,2025,CHG-044,"Outlier; higher than NMC, contrary to most LCAs"
+battery_production_emissions,"NMC811 made in India, coal-based assembly",97.5,95,100,kgCO2e/kWh,modelled_estimate,India,2026,CHG-072,Preprint; relocating material synthesis to RE-rich states lowers to 76.3
+battery_production_emissions,"NMC532 cell+module+pack, Indian mix",72,,,kgCO2e/kWh,modelled_estimate,India,2026,CHG-075,
+battery_production_emissions,"LFP cell+module+pack, Indian mix",56,,,kgCO2e/kWh,modelled_estimate,India,2026,CHG-075,~22% lower than NMC532
+battery_recovery_target_ev,BWMR 2022 recyclers (EV batteries),90,70,90,% of dry weight,official_statistic,India,2027,CHG-047,"70% 2024-25, 80% 2025-26, 90% from 2026-27"
+battery_collection_target_ev,BWMR 2022 producers,70,,,% of batteries placed on market,official_statistic,India,2028,CHG-047,"By 2027-28; 2W/3W first compliance year 2026-27, 7-year cycle (CHG-048)"
+recycled_content_mandate,BWMR 2022 (2nd amendment 2024),20,5,20,% of dry weight,official_statistic,India,2031,CHG-047,5% 2027-28 rising to 20% by 2030-31

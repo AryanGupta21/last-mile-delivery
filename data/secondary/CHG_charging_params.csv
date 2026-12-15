@@ -1,0 +1,42 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+battery_capacity,Ather 450X (161 km IDC),3.5,,,kWh,manufacturer_claimed,India,2026,CHG-031,Installed capacity
+home_charge_time_0_80,Ather 450X 3.5 kWh,192,,,min,manufacturer_claimed,India,2026,CHG-031,Spec sheet Jun 2026: 3 h 12 min; ideal conditions
+home_charge_time_0_100,Ather 450X 3.5 kWh,315,,,min,manufacturer_claimed,India,2026,CHG-031,5 h 15 min; last 20% takes ~123 min vs 192 min for first 80% => CC-CV taper
+home_charge_time_0_80,Ather 450X 3.5 kWh (900 W portable charger),270,,,min,manufacturer_claimed,India,2026,CHG-033,FAQ: 'around 4 hr 30 min' - conflicts with spec sheet 3 h 12 min
+home_charge_time_0_100,Ather 450X 3.5 kWh (900 W portable charger),345,,,min,manufacturer_claimed,India,2026,CHG-033,FAQ: 'around 5 hr 45 min' - conflicts with spec sheet 5 h 15 min
+home_charge_time_0_80,Ather 450X 2.9 kWh,180,,,min,manufacturer_claimed,India,2026,CHG-031,3 h
+home_charge_time_0_100,Ather 450X 2.9 kWh,270,,,min,manufacturer_claimed,India,2026,CHG-031,4 h 30 min
+home_charge_time_0_80,Ather 450S 2.9 kWh,330,,,min,manufacturer_claimed,India,2026,CHG-031,5 h 30 min; slower (450 W) charger implied
+home_charge_time_0_100,Ather 450S 2.9 kWh,465,,,min,manufacturer_claimed,India,2026,CHG-031,7 h 45 min
+home_charger_power,Ather 450/Rizta portable charger,900,450,900,W,manufacturer_claimed,India,2026,CHG-032,450 W or 900 W depending on variant
+home_charge_time_0_80,Ather Rizta (450 W charger variant),360,,,min,manufacturer_claimed,India,2026,CHG-032,6 h; page does not state which battery (2.7/2.9/3.5 kWh) each time belongs to
+home_charge_time_0_80,Ather Rizta (900 W charger variant),205,,,min,manufacturer_claimed,India,2026,CHG-032,3 h 25 min
+home_charge_time_0_100,Ather Rizta (450 W charger variant),445,,,min,manufacturer_claimed,India,2026,CHG-032,7 h 25 min
+home_charge_time_0_100,Ather Rizta (900 W charger variant),270,,,min,manufacturer_claimed,India,2026,CHG-032,4 h 30 min
+fast_charge_range_added_per_10min,Ather 450X 161 km on Ather Grid 3.0,30,,,km per 10 min,manufacturer_claimed,India,2026,CHG-031,Only between 20-50% SoC under ideal conditions; 15 km per 10 min for other variants
+home_charge_time_0_80,TVS iQube 2.3 kWh,170,,,min,manufacturer_claimed,India,2026,CHG-035,2 h 50 min
+home_charge_time_0_80,TVS iQube 3.1 kWh,243,,,min,manufacturer_claimed,India,2026,CHG-035,Website 4 h 03 min
+home_charge_time_0_80,TVS iQube 3.1 kWh (650 W off-board charger),270,,,min,manufacturer_claimed,India,2026,CHG-035,Owner's manual: 80% SoC ~4.5 h with 650 W charger at 220 V - conflicts with website value (charger differs)
+home_charge_time_0_80,TVS iQube 3.5 kWh,270,,,min,manufacturer_claimed,India,2026,CHG-035,Comparison table 4 h 30 min; variant card says 4 h 40 min
+home_charge_time_0_80,TVS iQube S 4.7 kWh,240,,,min,manufacturer_claimed,India,2026,CHG-035,4 h
+home_charge_time_0_80,TVS iQube ST 5.3 kWh (950 W charger),258,,,min,manufacturer_claimed,India,2026,CHG-035,4 h 18 min
+usable_vs_installed_energy,TVS iQube 3.5 kWh pack label,1.59,,,kWh usable per 1.81 kWh pack,manufacturer_claimed,India,2026,CHG-035,"Pack label: installed 1810 Wh, usable 1590 Wh (88%); two packs per vehicle"
+fast_charge_time_0_80,"Vida VX2 (9Px2 battery, 2 x 2.16 kWh)",65,,,min,manufacturer_claimed,India,2026,CHG-036,Fast charger on vehicle
+fast_charge_time_0_100,"Vida VX2 (9Px2 battery, 2 x 2.16 kWh)",150,,,min,manufacturer_claimed,India,2026,CHG-036,Last 20% takes 85 min vs 65 min for first 80% - strong taper evidence
+portable_charger_power,Vida VX2,1000,580,1000,W,manufacturer_claimed,India,2026,CHG-036,580 W or 1 kW portable charger by variant
+battery_capacity,Mahindra Treo Zor (cargo e-3W L5N),7.37,,,kWh,manufacturer_claimed,India,,CHG-037,48 V Li-ion; payload 500-578 kg; typical range 80 km
+charge_time_full,Mahindra Treo Zor,230,,,min,manufacturer_claimed,India,,CHG-037,3 h 50 min at standard conditions; 15 A off-board charger
+battery_capacity,Piaggio Ape E-Xtra FX Max (cargo e-3W L5N),8,,,kWh,manufacturer_claimed,India,2023,CHG-038,51.2 V Li-ion; payload 506 kg; on-road range 115+/-5 km
+charger_power,Piaggio Ape E-Xtra FX Max home charger,3,,,kW,manufacturer_claimed,India,2023,CHG-038,48 V / 3000 W off-board charger
+charge_time_full,Piaggio Ape E-Xtra FX Max,225,,,min,manufacturer_claimed,India,2023,CHG-038,3 h 45 min
+battery_capacity,Bajaj Maxima XL Cargo E-TEC 12.0,11.8,,,kWh,manufacturer_claimed,India,,CHG-039,"LFP; 183 km ARAI range; on-board charger, 16 A socket"
+charge_time_full,Bajaj Maxima XL Cargo E-TEC 12.0,350,,,min,manufacturer_claimed,India,,CHG-039,5 h 50 min
+charge_time_0_80,Bajaj Maxima XL Cargo E-TEC 12.0,240,,240,min,manufacturer_claimed,India,,CHG-039,'<4 Hrs - 80%' (upper bound)
+battery_capacity,Bajaj Maxima Cargo E-TEC 9.0,8.9,,,kWh,manufacturer_claimed,India,,CHG-039,LFP; 149 km ARAI range
+charge_time_full,Bajaj Maxima Cargo E-TEC 9.0,270,,,min,manufacturer_claimed,India,,CHG-039,4 h 30 min; '<3 Hrs - 80%'
+battery_capacity,Euler HiLoad EV,13,,,kWh,manufacturer_claimed,India,2025,CHG-040,Compiled by charger company; OEM liquid-cooled pack
+ac_charge_time,Euler HiLoad EV (3.3 kW AC),240,,,min,manufacturer_claimed,India,2025,CHG-040,4 h at 3.3 kW
+dc_fast_charge_time,Euler HiLoad EV (30 kW DC),45,,,min,manufacturer_claimed,India,2025,CHG-040,45 min at 30 kW (SoC window not stated)
+plug_in_downtime_slow,generic e-2W/e-3W,270,240,300,min,assumed_in_source,India,2026,CHG-011,CEEW Table 2: slow charging 4-5 h
+plug_in_downtime_fast,generic e-2W/e-3W,60,,,min,assumed_in_source,India,2026,CHG-011,CEEW: fast charging ~1 h
+plug_in_charge_time,generic e-auto (e-3W),180,60,300,min,assumed_in_source,India,2024,CHG-022,"AEEE 2020: minimum 1 h for plug-in; WRI India e-auto guidebook (2024) states 1 h (DC) to 5 h - range reported, central value not given (midpoint here)"

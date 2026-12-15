@@ -1,0 +1,3 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+range_claimed,TVS iQube 2.2 kWh,75,,,km,manufacturer_claimed,India,,MKT-087,Earlier variant as reported by Autocar. Test loading and year unresolved.
+range_eco_test,TVS iQube 2.2 kWh,76.4,,,km,experimentally_measured,India,,MKT-087,Earlier variant as reported by Autocar. Test loading and year unresolved.

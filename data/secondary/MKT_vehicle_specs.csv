@@ -1,0 +1,115 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+battery_capacity,TVS iQube 2.3 kWh,2.3,,,kWh,manufacturer_claimed,India,2026,MKT-053,Installed capacity
+range_idc,TVS iQube 2.3 kWh,114,,,km,manufacturer_claimed,India,2026,MKT-053,IDC
+top_speed,TVS iQube 2.3 kWh,68,,,km/h,manufacturer_claimed,India,2026,MKT-053,
+price_ex_showroom,TVS iQube 2.3 kWh,94434,,,INR,manufacturer_claimed,India,2026,MKT-053,'Starting from' price shown on site; city/subsidy basis not stated
+battery_capacity,TVS iQube 3.1 kWh,3.1,,,kWh,manufacturer_claimed,India,2026,MKT-053,Installed capacity
+range_idc,TVS iQube 3.1 kWh,123,,,km,manufacturer_claimed,India,2026,MKT-053,IDC
+top_speed,TVS iQube 3.1 kWh,82,,,km/h,manufacturer_claimed,India,2026,MKT-053,
+price_ex_showroom,TVS iQube 3.1 kWh,100000,,,INR,manufacturer_claimed,India,2026,MKT-053,'Starting from' price shown on site; city/subsidy basis not stated
+battery_capacity,TVS iQube 3.5 kWh,3.5,,,kWh,manufacturer_claimed,India,2026,MKT-053,Installed capacity
+range_idc,TVS iQube 3.5 kWh,145,,,km,manufacturer_claimed,India,2026,MKT-053,IDC
+top_speed,TVS iQube 3.5 kWh,82,,,km/h,manufacturer_claimed,India,2026,MKT-053,
+price_ex_showroom,TVS iQube 3.5 kWh,108993,,,INR,manufacturer_claimed,India,2026,MKT-053,'Starting from' price shown on site; city/subsidy basis not stated
+battery_capacity,TVS iQube 4.7 kWh,4.7,,,kWh,manufacturer_claimed,India,2026,MKT-053,Installed capacity
+range_idc,TVS iQube 4.7 kWh,175,,,km,manufacturer_claimed,India,2026,MKT-053,IDC
+top_speed,TVS iQube 4.7 kWh,82,,,km/h,manufacturer_claimed,India,2026,MKT-053,
+price_ex_showroom,TVS iQube 4.7 kWh,117642,,,INR,manufacturer_claimed,India,2026,MKT-053,'Starting from' price shown on site; city/subsidy basis not stated
+battery_capacity,TVS iQube 5.3 kWh,5.3,,,kWh,manufacturer_claimed,India,2026,MKT-053,Installed capacity
+range_idc,TVS iQube 5.3 kWh,212,,,km,manufacturer_claimed,India,2026,MKT-053,IDC
+top_speed,TVS iQube 5.3 kWh,82,,,km/h,manufacturer_claimed,India,2026,MKT-053,
+price_ex_showroom,TVS iQube 5.3 kWh,158834,,,INR,manufacturer_claimed,India,2026,MKT-053,'Starting from' price shown on site; city/subsidy basis not stated
+range_real_world,"TVS iQube S (3.04 kWh, 2022)",107.2,,,km,experimentally_measured,Mumbai,2022,MKT-043,Eco mode run-to-empty; 96 km in Power mode
+range_real_world,"TVS iQube S (3.04 kWh, 2022)",114.76,,,km,experimentally_measured,India,2022,MKT-047,ZigWheels drain test
+range_real_world,"TVS iQube S (3.04 kWh, 2022)",101,,,km,experimentally_measured,India,2022,MKT-048,Mixed Eco+Sport; claimed 145 km at the time
+battery_capacity,Ather Rizta (top variant),3.5,,,kWh,manufacturer_claimed,India,2025-09,MKT-054,Spec sheet: 2.7/2.9/3.5 kWh
+battery_capacity,Ather Rizta (top variant),3.7,,,kWh,manufacturer_claimed,India,2025-08,MKT-055,Brochure: 2.7/2.9/3.7 kWh -- conflicts with spec sheet
+range_idc,Ather Rizta (top variant),161,,,km,manufacturer_claimed,India,2025-09,MKT-054,123 km for 2.9 kWh
+range_idc,Ather Rizta (top variant),159,,,km,manufacturer_claimed,India,2025-08,MKT-055,Brochure figure
+range_truerange_eco,Ather Rizta (2.9 / top),,100,125,km,manufacturer_claimed,India,2025,MKT-054,Manufacturer 'SmartEco/TrueRange' real-world estimate
+top_speed,Ather Rizta,80,,,km/h,manufacturer_claimed,India,2025,MKT-054,Peak power 4.3 kW
+range_idc,Ather 450X Gen 3 (3.7 kWh),146,,,km,manufacturer_claimed,India,2022,MKT-048,Company-claimed range per Overdrive; TrueRange claim 105 km (MKT-045)
+range_real_world,Ather 450X Gen 3 (3.7 kWh),115.5,,,km,experimentally_measured,India,2022,MKT-045,Eco; 98.2 km in Sport
+range_real_world,Ather 450X Gen 3 (3.7 kWh),142,,,km,experimentally_measured,India,2022,MKT-047,"ZigWheels, 75 kg rider"
+range_real_world,Ather 450X Gen 3 (3.7 kWh),109,,,km,experimentally_measured,India,2022,MKT-048,"Mixed Eco+Sport; calculated Eco 121, Sport 98"
+range_real_world,Ather 450X Gen 2 (2.9 kWh),80.1,,,km,experimentally_measured,India,2021,MKT-045,"Autocar 2021 road test: Eco 80.1 km, Warp 50.9 km; Autocar Gen 2 Sport 74 km (MKT-045); ZigWheels 91.4 km (MKT-047)"
+energy_consumption,"Ather-450X-class e-2W (3.7 kWh, 112 kg + 88 kg payload)",23.7,23.59,23.72,Wh/km,experimentally_measured,India,2024,MKT-071,"Bench rig replaying 900 s real-world cycle (mean 47.5 km/h), 15-40 degC; 23.59 at 15 degC"
+range_predicted_real_world,Ather-450X-class e-2W (3.7 kWh),114.53,112.41,114.84,km,experimentally_measured,India,2024,MKT-071,"At 25 degC; 112.41 at 15 degC, 114.68 at 40 degC; certified 146 km"
+battery_capacity,Ola S1 Pro Gen 1,3.97,,,kWh,manufacturer_claimed,India,2022,MKT-044,
+range_idc,Ola S1 Pro Gen 1,181,,,km,manufacturer_claimed,India,2022,MKT-048,Company-claimed; Ola's own real-world claim 120-135 km
+range_real_world,Ola S1 Pro Gen 1,127,,,km,experimentally_measured,India,2022,MKT-044,Normal mode; 102 km Sport; range readout dropped 10->0 km abruptly
+range_real_world,Ola S1 Pro Gen 1,141,,,km,experimentally_measured,India,2022,MKT-047,ZigWheels
+range_real_world,Ola S1 Pro Gen 1,104,,,km,experimentally_measured,India,2022,MKT-048,Mixed Eco+Sport
+battery_capacity,Ola S1 Pro Gen 3 4 kWh,4,,,kWh,manufacturer_claimed,India,2026,MKT-056,3 kWh variant: IDC 176 km
+range_idc,Ola S1 Pro Gen 3 4 kWh,242,,,km,manufacturer_claimed,India,2026,MKT-056,
+top_speed,Ola S1 Pro Gen 3 4 kWh,125,,,km/h,manufacturer_claimed,India,2026,MKT-056,Peak 11 kW
+price_ex_showroom,Ola S1 Pro Gen 3,130999,,,INR,manufacturer_claimed,India,2026,MKT-056,'Starting at'
+battery_capacity,Bajaj Chetak C2501,2.5,,,kWh,manufacturer_claimed,India,2026,MKT-046,
+range_idc,Bajaj Chetak C2501,113,,,km,manufacturer_claimed,India,2026,MKT-046,
+range_real_world,Bajaj Chetak C2501,86.5,,,km,experimentally_measured,Mumbai,2026,MKT-046,"Sport mode, South Mumbai loop; 77% of IDC"
+energy_consumption,Bajaj Chetak C2501,28.9,,,Wh/km,experimentally_measured,Mumbai,2026,MKT-046,Converted by us from reported 34.6 km/kWh
+price_ex_showroom,Bajaj Chetak C2501,105000,,,INR,manufacturer_claimed,Mumbai,2026,MKT-046,Ex-showroom Mumbai before subsidies
+range_real_world,"Bajaj Chetak (2.88 kWh, 2022)",104.5,,,km,experimentally_measured,Mumbai,2022,MKT-043,Eco; ZigWheels 113.89 km; Overdrive 85 km mixed
+range_idc,Hero VIDA VX2 Plus 4.4 kWh (2x2.2),187,,,km,manufacturer_claimed,Nepal/India,2026,MKT-057,Owner manual
+range_wmtc,Hero VIDA VX2 Plus 4.4 kWh,139,,119,km,manufacturer_claimed,Nepal/India,2026,MKT-057,139 Eco / 119 Ride; WMTC = 74% of IDC
+range_real_world_claimed,Hero VIDA VX2 Plus 4.4 kWh,140,,,km,manufacturer_claimed,Nepal/India,2026,MKT-057,Manufacturer's stated real-world range = 75% of IDC
+range_idc,Hero VIDA VX2 Go 2.2 kWh,93,,,km,manufacturer_claimed,Nepal/India,2026,MKT-057,
+range_wmtc,Hero VIDA VX2 Go 2.2 kWh,68.57,,63,km,manufacturer_claimed,Nepal/India,2026,MKT-057,68.57 Eco / 63 Ride; 74% of IDC
+range_real_world_claimed,Hero VIDA VX2 Go 2.2 kWh,75,,,km,manufacturer_claimed,Nepal/India,2026,MKT-057,81% of IDC
+range_real_world_claimed,Hero VIDA VX2 Go 3.4 kWh,100,,,km,manufacturer_claimed,India,2025,MKT-058,"'up to'; top speed 70 km/h; effective price INR 1,02,000; BaaS INR 0.90/km"
+battery_capacity,Okinawa Dual 100 (delivery scooter),3.12,,,kWh,manufacturer_claimed,India,2026,MKT-059,"Detachable Li-ion, 60 V"
+range_claimed,Okinawa Dual 100,129,,,km,manufacturer_claimed,India,2026,MKT-059,"Eco, 'ideal test conditions'"
+payload,Okinawa Dual 100,150,,,kg,manufacturer_claimed,India,2026,MKT-059,Loading capacity
+top_speed,Okinawa Dual 100,60,,,km/h,manufacturer_claimed,India,2026,MKT-059,
+price_ex_showroom,Okinawa Dual 100,119085,,,INR,manufacturer_claimed,India,2026,MKT-059,
+cargo_capacity,Yulu DeX GR (low-speed),15,,,kg,manufacturer_claimed,India,2026,MKT-060,Goods carrier capacity
+top_speed,Yulu DeX (low-speed),25,,,km/h,manufacturer_claimed,India,2025,MKT-031,"Low-speed class, no licence/registration needed"
+battery_capacity,Yulu fleet (most bikes),1,,,kW (as printed; likely kWh),news_reported,India,2026,MKT-033,Unit as printed on as-is submission; swappable; stations every ~2 km
+energy_consumption,"Hero Nyx e5 (low-speed delivery, FY2018/19)",27,,,Wh/km,manufacturer_claimed,India,2019,MKT-072,"1.3 kWh, 50 km, 40 km/h, 77 kg"
+energy_consumption,Hero Nyx ER (FY2018/19),27,,,Wh/km,manufacturer_claimed,India,2019,MKT-072,"2.7 kWh, 100 km, 42 km/h"
+energy_consumption,"TVS iQube (2.3 kWh, FY2018/19 data)",30,,,Wh/km,manufacturer_claimed,India,2019,MKT-072,75 km range in table
+energy_consumption,Ather 450 Plus (2.7 kWh),25,,,Wh/km,manufacturer_claimed,India,2019,MKT-072,107 km
+energy_consumption,Typical Indian e-2W,20,,,Wh/km,modelled_estimate,India,2019,MKT-072,'about 2 kWh/100 km'
+energy_consumption_per_pkm,e-2W (mostly low-speed) West Bengal,28.67,,,Wh/pkm,experimentally_measured,West Bengal,2022,MKT-073,Per passenger-km
+energy_consumption_per_pkm,e-3W West Bengal,43.25,,,Wh/pkm,experimentally_measured,West Bengal,2022,MKT-073,Per passenger-km; mostly e-rickshaw
+real_world_penalty_bev,Generic BEV (assumption),40,,,% over type-approval,assumed_in_source,India,2022,MKT-072,"ICE/HEV 20%; plus India-average temperature penalty BEV 6%, ICE 4%"
+fuel_economy_claimed,Honda Activa 6G (110 cc),59.5,,,km/l,manufacturer_claimed,India,2026,MKT-050,ARAI
+fuel_economy_owner_reported,Honda Activa 6G,47,,,km/l,survey_derived,India,2026,MKT-050,ZigWheels user average
+fuel_economy_tested,Honda Activa (2025),60,54.4,66.2,km/l,experimentally_measured,Mumbai,2025,MKT-049,Combined 60; city 54.4; highway 66.2
+price_ex_showroom,Honda Activa 6G,76358,,,INR,manufacturer_claimed,Delhi,2026,MKT-050,STD variant
+fuel_economy_claimed,Hero Splendor Plus (97 cc),70,,,km/l,manufacturer_claimed,India,2026,MKT-052,'with E20 fuel'; ZigWheels lists ARAI 69
+fuel_economy_owner_reported,Hero Splendor Plus,61,,,km/l,survey_derived,India,2026,MKT-051,ZigWheels user average
+price_ex_showroom,Hero Splendor Plus,78912,,,INR,manufacturer_claimed,India,2026,MKT-051,
+fuel_consumption_median,Indian gasoline 2W (131 models),2,,,L/100 km,manufacturer_claimed,India,2019,MKT-072,Class-1 India average 1.7 L/100 km; ~15 kWh/100 km energy
+fuel_economy_claimed,Piaggio Ape Xtra LDX diesel (ICE cargo 3W),22,,,km/l,manufacturer_claimed,India,2026,MKT-069,Payload 496 kg; INR 2.45 lakh
+fuel_economy_claimed,Piaggio Ape Xtra LDX CNG,22,,45,km/kg,manufacturer_claimed,India,2026,MKT-069,Page lists 22 km/kg and also '45+ km/kg' -- inconsistent
+fuel_economy_owner_reported,Piaggio Ape Xtra LDX CNG,38,,,km/kg,survey_derived,Rajasthan,2025,MKT-070,"Single owner, ~50 km/day"
+battery_capacity,Bajaj RE E-TEC 9.0 (passenger L5M),8.9,,,kWh,manufacturer_claimed,India,2026,MKT-061,LFP
+range_certified,Bajaj RE E-TEC 9.0,178,,,km,manufacturer_claimed,India,2026,MKT-061,ARAI
+top_speed,Bajaj RE E-TEC 9.0,45,,,km/h,manufacturer_claimed,India,2026,MKT-061,4.5 kW continuous
+price_ex_showroom,Bajaj RE E-TEC 9.0,333294,,,INR,manufacturer_claimed,Indore,2026,MKT-061,Post EMPS subsidy
+battery_capacity,Altigreen neEV (cargo L5N),11,,,kWh,manufacturer_claimed,India,2026,MKT-062,
+range_certified,Altigreen neEV,150,,,km,manufacturer_claimed,India,2026,MKT-062,Blog says 151 km (MKT-066)
+top_speed,Altigreen neEV,53,,,km/h,manufacturer_claimed,India,2026,MKT-062,
+payload,Altigreen neEV,550,,,kg,manufacturer_claimed,India,2023,MKT-066,
+battery_capacity,Piaggio Ape E-Xtra FX Max (cargo),8.34,,,kWh,manufacturer_claimed,India,2026,MKT-063,Same page FAQ says 8 kWh
+range_on_road_claimed,Piaggio Ape E-Xtra FX Max,130,125,135,km,manufacturer_claimed,India,2026,MKT-063,Spec block '130+/-5 km'; FAQ on same page '115+/-5 km'
+range_on_road_claimed,Piaggio Ape E-Xtra FX Max,115,110,120,km,manufacturer_claimed,India,2026,MKT-063,FAQ figure on same page
+range_certified,Piaggio Ape E-Xtra FX,110,,,km,manufacturer_claimed,India,2024,MKT-067,HVT table from OEM site; 8 kWh; payload 480 kg
+range_claimed,Piaggio Ape E-Xtra FX,90,,,km,manufacturer_claimed,India,2023,MKT-066,Competitor blog; 8 kWh; 506 kg; 45 km/h
+battery_capacity,Euler HiLoad EV,13,,,kWh,manufacturer_claimed,India,2026,MKT-064,XR variant 13.44 kWh; 2023 blog says 12.4 kWh
+range_certified,Euler HiLoad EV,170,,,km,manufacturer_claimed,India,2026,MKT-064,HVT table lists 130 km (MKT-067); 2023 blog 150 km (MKT-066)
+range_certified,Euler HiLoad EV,130,,,km,manufacturer_claimed,India,2024,MKT-067,Conflicts with 170 km
+range_real_world_claimed,Euler HiLoad EV,,110,130,km,manufacturer_claimed,India,2026,MKT-065,'real-world range' as listed (not an independent test)
+payload,Euler HiLoad EV DV,688,,,kg,manufacturer_claimed,India,2026,MKT-064,HD 700 kg; PV 727 kg; XR 763 kg; GVW ~1.41 t
+price_ex_showroom,Euler HiLoad EV,,394000,432000,INR,manufacturer_claimed,India,2026,MKT-064,
+battery_capacity,Mahindra Treo Zor,7.37,,,kWh,manufacturer_claimed,India,2024,MKT-068,Official site unreachable; aggregator
+range_claimed,Mahindra Treo Zor,,80,125,km,manufacturer_claimed,India,2024,MKT-068,80 km 'typical driving range' (MKT-066) vs 125 km 'certified' in other listings; unresolved
+payload,Mahindra Treo Zor,550,,,kg,manufacturer_claimed,India,2024,MKT-068,GVW 995 kg; 50 km/h
+price_ex_showroom,Mahindra Treo Zor,,288000,298000,INR,manufacturer_claimed,India,2024,MKT-068,2026 blog lists 3.55-3.94 lakh (MKT-084)
+battery_capacity,Mahindra Zor Grand,10.24,,,kWh,manufacturer_claimed,India,2024,MKT-067,HVT from OEM site
+range_certified,Mahindra Zor Grand,153,,,km,manufacturer_claimed,India,2024,MKT-067,Payload 400 kg; GVW 998 kg
+battery_capacity,Kinetic Green Safar Jumbo,10.7,,,kWh,manufacturer_claimed,India,2024,MKT-067,Official page shows 'Coming soon' on 2026-12-15
+range_certified,Kinetic Green Safar Jumbo,140,,,km,manufacturer_claimed,India,2024,MKT-067,Payload 500 kg
+battery_capacity,Bajaj Maxima XL Cargo E-TEC,8.9,,,kWh,manufacturer_claimed,India,2024,MKT-067,
+range_certified,Bajaj Maxima XL Cargo E-TEC,149,,,km,manufacturer_claimed,India,2024,MKT-067,Payload 377 kg

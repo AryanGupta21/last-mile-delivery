@@ -1,0 +1,73 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+tco_per_km,petrol 2W Honda Activa 6G - last-mile delivery,2.38,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,5-yr TCO INR 4.3 lakh; 115 km/day x 317 d; petrol INR 90/L; 5% discount rate
+tco_per_km,e-2W Okinawa iPraise+ battery swapping - last-mile delivery,1.55,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,5-yr TCO INR 2.8 lakh; swap energy INR 34/kWh; no FAME-II for battery-less vehicle; no opportunity cost
+tco_per_km,e-2W Ather 450X point charging - last-mile delivery,1.19,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,"5-yr TCO INR 2.1 lakh; includes INR 53,500 charging opportunity cost and INR 24,001 battery replacement (every 3 yrs)"
+tco_per_km,e-2W Okinawa iPraise+ point charging - last-mile delivery,1.0,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,"5-yr TCO INR 1.8 lakh; includes INR 56,200 opportunity cost (4.5 h public charge) and INR 24,190 battery replacement"
+tco_per_km,petrol 2W Honda Activa 6G - ride-hailing,2.29,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,150 km/day; comparison of higher utilisation
+tco_per_km,e-2W Okinawa iPraise+ battery swapping - ride-hailing,1.46,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,150 km/day; swapping cheapest at this utilisation
+tco_per_km,e-2W Ather 450X point charging - ride-hailing,1.52,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,150 km/day; opportunity cost INR 0.64/km
+tco_per_km,e-2W Okinawa iPraise+ point charging - ride-hailing,1.73,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,150 km/day; opportunity cost INR 0.99/km (slow charging)
+tco_per_km,petrol 2W Honda Activa 6G - personal,3.44,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,37 km/day x 269 d
+tco_per_km,e-2W Okinawa iPraise+ point charging - personal,1.47,,,INR/km,modelled_estimate,Delhi,2021,TCO-010,37 km/day
+opportunity_cost_charging_5yr,e-2W Okinawa iPraise+ point charging - last-mile delivery,56200,,,INR,modelled_estimate,Delhi,2021,TCO-010,rider wage INR 44/h; 4.5 h public charge
+opportunity_cost_charging_5yr,e-2W Ather 450X point charging - last-mile delivery,53500,,,INR,modelled_estimate,Delhi,2021,TCO-010,1.75-1.8 h fast charge
+tco_per_km,e-2W national average,1.48,,,INR/km,modelled_estimate,India,2024,TCO-009,"30 km/day (9,900 km/yr), 10-yr ownership, PM E-DRIVE subsidy included; private-use basis"
+tco_per_km,petrol 2W national average,2.46,,,INR/km,modelled_estimate,India,2024,TCO-009,30 km/day; 45 km/L
+tco_per_km,"e-3W (3W hierarchy, national)",1.28,,,INR/km,modelled_estimate,India,2024,TCO-009,"100 km/day, 330 d/yr, 13-yr ownership, loan 23.1%; stated for 3W segment"
+tco_per_km,CNG 3W (national),2.35,,,INR/km,modelled_estimate,India,2024,TCO-009,100 km/day
+tco_per_km,diesel 3W (national),2.69,,,INR/km,modelled_estimate,India,2024,TCO-009,100 km/day
+tco_per_km,petrol 3W (national),3.21,,,INR/km,modelled_estimate,India,2024,TCO-009,100 km/day
+tco_gap_petrol_minus_ev_2w,2W Uttar Pradesh - base distance,0.95,0.65,1.06,INR/km,modelled_estimate,Uttar Pradesh,2024,TCO-009,low = -50% annual distance; high = +50% annual distance
+tco_change_ev_2w_distance_minus50pct,e-2W Uttar Pradesh,85,,,% increase in TCO/km,modelled_estimate,Uttar Pradesh,2024,TCO-009,"petrol 2W: +38%; +50% distance gives EV -28%, petrol -12%"
+tco_per_km,e-3W auto (passenger),2.53,,,INR/km,modelled_estimate,India,2024,TCO-011,"100 km/day, 10 yrs, two battery replacements (INR 1,83,956), electricity INR 8/kWh, 14% loan"
+tco_per_km,CNG 3W auto,2.9,,,INR/km,modelled_estimate,India,2024,TCO-011,"CNG INR 75/kg, 28.4 km/kg, 10% loan"
+tco_per_km,petrol 3W auto,3.31,,,INR/km,modelled_estimate,India,2024,TCO-011,petrol INR 95/L
+tco_per_km,diesel 3W auto,3.17,,,INR/km,modelled_estimate,India,2024,TCO-011,diesel INR 90/L
+tco_per_km,e-auto (no subsidy),2.1,,,INR/km,modelled_estimate,India,2020,TCO-012,"100 km/day; FAME-II INR 66,523 lowers to 1.82; electricity INR 6/kWh; CNG INR 46/kg"
+tco_per_km,e-rickshaw (no subsidy),1.3,,,INR/km,modelled_estimate,India,2020,TCO-012,"100 km/day; 0.99 with FAME-II INR 37,000"
+breakeven_daily_distance,e-auto vs ICE 3W (no subsidy),100,,,km/day,modelled_estimate,India,2020,TCO-012,'above 100 km per day' e-auto TCO/km below ICE without subsidy
+breakeven_year,e-auto vs CNG 3W at 100 km/day (no subsidy),6,,,year of ownership,modelled_estimate,India,2020,TCO-012,vs petrol/diesel: year 3; with FAME-II: year 1
+breakeven_daily_distance,high-cost e-2W vs petrol 2W,50,,,km/day,modelled_estimate,India,2020,TCO-013,both e-2W variants cheaper than petrol above 50 km/day (commercial); low-cost e-2W cheaper even below 25 km/day
+tco_reduction_vs_petrol,low-cost e-2W at 50 km/day,57,,,%,modelled_estimate,India,2021,TCO-062,high-cost e-2W ~27% lower
+tco_per_km,e-2W Category A (<=2 BHP) 50 km/day base year,0.67,,,INR/km,modelled_estimate,India,2021,TCO-003,vs M2W Category A 2.29; electricity INR 6/kWh; petrol INR 92/L; one-off purchase
+tco_per_km,e-2W Category A 30 km/day base year,1.01,,,INR/km,modelled_estimate,India,2021,TCO-003,vs M2W 2.79
+tco_per_km,e-2W Category A 10 km/day base year,2.71,,,INR/km,modelled_estimate,India,2021,TCO-003,vs M2W 5.27
+tco_per_km,e-2W Category B (>2 BHP) 50 km/day base year,0.89,,,INR/km,modelled_estimate,India,2021,TCO-003,vs M2W Category B 2.60
+tco_per_km,petrol 2W Category A 50 km/day base year,2.29,,,INR/km,modelled_estimate,India,2021,TCO-003,"60 km/L; retail INR 59,733"
+payback_period,e-2W vs petrol 2W (range across scenarios),,1,8,years,modelled_estimate,India,2021,TCO-003,"Category A at 50 km/day pays back in year 1; financing (25% down, 8%) cuts most cases to ~1 yr"
+tco_change_swap_vs_plugin,e-2W at 100 km/day (commercial),16,,,% higher TCO/km (swap vs plug-in),modelled_estimate,India,2021,TCO-002,'more than 16%'; in private use (25 km/day) swapping lowers TCO/km 21-25%
+tco_sensitivity_discount_rate,e-2W (+/-25% discount rate),8,,,% change in TCO/km,modelled_estimate,India,2021,TCO-002,petrol 2W +/-2%
+tco_sensitivity_resale,e-2W (+/-25% resale value),1,,,% change in TCO/km,modelled_estimate,India,2021,TCO-002,petrol 2W +/-0.5%
+tco_per_km,petrol 2W Karnataka (BAU),2.94,,,INR/km,modelled_estimate,Karnataka,2024,TCO-005,"15-yr life, present value; daily km not visible in accessed excerpt"
+tco_per_km,e-2W Karnataka (BAU),2.49,,,INR/km,modelled_estimate,Karnataka,2024,TCO-005,"initial price INR 156,450; battery replacement INR 66,045"
+tco_per_km,petrol scooter Honda Activa 125 - aggregator,3.25,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,"80 km/day, 10 yrs; petrol INR 107/L; 44.6 km/L"
+tco_per_km,petrol motorcycle Hero Splendor Plus - aggregator,2.71,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,80 km/day
+tco_per_km,e-scooter TVS iQube 3.4 kWh - aggregator,1.73,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,charging INR 18/kWh; two battery replacements
+tco_per_km,e-scooter swappable Bounce Infinity - aggregator,1.84,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,swap energy INR 40/kWh-equivalent
+tco_per_km,e-motorcycle Ola Roadster 3.5 kWh - aggregator,1.43,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,80 km/day
+tco_per_km,e-3W goods Mahindra Treo Zor (fixed battery),5.07,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,90 km/day; INR 20/kWh
+tco_per_km,e-3W goods Piaggio Ape E-Xtra (swappable),4.55,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,90 km/day; INR 35/kWh-equivalent
+tco_per_km,CNG 3W goods Mahindra Alfa Plus,6.08,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,CNG INR 92/kg; 25.09 km/kg
+tco_per_km,diesel 3W goods Mahindra Alfa Plus,7.3,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,diesel INR 96/L
+tco_per_km,e-LCV goods Tata Ace EV,8.85,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,"140 km/day, 10 yrs"
+tco_per_km,CNG LCV goods Tata Ace CNG,9.38,,,INR/km,modelled_estimate,Hyderabad,2025,TCO-014,140 km/day; diesel 9.42; petrol 12.86
+tco_10yr_total,e-2W (urban last-mile delivery),10.4,,,INR lakh,modelled_estimate,India (Delhi rates),2024,TCO-015,"57.5% below ICE 2W; 80/125 km/day, 280 d/yr; battery replacement 11% of TCO"
+tco_10yr_total,e-3W cargo,4.8,,,INR lakh,modelled_estimate,India (Delhi rates),2024,TCO-015,42% below ICE 3W cargo; battery replacement 14% of TCO; distance basis unclear
+tco_10yr_total,second-hand ICE motorcycle (delivery),13.8,,,INR lakh,modelled_estimate,India (Delhi rates),2024,TCO-015,acquisition only 3% of TCO; highest TCO of 2W options
+rider_income_saving_ev,delivery partner switching to e-2W,18,,,% of income,modelled_estimate,India,2024,TCO-015,"assumes INR 30,000/month income, 125 km/day, 280 d/yr"
+tco_per_km,e-2W delivery (with Delhi + FAME-II incentives),0.52,,,INR/km,modelled_estimate,Delhi,2022,TCO-016,ICE ~2 INR/km; pilot utilisation 100 km/day
+daily_energy_cost,e-2W delivery at 100 km/day,9,,,INR/day,modelled_estimate,Delhi,2022,TCO-016,petrol 2W equivalent INR 170/day
+tco_per_km,e-3W goods L5N (FAME-II + Delhi incentives),1.94,,,INR/km,modelled_estimate,Delhi,2022,TCO-054,RMI 2022 estimate cited by CSE; CNG 2.25 INR/km
+tco_parity_level,e-2W vs ICE 2W,2.0,,,INR/km,modelled_estimate,Delhi,2021,TCO-057,RMI: e-2W at parity in 2021; e-3W expected parity at 2.5 INR/km in 2022
+tco_5yr_total,diesel 3W cargo,1132507,,,INR,modelled_estimate,India,2026,TCO-018,100 km/day x 300 d; undiscounted; loan 15%/60 m; fuel INR 3.6/km
+tco_5yr_total,CNG 3W cargo,904859,,,INR,modelled_estimate,India,2026,TCO-018,CNG INR 80/kg; fuel INR 2.7/km
+tco_5yr_total,"e-3W cargo (no subsidy, post-L5 closure)",806556,,,INR,modelled_estimate,India,2026,TCO-018,ex-showroom INR 4.2 lakh; electricity INR 8/kWh; INR 0.8/km; 5% GST
+tco_5yr_total,"e-3W cargo (with INR 50,000 PM E-DRIVE)",756556,,,INR,modelled_estimate,India,2026,TCO-018,historic subsidy scenario
+tco_per_km,ICE 2W new (owned) - rural e-commerce,4.3,,,INR/km,modelled_estimate,Telangana (rural),2025,TCO-019,10-yr average
+tco_per_km,ICE 2W second-hand - rural e-commerce,4.64,,,INR/km,modelled_estimate,Telangana (rural),2025,TCO-019,
+tco_per_km,e-2W low-speed owned - rural e-commerce,1.63,,,INR/km,modelled_estimate,Telangana (rural),2025,TCO-019,high-speed owned 1.78
+tco_per_km,e-2W low-speed leased - rural e-commerce,4.02,,,INR/km,modelled_estimate,Telangana (rural),2025,TCO-019,"high-speed leased 4.40; lease INR 5,760/month"
+tco_per_km,e-2W loaned - rural e-commerce,2.28,2.28,2.58,INR/km,modelled_estimate,Telangana (rural),2025,TCO-019,low-speed 2.28; high-speed 2.58
+tco_per_km,e-SCV (e-LCV) with FAME-II subsidy,12.43,,,INR/km,modelled_estimate,India,2022,TCO-055,100 km/day; comparable to CNG SCV; break-even with diesel SCV by year 4 without subsidy; payload 0.4 t vs 0.71 t ICE -> TCO per km per tonne 48-54% higher
+tco_per_km,e-3W (cited),2.5,,,INR/km,assumed_in_source,India,2024,TCO-007,cited from another study; CNG/diesel/petrol 2.9-3.3 INR/km
+tco_per_km,e-LCV Renault Kangoo Z.E. 33,0.42,,,EUR/km,modelled_estimate,Germany,2023,TCO-008,international comparator only

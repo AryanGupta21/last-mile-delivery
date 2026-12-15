@@ -1,0 +1,24 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+ev_charging_energy_charge,KERC LT-6(c)/HT EV charging stations & battery swapping stations,4.5,,,INR/kWh,official_statistic,Karnataka,2025,CHG-004,"450 paise/kWh fixed for FY2025-26, FY2026-27, FY2027-28; same for LT and HT"
+ev_charging_fixed_charge_lt,KERC LT-6(c),70,,,INR/kW/month (sanctioned load),official_statistic,Karnataka,2025,CHG-004,BESCOM schedule: up to 50 kW INR 70; each additional kW above 50 kW INR 170 (CHG-006)
+ev_charging_fixed_charge_lt_above_50kw,BESCOM LT-6(c),170,,,INR/kW/month,official_statistic,Bengaluru,2025,CHG-006,Existing FY25 schedule
+ev_charging_demand_charge_ht,KERC LT-6(c) under HT,200,,,INR/kVA/month (billing demand),official_statistic,Karnataka,2025,CHG-004,
+tod_surcharge_peak,KERC LT-6(c) ToD - BMTC/KSRTC depots on HT only,1.0,,,INR/kWh,official_statistic,Karnataka,2025,CHG-004,"+100 paise 06-09 h and 18-22 h, December-June; 0 July-November; not applicable to public stations"
+tod_rebate_offpeak,KERC LT-6(c) ToD - BMTC/KSRTC depots on HT only,-1.0,,,INR/kWh,official_statistic,Karnataka,2025,CHG-004,"-100 paise 22-06 h, December-June"
+service_charge_ceiling_slow_ac_solar,MoP direction (13.06.2024) cited in KERC order,2.5,,,INR/kWh,official_statistic,India,2024,CHG-005,"Ceiling on service charge over electricity cost, slow AC, solar hours 09:00-16:00; INR 3.50 non-solar"
+service_charge_ceiling_slow_ac_nonsolar,MoP direction,3.5,,,INR/kWh,official_statistic,India,2024,CHG-005,
+service_charge_ceiling_dc_solar,MoP direction,10.0,,,INR/kWh,official_statistic,India,2024,CHG-005,DC fast; INR 12.00 non-solar
+service_charge_ceiling_dc_nonsolar,MoP direction,12.0,,,INR/kWh,official_statistic,India,2024,CHG-005,
+solar_hour_discount,MoP direction for PCS tariff,20,,,% below ACoS,official_statistic,India,2024,CHG-005,09:00-16:00 discount and 20% surcharge other hours; KERC 2025 order retained single LT-6(c) rate (no change)
+true_up_adder,BESCOM consumers (all categories),0.56,,,INR/kWh,news_reported,Bengaluru,2026,CHG-030,KERC April 2026 true-up order up to 30 Apr 2027 as reported by installer page; applicability to LT-6(c) not confirmed from order text
+public_charging_price_bescom_avg,BESCOM public stations,7.3,,,INR/kWh,news_reported,Bengaluru,2026,CHG-029,TOI Jan 2026
+public_charging_price_private_cpo,Private CPOs around Kempegowda airport,25.5,,,INR/kWh,news_reported,Bengaluru,2026,CHG-029,Average reported by TOI
+public_charging_price_bescom_fast,BESCOM EV Mitra fast charging,7.67,,,INR/kWh,news_reported,Bengaluru,2026,CHG-030,Low-reliability installer page; AC/normal DC 6.86-7.00
+public_charging_price_dc_median,Bengaluru DC fast (184 stations),19.99,,,INR/kWh,survey_derived,Bengaluru,2026,CHG-028,Median of network-listed prices 18 Sep 2026; excludes promotions/idle fees
+public_charging_price_ac_median,Bengaluru AC points,15.25,,,INR/kWh,survey_derived,Bengaluru,2026,CHG-028,
+public_charging_price_dc_median,"All-India DC (5,776 prices)",17.99,,,INR/kWh,survey_derived,India,2026,CHG-028,
+public_charging_price_network,BPCL (Bengaluru),14.0,,,INR/kWh + GST,survey_derived,Bengaluru,2026,CHG-028,Promotional flat rate
+public_charging_price_network,Statiq (Bengaluru),21.99,,,INR/kWh,survey_derived,Bengaluru,2026,CHG-028,
+public_charging_price_network,ChargeZone (Bengaluru),22.0,,,INR/kWh,survey_derived,Bengaluru,2026,CHG-028,
+two_wheeler_fast_charge_price,Ather Grid,1.2,,,INR/min + 18% GST,manufacturer_claimed,India,2026,CHG-033,Time-based; also listed by CHG-028
+two_wheeler_fast_charge_price,Ola Hypercharger,2.5,,,INR/min,survey_derived,India,2026,CHG-028,As listed on Ola page per aggregator

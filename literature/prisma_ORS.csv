@@ -1,0 +1,18 @@
+search_id,date,tool_or_database,query,filters,records_returned,screened_title_abstract,full_text_assessed,included,exclusion_reasons
+ORS-S01,2026-12-15,OpenAlex archived result excerpts,electric two-wheeler delivery routing,retrospective identifier linkage,15,,,4,Nonmatches unresolved. Repeated hits included.
+ORS-S02,2026-12-15,OpenAlex archived result excerpts,electric three-wheeler routing,retrospective identifier linkage,15,,,4,Nonmatches unresolved. Repeated hits included.
+ORS-S03,2026-12-15,OpenAlex archived result excerpts,electric scooter food delivery battery swapping,retrospective identifier linkage,15,,,2,Nonmatches unresolved. Repeated hits included.
+ORS-S04,2026-12-15,OpenAlex archived result excerpts,meal delivery electric vehicle battery,retrospective identifier linkage,15,,,2,Nonmatches unresolved. Repeated hits included.
+ORS-S05,2026-12-15,OpenAlex archived result excerpts,electric motorcycle delivery routing battery swap,retrospective identifier linkage,15,,,1,Nonmatches unresolved. Repeated hits included.
+ORS-S06,2026-12-15,OpenAlex archived result excerpts,battery swapping vehicle routing problem,retrospective identifier linkage,15,,,5,Nonmatches unresolved. Repeated hits included.
+ORS-S07,2026-12-15,OpenAlex archived result excerpts,electric vehicle last-mile delivery review,retrospective identifier linkage,15,,,3,Nonmatches unresolved. Repeated hits included.
+ORS-S08,2026-12-15,OpenAlex archived result excerpts,India electric vehicle last mile delivery optimization,retrospective identifier linkage,15,,,0,Nonmatches unresolved. Repeated hits included.
+ORS-S09,2026-12-15,OpenAlex archived result excerpts,electric vehicle routing India case study,retrospective identifier linkage,15,,,0,Nonmatches unresolved. Repeated hits included.
+ORS-S10,2026-12-15,OpenAlex archived result excerpts,e-rickshaw routing optimization,retrospective identifier linkage,15,,,0,Nonmatches unresolved. Repeated hits included.
+ORS-S11,2026-12-15,OpenAlex archived result excerpts,agent-based simulation electric delivery fleet charging,retrospective identifier linkage,15,,,2,Nonmatches unresolved. Repeated hits included.
+ORS-S12,2026-12-15,OpenAlex archived result excerpts,discrete event simulation electric vehicle delivery fleet,retrospective identifier linkage,15,,,3,Nonmatches unresolved. Repeated hits included.
+ORS-S13,2026-12-15,OpenAlex archived result excerpts,deep reinforcement learning electric vehicle routing,retrospective identifier linkage,15,,,1,Nonmatches unresolved. Repeated hits included.
+ORS-S14,2026-12-15,OpenAlex archived result excerpts,time-dependent electric vehicle routing congestion,retrospective identifier linkage,15,,,2,Nonmatches unresolved. Repeated hits included.
+ORS-S15,2026-12-15,OpenAlex archived result excerpts,electric vehicle routing battery degradation,retrospective identifier linkage,15,,,0,Nonmatches unresolved. Repeated hits included.
+ORS-S16,2026-12-15,OpenAlex archived result excerpts,electric vehicle routing ambient temperature energy consumption,retrospective identifier linkage,15,,,1,Nonmatches unresolved. Repeated hits included.
+ORS-S17,2026-12-15,OpenAlex archived result excerpts,electric vehicle routing problem survey 2023,retrospective identifier linkage,15,,,2,Nonmatches unresolved. Repeated hits included.

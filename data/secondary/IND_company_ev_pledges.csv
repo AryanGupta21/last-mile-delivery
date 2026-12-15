@@ -1,0 +1,71 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+ev_fleet_target,Amazon India,10000,,,vehicles,assumed_in_source,India,2025,IND-004,"Pledge announced 2020; mixed 2W/3W/4W. value_type note: target, stored as assumed_in_source"
+ev_fleet_count,Amazon India,3800,,,vehicles (lower bound '3.8K+'),news_reported,India,2022,IND-003,Company sustainability report goal table; company self-report
+ev_fleet_count,Amazon India,6000,,,vehicles (lower bound),news_reported,India,2023-08,IND-004,"Press release: >6,000 EVs in >400 cities"
+ev_fleet_count,Amazon India,7200,,,vehicles (lower bound),news_reported,India,2023,IND-003,2023 year-end per 2024 report
+ev_share_of_packages,Amazon India,9,,,% of India packages,news_reported,India,2023,IND-005,81 million packages via EVs in 2023 = 9% of India packages (company)
+ev_fleet_count,Amazon India,10000,,,vehicles (lower bound),news_reported,India,2024-10,IND-001,"Goal reached Oct 2024, >1 year early; 500 cities"
+ev_fleet_count,Amazon India,12700,,,vehicles (lower bound),news_reported,India,2025-12,IND-002,Total EVs India end-2025 (2W/3W/4W)
+electric_delivery_van_count,Amazon India,4400,,,vans,news_reported,India,2025-12,IND-002,"Same report counts 4,400 electric delivery VANS in India within 52,700 global vans; differs from 12,700 'EVs' (different vehicle definition) - keep both"
+ev_fleet_count,Amazon India,15000,,,vehicles (lower bound),news_reported,India,2026-10,IND-006,"VP Operations quote, >500 cities; BusinessLine (IND-007) phrases 15,000 as total fleet 'most of them' EV - ambiguity"
+ev_fleet_target,Amazon India,20000,,,vehicles,news_reported,India,2027,IND-007,"Plan to exceed 20,000 vehicles 'by next year', mostly EV; ambiguous whether all EV"
+ev_fleet_target_share,Flipkart,100,,,% of last-mile fleet electric,assumed_in_source,India,2030,IND-009,EV100 commitment (joined 2020)
+ev_fleet_count,Flipkart,10000,,,vehicles,news_reported,India,2024-09,IND-012,"YourStory/company: Sept 2024; Flipkart Stories (IND-009) dates the 10,000 milestone to Nov 2024 - date discrepancy"
+ev_fleet_count,Flipkart,13300,,,vehicles,news_reported,India,2025-05,IND-012,~33% growth in 6-7 months
+ev_share_grocery_deliveries,Flipkart grocery,70,,,% of grocery deliveries (lower bound),news_reported,India,2025,IND-009,'more than 70%'; 2024 figure was 'over 50%'
+ev_share_quick_commerce_deliveries,Flipkart Minutes,20,,,% of deliveries (lower bound),news_reported,India,2025-09,IND-021,Spokesperson: 'over 20 per cent of our deliveries'
+ev_fleet_count,Flipkart,20000,,,vehicles (lower bound),news_reported,India,2025-11,IND-010,Festive season 2025; 2W+3W+4W
+ev_fleet_count,Flipkart,42000,,,vehicles,news_reported,India,2026-11,IND-008,"Festive 2026; ~77% e-2W serving Flipkart Minutes, ~20% rest of network; strongest growth Bengaluru, Mumbai, Chennai, Pune, Gurugram"
+battery_swap_stations_at_hubs,Flipkart Bengaluru,8,,,stations,news_reported,Bengaluru,2026-11,IND-008,With YUMA Energy
+ev_delivery_target_share,Eternal/Zomato food delivery,100,,,% of food deliveries on EV,assumed_in_source,India,2030,IND-013,EV100; FY26 annual report says goal under revision (IND-014)
+emission_reduction_target,Eternal/Zomato food delivery,70,,,% reduction per km last-mile emissions vs FY22,assumed_in_source,India,2030,IND-013,
+ev_share_food_orders,Eternal/Zomato,10.3,,,% of food delivery orders,official_statistic,India,FY2025,IND-013,Statutory BRSR; 87.6 million orders
+ev_share_food_orders,Eternal/Zomato,13.5,,,% of food delivery orders,official_statistic,India,FY2026,IND-014,"BRSR; 132.3 million orders, +50% YoY"
+ev_active_delivery_partners,Zomato food,37077,,,monthly active EV partners,official_statistic,India,2025-03,IND-013,1.3x Mar-2024
+ev_active_delivery_partners,Zomato food,63435,,,monthly active EV partners,official_statistic,India,2026-03,IND-014,~70% increase
+ev_active_delivery_partners,Blinkit,15000,,,active EV partners (lower bound),official_statistic,India,2025-03,IND-013,
+ev_active_delivery_partners,Zomato+Blinkit,51000,,,active EV partners (lower bound),news_reported,India,2025-03,IND-015,Annual report elsewhere says ~52k
+ev_active_delivery_partners,Zomato+Blinkit,100000,,,active EV partners (lower bound),official_statistic,India,2026-03,IND-014,'1 lakh+'; FE (IND-062) estimates ~10% of >1 million partners
+ev_delivery_partners,Zomato+Blinkit,200000,,,partners using e-2W (lower bound),news_reported,India,2026-09-30,IND-016,Definition may differ from 'monthly active' (not stated)
+ev_deliveries_total,Zomato+Blinkit,228,,,million orders,official_statistic,India,FY2026,IND-014,
+ev_share_lastmile_deliveries,Hyperpure (B2B),31,,,% of last-mile deliveries,official_statistic,India,FY2025,IND-013,20% in FY24
+lastmile_emission_reduction_achieved,Eternal/Zomato food,11.77,,,% per km vs FY22,official_statistic,India,FY2026,IND-014,10.53% in FY25; target 70% by FY30
+ev_2w_penetration_vs_national,Eternal,2,,,multiple of national on-road e-2W penetration (lower bound),news_reported,India,FY2026,IND-014,Company estimate '2x+'
+ev_share_partners_regional,Eternal Delhi NCR,25,,,% of monthly active partners on EV (approx),news_reported,Delhi NCR,2026-03,IND-062,Via secondary aggregator; 'close to 25%'
+ev_fleet_target_share,Swiggy,100,,,% delivery fleet electric,assumed_in_source,India,2030,IND-018,BRSR goal
+ev_partner_growth,Swiggy,7,,,x growth in FY25,news_reported,India,FY2025,IND-017,No base disclosed
+ev_partner_growth,Swiggy,7.15,,,% growth in last year,official_statistic,India,FY2026,IND-018,BRSR FY26 wording; inconsistent scale vs '7x' - keep both
+ev_emissions_avoided,Swiggy,13308.17,,,tCO2e,official_statistic,India,FY2026,IND-018,"4,483 tCO2e in FY25"
+delivery_partners_monthly_transacting,Swiggy,612000,,,partners,news_reported,India,Q4 FY2026,IND-062,Denominator for any EV share; EV count not disclosed
+ev_fleet_share,BigBasket,31,,,% of delivery fleet,news_reported,India,2025-09,IND-021,COO quote; target 60% by FY28
+ev_fleet_target_share,BigBasket,60,,,% of delivery fleet (minimum),assumed_in_source,India,FY2028,IND-021,
+ev_fleet_count,BigBasket,10500,,,e-scooters,news_reported,India,2025-06,IND-022,"~one third of fleet; 5,000 two years earlier"
+ev_deployment_target,Zepto,10000,,,new EVs in FY25 via Battery Smart,assumed_in_source,India,FY2025,IND-023,Partnership target; actual not disclosed
+ev_deployment_target,Zepto (via Yulu),20000,,,EVs,news_reported,India,2025,IND-021,COO quote; deployment status not disclosed
+ev_fleet_count,Delhivery (3W+4W),186,,,vehicles,official_statistic,India,FY2024,IND-025,
+ev_fleet_count,Delhivery (3W+4W),387,,,vehicles,official_statistic,India,FY2025,IND-025,"Plus >1,600 CNG+EV combined"
+ev_fleet_count,Delhivery (2W+3W+4W),939,,,vehicles,official_statistic,India,2026-03-31,IND-024,"736 inducted in FY26; contracted CNG+EV >3,000"
+ev_share_eligible_intracity_fleet,Delhivery,12.5,12,13,%,news_reported,India,2026-11,IND-026,"Target >50% in 2-3 yrs; ~5,000 e-CVs in 3 yrs; full sub-200 km fleet in 4-5 yrs"
+e3w_deployed_replacing_lcv,Delhivery L3 e-3W,1000,,,vehicles (approx),news_reported,India,2026-08,IND-027,"Replaced ~1,000 Tata Ace; hire cost ~INR 500 vs 1,500 per trip"
+ev_fleet_count,Shadowfax,7000,,,active EVs (lower bound),news_reported,India,2025-06,IND-028,"Target 15,000 by end-2025; +500-600/month"
+ev_share_deliveries,Shadowfax quick commerce,25,,,% of q-commerce deliveries,news_reported,India,2025-06,IND-028,7-8% of total deliveries; target 15%
+ev_or_bicycle_share_hyperlocal,Shadowfax,23.62,,,% of hyperlocal deliveries (monthly avg),official_statistic,India,FY2025,IND-029,EV + bicycle combined
+ev_fleet_count,Shadowfax,10000,,,EVs (lower bound),news_reported,India,2026,IND-030,"Annual report FY26; 20+ EV centres; below the 15,000 end-2025 target in IND-028"
+ev_cng_fleet_count,Ecom Express,175,,,EV+CNG vehicles,official_statistic,India,2024-03,IND-031,DRHP; EV-only not split
+ev_share_fleet,India Post MMS (871 vehicles surveyed),0,,,% EV,official_statistic,India (6 cities),2024,IND-032,Fuel shares reported only diesel/petrol/CNG; 548 vehicles due for condemnation by 2030
+daily_distance,India Post MMS vehicles,87,67,107,km/day,experimentally_measured,India (6 cities),2024,IND-032,GPS-based; central value is midpoint of reported range (our arithmetic)
+fleet_size,Zypp Electric,31000,,,vehicles (lower bound),news_reported,India,2026-09,IND-033,"Website counter; investor page says 28,750 'utilisable' Jun-26 (IND-034); keep both"
+fleet_size_utilisable,Zypp Electric,28750,,,vehicles,news_reported,India,2026-06,IND-034,"16,784 in Jun-25; MIS actuals unaudited"
+fleet_size,Zypp Electric,21000,,,vehicles (lower bound),news_reported,India,2025-04,IND-041,
+fleet_size,Yulu,45000,,,vehicles (lower bound),news_reported,India,2025-12,IND-036,10 cities; >35% avg fleet share at dark stores in its areas
+fleet_size,Yulu Bengaluru,22500,,,vehicles,news_reported,Bengaluru,2026-04,IND-038,"Target 35,000-40,000; 8.5 M deliveries Mar-2026; 'one of three delivery vehicles at dark stores'"
+quick_commerce_delivery_share,Yulu,15,,,% of q-commerce deliveries top-4 metros (lower bound),news_reported,India,2026-08,IND-037,"Company claim; 750,000 deliveries/day"
+fleet_size,EVeez,6500,,,vehicles (lower bound),news_reported,India,2025-04,IND-041,
+fleet_size,Baaz Bikes,6000,,,vehicles,news_reported,Delhi NCR,2026-11,IND-035,"Plan 200,000 in 3-4 yrs"
+swap_stations,Battery Smart,1600,,,stations (lower bound),news_reported,India,2025-10,IND-039,50+ cities; 90k+ drivers; 95M+ swaps
+swap_stations,Battery Smart,1500,,,stations (lower bound),news_reported,India,2026-08,IND-040,89+ cities; 100k+ drivers; 100M+ swaps; lower station count than 2025 report - keep both
+evs_financed_vs_procured,Gensol/BluSmart,4704,,,"EVs procured of 6,400 financed",official_statistic,India,2025-04,IND-042,SEBI prima facie: INR 262.13 crore unaccounted; BluSmart insolvency Jul-2025 (IND-043)
+electric_delivery_vans,Amazon global,52700,,,vans (lower bound),news_reported,Global,2025,IND-002,"Target 100,000 by 2030; Rivian supplied >38,100; 2.4 B packages by EV vans"
+ev_count,FedEx global,9446,,,on- and off-road EVs,news_reported,Global,FY2025,IND-069,"Target 100% PUD electric by 2040; 50% of PUD purchase orders EV in 2025; fleet >200,000"
+ev_share_pickup_delivery,DHL Group,46.2,,,% of own P&D fleet electric,news_reported,Global,2025,IND-070,"50,604 e-vehicles; target >66% by 2030; 14,700 e-trikes/bikes"
+ev_count,UPS,580,,,battery EVs (lower bound),news_reported,Global,undated,IND-071,"Plus 1,400+ electric and hybrid; reporting year unclear"

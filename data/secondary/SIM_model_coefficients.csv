@@ -1,0 +1,71 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+lfp_qloss_activation_energy_cdiv2,A123 26650 LFP cell (2 Ah derated),31500,,,J/mol,experimentally_measured,Global,2011,SIM-001,Fitted at C/2 from 15/45/60 C data; Qloss(%) = B*exp(-Ea/RT)*Ah^z; Ah = cycles x DOD x 2 Ah
+lfp_qloss_preexponential_B_cdiv2_specific,A123 26650 LFP cell,30330,,,% (dimensionless prefactor),experimentally_measured,Global,2011,SIM-001,"C/2-specific fit (Table 1) paired with Ea=31,500 J/mol and z=0.552; reproduced identically in SIM-025"
+lfp_qloss_power_law_exponent_cdiv2,A123 26650 LFP cell,0.552,,,dimensionless,experimentally_measured,Global,2011,SIM-001,Close to sqrt(time) => SEI growth; generalised model fixes z=0.55
+lfp_qloss_Ea_generalised_intercept,A123 26650 LFP cell,31700,,,J/mol,experimentally_measured,Global,2011,SIM-001,"Generalised Eq.7: Qloss = B*exp((-31,700 + 370.3*Crate)/(R*T))*Ah^0.55; T in K; Qloss in %"
+lfp_qloss_Ea_crate_slope,A123 26650 LFP cell,370.3,,,J/mol per unit C-rate,experimentally_measured,Global,2011,SIM-001,Ea decreases with C-rate; tested C/2 to 10C
+lfp_qloss_power_law_exponent_generalised,A123 26650 LFP cell,0.55,,,dimensionless,experimentally_measured,Global,2011,SIM-001,Fixed for all C-rates in generalised model
+lfp_qloss_B_generalised_cdiv2,A123 26650 LFP cell,31630,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 3; confirmed by SIM-024 and SIM-025
+lfp_qloss_B_generalised_2C,A123 26650 LFP cell,21681,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 3; confirmed by SIM-024 and SIM-025
+lfp_qloss_B_generalised_6C,A123 26650 LFP cell,12934,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 3; confirmed by SIM-024 and SIM-025
+lfp_qloss_B_generalised_10C,A123 26650 LFP cell,15512,,,% prefactor,experimentally_measured,Global,2011,SIM-024,"Secondary reproduction of Wang 2011 Table 3; primary copy truncated after '15,'. CONFLICT with SIM-025 (10,512); primary copy digits '15,' support 15,512"
+lfp_qloss_B_generalised_10C,A123 26650 LFP cell,10512,,,% prefactor,experimentally_measured,Global,2011,SIM-025,"Secondary reproduction; conflicts with SIM-024 (15,512) and with the '15,' prefix visible in the primary copy -> likely transcription error"
+lfp_qloss_Ea_2C_specific,A123 26650 LFP cell,31000,,,J/mol,experimentally_measured,Global,2011,SIM-001,"Table 1 per-rate fit; B=19,300; exponent digits truncated in accessed copy"
+lfp_qloss_B_2C_specific,A123 26650 LFP cell,19300,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 1 per-rate fit
+lfp_qloss_Ea_6C_specific,A123 26650 LFP cell,29500,,,J/mol,experimentally_measured,Global,2011,SIM-001,"Table 1 per-rate fit; B=12,000"
+lfp_qloss_B_6C_specific,A123 26650 LFP cell,12000,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 1 per-rate fit
+lfp_qloss_Ea_10C_specific,A123 26650 LFP cell,28000,,,J/mol,experimentally_measured,Global,2011,SIM-001,"Table 1 per-rate fit; B=11,500"
+lfp_qloss_B_10C_specific,A123 26650 LFP cell,11500,,,% prefactor,experimentally_measured,Global,2011,SIM-001,Table 1 per-rate fit
+nmc_calendar_time_exponent,Sanyo UR18650E NMC cell,0.75,,,dimensionless,experimentally_measured,Global,2013,SIM-003,C_cal = 1 - a_cap*t^0.75; R_cal = 1 + a_res*t^0.75; t in days (per SIM-023)
+nmc_alpha_cap_voltage_slope,Sanyo UR18650E NMC cell,7.543,,,1/V (x1e6 prefactor),experimentally_measured,Global,2013,SIM-003,"a_cap = (7.543*V - 23.75)*1e6*exp(-6976/T); V cell voltage, T in K; identical in SIM-023 for journal version SIM-002"
+nmc_alpha_cap_voltage_intercept,Sanyo UR18650E NMC cell,-23.75,,,dimensionless (x1e6),experimentally_measured,Global,2013,SIM-003,see nmc_alpha_cap_voltage_slope
+nmc_alpha_cap_arrhenius_temp,Sanyo UR18650E NMC cell,6976,,,K,experimentally_measured,Global,2013,SIM-003,exp(-6976/T)
+nmc_alpha_res_voltage_slope,Sanyo UR18650E NMC cell,5.270,,,1/V (x1e5),experimentally_measured,Global,2013,SIM-003,a_res = (5.270*V - 16.32)*1e5*exp(-5986/T)
+nmc_alpha_res_voltage_intercept,Sanyo UR18650E NMC cell,-16.32,,,dimensionless (x1e5),experimentally_measured,Global,2013,SIM-003,see nmc_alpha_res_voltage_slope
+nmc_alpha_res_arrhenius_temp,Sanyo UR18650E NMC cell,5986,,,K,experimentally_measured,Global,2013,SIM-003,exp(-5986/T)
+nmc_beta_cap_quadratic_coeff,Sanyo UR18650E NMC cell,7.348e-3,,,1/V^2,experimentally_measured,Global,2014,SIM-023,"Journal version (SIM-002) as reproduced in SIM-023: b_cap = 7.348e-3*(Vavg-3.667)^2 + 7.600e-4 + 4.081e-3*dDOD; C_cyc = 1 - b_cap*sqrt(Q), Q in Ah; cycle tests at 35 C, 1C"
+nmc_beta_cap_voltage_centre,Sanyo UR18650E NMC cell,3.667,,,V,experimentally_measured,Global,2014,SIM-023,Journal version; EVS27 version uses 3.683 V
+nmc_beta_cap_constant,Sanyo UR18650E NMC cell,7.600e-4,,,1/sqrt(Ah),experimentally_measured,Global,2014,SIM-023,Journal version
+nmc_beta_cap_dod_coeff,Sanyo UR18650E NMC cell,4.081e-3,,,per unit dDOD,experimentally_measured,Global,2014,SIM-023,"Journal version; EVS27 value 4.198e-5 is ~100x smaller, consistent with dDOD in % (EVS27) vs fraction (journal) -- our inference, not stated by sources"
+nmc_beta_cap_quadratic_coeff,Sanyo UR18650E NMC cell,8.175e-3,,,1/V^2,experimentally_measured,Global,2013,SIM-003,EVS27 version: b_cap = 8.175e-3*(Vavg-3.683)^2 + 7.057e-4 + 4.198e-5*dDOD. Differs from journal; keep both
+nmc_beta_cap_dod_coeff,Sanyo UR18650E NMC cell,4.198e-5,,,per unit dDOD,experimentally_measured,Global,2013,SIM-003,EVS27 version; see note on % vs fraction
+nmc_beta_res_quadratic_coeff,Sanyo UR18650E NMC cell,2.153e-4,,,1/V^2,experimentally_measured,Global,2014,SIM-023,Journal version: b_res = 2.153e-4*(Vavg-3.725)^2 - 1.521e-5 + 2.798e-4*dDOD; R_cyc = 1 + b_res*Q. EVS27: 2.673e-4*(V-3.741)^2 - 1.900e-5 + 2.837e-6*dDOD
+lmo_alpha_sei,LMO cell (manufacturer data),5.75e-2,,,fraction of capacity,experimentally_measured,Global,2018,SIM-004,Table I; L = 1 - a_sei*exp(-b_sei*f_d) - (1-a_sei)*exp(-f_d); EoL at L=0.2
+lmo_beta_sei,LMO cell,121,,,dimensionless,experimentally_measured,Global,2018,SIM-004,Table I
+lmo_k_delta1,LMO cell,1.40e5,,,dimensionless,experimentally_measured,Global,2018,SIM-004,DoD stress S_d = (k_d1*d^k_d2 + k_d3)^-1; LMO-specific form
+lmo_k_delta2,LMO cell,-5.01e-1,,,dimensionless,experimentally_measured,Global,2018,SIM-004,Table I
+lmo_k_delta3,LMO cell,-1.23e5,,,dimensionless,experimentally_measured,Global,2018,SIM-004,Table I
+lmo_k_sigma,LMO cell,1.04,,,dimensionless,experimentally_measured,Global,2018,SIM-004,"SoC stress S_s = exp(k_s*(s - s_ref)), s_ref = 0.50"
+lmo_k_T,LMO cell,6.93e-2,,,1/K,experimentally_measured,Global,2018,SIM-004,"S_T = exp(k_T*(T - T_ref)*T_ref/T); Table I T_ref = 25 C (text also mentions 293 K, an inconsistency in source); valid only above 15 C"
+lmo_k_t,LMO cell,4.14e-10,,,1/s,experimentally_measured,Global,2018,SIM-004,Calendar time stress S_t = k_t*t
+sumo_default_roll_drag_coefficient,SUMO battery device default (passenger EV),0.01,,,dimensionless,assumed_in_source,Global,2026,SIM-007,Software default; must be overridden for 2W/3W
+sumo_default_air_drag_coefficient,SUMO battery device default,0.35,,,dimensionless,assumed_in_source,Global,2026,SIM-007,Software default
+sumo_default_front_surface_area,SUMO battery device default,2.6,,,m2,assumed_in_source,Global,2026,SIM-007,Software default
+sumo_default_propulsion_efficiency,SUMO battery device default,0.98,,,fraction,assumed_in_source,Global,2026,SIM-007,Software default
+sumo_default_recuperation_efficiency,SUMO battery device default,0.96,,,fraction,assumed_in_source,Global,2026,SIM-007,Software default
+sumo_default_radial_drag_coefficient,SUMO battery device default,0.1,,,dimensionless,assumed_in_source,Global,2026,SIM-007,Software default
+sumo_default_constant_power_intake,SUMO battery device default,100,,,W,assumed_in_source,Global,2026,SIM-007,Auxiliary load
+sumo_default_rotating_mass,SUMO battery device default,40,,,kg,assumed_in_source,Global,2026,SIM-007,Renamed from internalMomentOfInertia in SUMO 1.20.0
+sumo_default_charging_station_power,SUMO chargingStation default,22000,,,W,assumed_in_source,Global,2026,SIM-007,Efficiency default 0.95; chargeType may be 'battery-exchange' (undocumented)
+sumo_default_charging_station_efficiency,SUMO chargingStation default,0.95,,,fraction,assumed_in_source,Global,2026,SIM-007,
+sumo_validation_simulated_efficiency,Kia Soul EV 2020 (SUMO example),,6.3,6.7,km/kWh,modelled_estimate,Global,2026,SIM-007,Docs: agrees with measured 6.4-6.8 km/kWh in realistic traffic; abstract scenarios without junctions overestimate efficiency ~2x
+e2w_energy_consumption_city,Generic Indian e-scooter (Autonomie model),33,,,Wh/km,modelled_estimate,India,2014,SIM-018,Average across city drive cycles; vehicle specs 2013-era
+e3w_energy_consumption_city,Generic Indian e-3-wheeler (Autonomie model),61,,,Wh/km,modelled_estimate,India,2014,SIM-018,Average across city drive cycles
+e2w_drag_coefficient,"Indian e-scooter, 3.7 kWh pack",0.22,,,dimensionless,assumed_in_source,India,2024,SIM-019,Vehicle spec input to longitudinal model (source cites manufacturer/ref [25])
+e2w_frontal_area,"Indian e-scooter, 3.7 kWh pack",0.88,,,m2,assumed_in_source,India,2024,SIM-019,
+e2w_rolling_resistance_coefficient,"Indian e-scooter, 3.7 kWh pack",0.015,,,dimensionless,assumed_in_source,India,2024,SIM-019,
+e2w_transmission_efficiency,"Indian e-scooter, 3.7 kWh pack",0.95,,,fraction,assumed_in_source,India,2024,SIM-019,Table lists unit '%' but value 0.95
+e2w_kerb_mass,"Indian e-scooter, 3.7 kWh pack",112,,,kg,manufacturer_claimed,India,2024,SIM-019,Payload 88 kg in the simulation
+e2w_energy_consumption_real_world_cycle,"Indian e-scooter, 3.7 kWh pack",23.7,23.59,23.72,Wh/km,modelled_estimate,"Tamil Nadu, India",2024,SIM-019,"Model over one 900 s real-world trace (mean 47.5 km/h, max ~83 km/h), ambient 15-40 C; source gives 0.02359-0.02372 kWh/km; converted to Wh/km"
+e3w_energy_consumption_measured,Indian e-rickshaw,31.17,,,Wh/km,experimentally_measured,India,2017,SIM-020,"On-road and chassis-dynamometer tests over a new drive cycle; low-speed e-rickshaw, not L5 cargo 3W"
+e3w_rolling_resistance_coefficient,Lab-designed Indian 3W (321 kg kerb + 450 kg payload),0.02,,,dimensionless,assumed_in_source,India,2025,SIM-028,Design spec table; max speed 30 km/h
+e3w_drag_coefficient,Lab-designed Indian 3W,0.82,,,dimensionless,assumed_in_source,India,2025,SIM-028,Design spec table
+e3w_frontal_area,Lab-designed Indian 3W,2.05,,,m2,assumed_in_source,India,2025,SIM-028,Design spec table
+e3w_energy_per_wltc3_cycle,"Generic e-tuk-tuk 670 kg, 3 kW BLDC, 48 V 100 Ah NMC",1.440,,,kWh per 1800 s cycle,modelled_estimate,South Africa,2026,SIM-027,Simulink; Cd 0.15 and A 2.91 m2 used (Cd implausibly low) -> low reliability; mass sweep 670->2000 kg gives 1.440->3.255 kWh
+e_cargo_bike_energy_consumption,Electric cargo bike (Munich scenario),3,,,kWh/100 km,assumed_in_source,"Munich, Germany",2021,SIM-011,"Taken from Saenz et al. by source; capacity 20 parcels, speed 20 km/h assumed"
+e_van_energy_consumption,Electric delivery van (Munich scenario),30,,,kWh/100 km,assumed_in_source,"Munich, Germany",2021,SIM-011,Taken from Weiss et al. by source
+freight_abm_validation_rmse,FOCA/MATSim truck volumes vs 528 count stations,32,,,% RMSE,modelled_estimate,Germany,2021,SIM-011,R2 = 0.72 for simulated vs observed average daily truck volumes
+freight_abm_validation_r2,FOCA/MATSim truck volumes vs 528 count stations,0.72,,,dimensionless,modelled_estimate,Germany,2021,SIM-011,
+bev_truck_tours_feasible_no_recharge,Berlin food-retail BEV trucks,56,,,% of tours,modelled_estimate,"Berlin, Germany",2020,SIM-010,90% feasible with one recharge
+bev_truck_tours_feasible_one_recharge,Berlin food-retail BEV trucks,90,,,% of tours,modelled_estimate,"Berlin, Germany",2020,SIM-010,
+jsprit_iterations_used,jsprit VRP in MATSim freight,10000,,,iterations,assumed_in_source,"Berlin, Germany",2020,SIM-010,Followed by a single MATSim iteration

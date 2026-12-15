@@ -1,0 +1,3 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+payload,Mahindra Treo Zor,550,,,kg,manufacturer_claimed,India,2020,MKT-085,Launch release
+price_ex_showroom,Mahindra Treo Zor,273000,,,INR,manufacturer_claimed,Delhi,2020,MKT-085,Starting price after FAME II and state subsidies. Historical only.

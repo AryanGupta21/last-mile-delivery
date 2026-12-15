@@ -1,0 +1,21 @@
+# Evidence gaps and requirements for later fieldwork
+
+These are gaps in the screened evidence. Each describes an observable quantity missing for this decision. A gap does not establish novelty across all literature. The [machine-readable requirements](../docs/parameter_gaps.csv) complement the [inventory](../docs/simulation_parameter_inventory.csv). No questionnaire or synthetic records have been generated.
+
+|Evidence and limit|What would close the gap|
+|---|---|
+|IND-072 already compares owned, leased and petrol riders. Its quota design and self-reported cash flow leave selection by hours, zone and vehicle condition unresolved. TCO-010 models Delhi prices.|Match comparable shifts, use odometer and payout records with consent, stratify by ownership and segment. Present adjusted associations and unadjusted distributions.|
+|BLR-001 describes probe traffic. BLR-011 observes a midblock. MKT-087 provides a road test. None links loaded delivery Wh/km, stop density, gradient and traffic on the same Bengaluru trip.|Pair meter and distance readings for the same vehicle and shift, including idle and deadhead periods. Separately instrument cargo 3W routes.|
+|ORS-007 and ORS-015 already model nonlinear charging and capacity. CHG-049 lacks live queues, access and charged-pack stock. IND-072 combines multiple sources of lost time.|Log queue entry, plug-in, unplug and exit, or stock availability and swap completion, at known compatible sites across peak and quiet intervals.|
+|DEM-006 anonymizes cities. DEM-002 is perturbed US demand. BLR-053 includes waiting in time-use diaries. Completed jobs alone cannot identify latent arrivals or why orders were late.|Obtain request-level releases and rejects plus reason-coded waits. Sample quiet periods and unsuccessful deliveries. Reconcile online duration with breaks and multi-app overlap.|
+|ORS-005 and 006 cover fleet composition, while SIM-010 and 011 demonstrate large-area freight modelling. None of these calibrates jointly to the local ownership split, stock-outs and net hourly income.|Compare common local demand traces under mixed-fleet dispatch, separately constrain earnings, delivery promises and payload feasibility.|
+|IND-001 reports deployments and IND-055 measures stated willingness. Neither identifies paid green-option uptake or the delivery share of active vehicles.|Obtain active vehicle-days, parcel counts and a common denominator. Pair stated choices with actual fee and delay tolerance, subject to consent.|
+|CHG-002 covers national grid generation. CHG-041–045 use different manufacture, grid and fuel assumptions. SIM-001 concerns cell-level ageing.|Match actual charging periods and metered consumption with grid vintage, fuel blend, service-life kilometres and pack warranty/replacement records. Disclose missing upstream stages.|
+
+## Sampling and measurement
+
+The proposed 150–200 responses span riders, customers and fleet operators. This is a planning target. It cannot guarantee enough observations for every vehicle × segment × ownership cell. Recruit at varied times and locations beyond EV hubs. Record recruitment method and nonresponse. Prioritize petrol, owned EV and leased EV riders, and seek cargo operators separately. Report cell counts and uncertainty. Avoid citywide prevalence claims from convenience samples.
+
+Use a single most recent completed shift for operational recall, the last settled payout period for income and the last billed month for fixed costs. Keep periods and units visible. Record unknown, declined, inapplicable and genuine zero separately. Ask about multi-apping without summing overlapping hours. For customers anchor willingness to a recent order and vary fee and added delay independently. Include a zero premium and opt-out. For operators distinguish stated targets, contracted vehicles, vehicles actually dispatched and jobs completed.
+
+Collect only coarse zones and pseudonymous study IDs. Obtain consent for optional redacted records separately. Avoid home addresses, platform credentials, exact personal trajectories and identifiers in the survey. Keep any later genuine data apart from synthetic testing. Telemetry, tariffs, policy and emissions factors require external checks even after a successful survey.

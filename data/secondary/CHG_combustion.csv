@@ -1,0 +1,2 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+petrol_combustion,motor gasoline,2.27193,,,kg CO2/L,assumed_in_source,India,2015,CHG-076,PDF p.25. Historical carbon factor. Check actual ethanol blend.

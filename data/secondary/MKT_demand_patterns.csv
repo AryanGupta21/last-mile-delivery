@@ -1,0 +1,37 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+dinner_vs_lunch_orders,Swiggy food delivery,32,,,% more dinner than lunch orders,official_statistic,India,2025,MKT-025,"Company recap, data 1 Jan-30 Nov 2025"
+dinner_vs_lunch_orders,Swiggy food delivery,29,,,% more dinner than lunch orders,official_statistic,India,2024,MKT-026,215 M dinner orders in 2024 (to 22 Nov)
+peak_minute,Zomato food delivery,20:25,,,clock time,news_reported,India,2025,MKT-027,"'Hungriest minute': 18.72 lakh orders placed at 8:25 PM across the year (aggregate), 8:22-8:24 PM similar"
+order_share_by_daypart,Food delivery (Swiggy/Zomato) 9-11 AM,8.4,,,% of daily orders,modelled_estimate,India,2024,MKT-077,LOW RELIABILITY preprint; provenance unclear
+order_share_by_daypart,Food delivery 12-2 PM,32.7,,,% of daily orders,modelled_estimate,India,2024,MKT-077,LOW RELIABILITY preprint
+order_share_by_daypart,Food delivery 7-10 PM,41.8,,,% of daily orders,modelled_estimate,India,2024,MKT-077,"LOW RELIABILITY preprint; note 41.8/32.7 = 1.28, consistent with Swiggy's 29% dinner>lunch"
+order_share_by_daypart,Food delivery 11 PM-2 AM,11.2,,,% of daily orders,modelled_estimate,India,2024,MKT-077,LOW RELIABILITY preprint
+order_share_by_daypart,Food delivery 3-8 AM,5.9,,,% of daily orders,modelled_estimate,India,2024,MKT-077,LOW RELIABILITY preprint; shares as given sum to 100% only with gaps between bands
+weekend_uplift,Food delivery Sat-Sun,42,,,% higher order volume,modelled_estimate,India,2024,MKT-077,LOW RELIABILITY preprint; no primary platform disclosure found
+delivery_distance_per_order,Quick commerce,,2,3,km/order,news_reported,India,2024,MKT-030,Morgan Stanley via ET; delivery time 10-15 min
+delivery_distance_per_order,Food delivery,,5,7,km/order,news_reported,India,2024,MKT-030,Morgan Stanley via ET; delivery time 30-40 min
+orders_per_partner_per_month,Quick commerce partner,533,,,orders/month,news_reported,India,2024,MKT-030,Morgan Stanley via ET
+orders_per_partner_per_month,Food delivery partner,411,,,orders/month,news_reported,India,2024,MKT-030,Morgan Stanley via ET
+orders_per_partner_per_year,Swiggy delivery partner,2036,,,orders per avg monthly transacting partner per year,official_statistic,India,FY2022,MKT-007,"Declining: 1,999 FY23; 1,919 FY24; 463 in Q1 FY25"
+orders_per_partner_per_year,Swiggy delivery partner,1919,,,orders per avg monthly transacting partner per year,official_statistic,India,FY2024,MKT-007,~160/month
+daily_distance,Food delivery worker (active),94.9,,,km/day,survey_derived,India (28 cities),2022,MKT-018,NCAER n=924; inactive 63.9 km
+daily_distance,"Food delivery worker, long shift (11 h)",118,,,km/day,survey_derived,India (28 cities),2022,MKT-018,Tier-1 cities 114 km
+daily_distance,"Food delivery worker, short shift (5 h)",59,,,km/day,survey_derived,India (28 cities),2022,MKT-018,Tier-1 cities 56.5 km
+work_zone_radius,Food delivery worker (active),12.1,,,km,survey_derived,India (28 cities),2022,MKT-018,Tier-1 long-shift 14 km
+daily_distance_modal_bin,"Delivery persons (n=5,082, 8 cities incl. Bengaluru)",,101,150,km/day,survey_derived,India,2022-23,MKT-019,50.7% of respondents in this bin; 42.8% wait ~1 h/day idle
+daily_distance,e-2W used for delivery (Delhi pilot),100,,,km/day,survey_derived,Delhi,2021-22,MKT-016,'average reported utilisation'; daily fuel ~INR 170 petrol vs INR 9 electricity
+daily_distance,Delivery 2W duty cycle,70,,,km/day,assumed_in_source,Delhi,2022,MKT-016,RMI: 2W ~70 km and 3W ~120 km per day
+daily_distance,Delivery 3W duty cycle,120,,,km/day,assumed_in_source,Delhi,2022,MKT-016,
+daily_distance,Delivery rider (petrol),,80,100,km/day,news_reported,India,2026,MKT-035,Zypp CEO; petrol >INR 450/day fuel vs e-2W rental INR 200-250/day
+daily_distance,Yulu DeX rider,,70,80,km/day,news_reported,India,2026,MKT-033,Or 7-8 h/day; as-is startup submission
+orders_per_rider_per_day,Yulu DeX quick-commerce rider,25,,,orders/day,news_reported,India,2025,MKT-031,'many do 25+'; top riders 40+ on peak days (company claim)
+orders_per_rider_per_day,Bengaluru Blinkit rider on Yulu (anecdote),36,,,orders/day,news_reported,Bengaluru,2025,MKT-032,Self-set target; a petrol-bike colleague did 52 in a day
+earnings_per_hour,Zomato delivery partner,102,,,"INR/h (logged-in, excl. tips)",official_statistic,India,2025,MKT-028,92 in 2024
+working_days_per_year,Zomato average partner,38,,,days/year,official_statistic,India,2025,MKT-028,~7 h per working day; 2.3% worked >250 days
+working_days_per_year,Zomato average partner,46,,,days/year,official_statistic,India,2024,MKT-029,7 h average daily login
+orders_per_active_hour,One Zomato partner dashboard,2.76,,,orders/active hour,news_reported,India,2025-12,MKT-082,Derived by us: 345 orders / 124.9 active h; anecdotal n=1
+km_per_delivery,Reporter field test (Swiggy/Zomato/Blinkit),4.6,,,km/delivery,news_reported,India,2026-01,MKT-081,"Derived by us: 105 km / 23 deliveries over 3 days, 15+ h; anecdotal"
+annual_partner_km,Swiggy delivery partners,24,,,billion km,official_statistic,India,2025,MKT-025,As printed in Swiggy PR; Business Standard reports 1.24 billion km for the same release -- likely typo; unresolved
+annual_partner_km,Swiggy delivery partners,1.24,,,billion km,news_reported,India,2025,MKT-025,Business Standard reading of same release; see conflict
+annual_partner_km,Swiggy delivery partners,96,,,billion km,official_statistic,India,2024,MKT-026,"As printed; preprint MKT-077 quotes 1.96 bn km for same report; implausible magnitude, unresolved"
+urban_2w_trip,Generic urban 2W trip (not delivery),7,,,km/trip,assumed_in_source,India,c.2019,MKT-072,Average speed 25 km/h cited from other studies

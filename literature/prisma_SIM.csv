@@ -1,0 +1,13 @@
+search_id,date,tool_or_database,query,filters,records_returned,screened_title_abstract,full_text_assessed,included,exclusion_reasons
+SIM-S01,2026-12-15,Crossref API (works/<doi>),"Batch DOI verification of 10 known candidate papers (degradation, SUMO, MATSim, queueing, swap)",DOI lookup,10,10,0,8,"wrong DOI 1 (procs.2020.03.101 is unrelated); 404 1 (Llorca DOI typo, corrected in S08)"
+SIM-S02,2026-12-15,WebSearch,Llorca Moeckel cargo bikes electrification last-mile parcel delivery simulation urban freight flows,none,10,10,1,1,duplicates/mirrors 9
+SIM-S03,2026-12-15,WebSearch (extended),electric two-wheeler energy consumption model Indian driving cycle longitudinal dynamics rolling resistance scooter,none,10,10,0,1,car-only 2; no coefficients in snippet 5; non-India 2
+SIM-S04,2026-12-15,WebSearch,battery swapping station queueing model inventory charging depleted batteries Markov,none,10,10,1,2,unverifiable arXiv ID 1; off-scope MDP/ADP 4; duplicates 3
+SIM-S05,2026-12-15,WebSearch,Bengaluru driving cycle two-wheeler development GPS real-world,none,18,18,0,1,bus/car cycles 6; news 3; other cities 5; paywalled 3
+SIM-S06,2026-12-15,Firecrawl research_read_paper,doi:10.1109/TSG.2016.2578950 and doi:10.1016/j.jpowsour.2014.02.012 coefficient passages,full text,0,0,0,0,not indexed 2
+SIM-S07,2026-12-15,WebSearch (extended) x3,"Exact-coefficient searches for Xu 2018, Wang 2011, Schmalstieg 2014",none,30,30,3,3,no coefficients in snippets 27
+SIM-S08,2026-12-15,Exa web_search + web_fetch,open-access reproductions of Schmalstieg / Wang coefficients; ResearchGate accepted manuscript of Xu 2018,none,12,12,6,6,irrelevant reuse with altered coefficients 1 (IoT paper); paywall 5
+SIM-S09,2026-12-15,Crossref API (query.bibliographic),Tan Sun Tsang BSCS; Martins-Turner food retail; MATSim freight EV; MATSim EV contrib,rows=4 each,16,16,3,4,off-topic 8; book chapters on other cities 4
+SIM-S10,2026-12-15,Exa web_search,electric three-wheeler energy consumption model India measured Wh/km rolling resistance frontal area drag payload,none,8,8,5,5,"car-only 1; garbled/implausible coefficients 1 (IJERT retrofit, excluded); duplicate 1"
+SIM-S11,2026-12-15,WebSearch,MATSim ev contrib electric vehicle energy consumption model charging logic ChargingWithQueueingLogic,none,10,10,1,1,off-scope 9 (repo README used instead)
+SIM-S12,2026-12-15,Exa web_fetch / WebFetch,SUMO Electric docs; SimPy docs; MATSim ev README; Bae & Kwasinski; Aveklouris; Utomo 2021/2022,tool docs and abstracts,8,8,8,7,publisher 403 1 (MATSim book chapter)

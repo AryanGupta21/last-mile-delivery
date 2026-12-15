@@ -1,0 +1,27 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+road_accidents_total,Bengaluru city (BTP jurisdiction),4611,,,accidents/year,official_statistic,Bengaluru,2018,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 663.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),686,,,persons killed/year,official_statistic,Bengaluru,2018,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),4688,,,accidents/year,official_statistic,Bengaluru,2019,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 744.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),766,,,persons killed/year,official_statistic,Bengaluru,2019,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),3236,,,accidents/year,official_statistic,Bengaluru,2020,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 622.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),647,,,persons killed/year,official_statistic,Bengaluru,2020,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),3213,,,accidents/year,official_statistic,Bengaluru,2021,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 621.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),654,,,persons killed/year,official_statistic,Bengaluru,2021,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),3822,,,accidents/year,official_statistic,Bengaluru,2022,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 752.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),772,,,persons killed/year,official_statistic,Bengaluru,2022,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),4974,,,accidents/year,official_statistic,Bengaluru,2023,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 882.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),910,,,persons killed/year,official_statistic,Bengaluru,2023,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),4769,,,accidents/year,official_statistic,Bengaluru,2024,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 869.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),894,,,persons killed/year,official_statistic,Bengaluru,2024,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP jurisdiction),4893,,,accidents/year,official_statistic,Bengaluru,2025,BLR-015,BTP historic statement 1976-2026 (page accessed Dec 2026). Fatal accidents = 843.
+road_accident_deaths,Bengaluru city (BTP jurisdiction),878,,,persons killed/year,official_statistic,Bengaluru,2025,BLR-015,BTP historic statement.
+road_accidents_total,Bengaluru city (BTP press note),4784,,,accidents/year,official_statistic,Bengaluru,2024,BLR-016,"BTP New Year press note 2024: 871 fatal, 893 killed, 4,052 injured; differs slightly from BTP historic table (4,769/894) - later revision."
+pedestrian_deaths,Bengaluru city,233,,,persons/year,official_statistic,Bengaluru,2024,BLR-016,2023: 287; 2022: 248.
+self_accident_deaths,Bengaluru city (single-vehicle crashes),212,,,persons/year,official_statistic,Bengaluru,2024,BLR-016,2023: 209; 2022: 177.
+road_accidents_total,Bengaluru (MoRTH Road Accidents in India 2025),5459,,,accidents/year,news_reported,Bengaluru,2025,BLR-018,"NIE/Deccan Herald citing MoRTH report: 999 deaths, 4,825 injuries; 2nd among 50 million-plus cities. Conflicts with BTP 4,893/878 for 2025 (different jurisdiction/compilation)."
+road_accident_deaths,Bengaluru (MoRTH Road Accidents in India 2025),999,,,persons killed/year,news_reported,Bengaluru,2025,BLR-018,See above.
+two_wheeler_involved_accidents,Bengaluru (MoRTH 2025),2552,,,accidents/year,news_reported,Bengaluru,2025,BLR-018,Highest among million-plus cities; 2W = 49.3% of accidents across those cities.
+two_wheeler_share_accidents,Karnataka (all districts),54.48,,,% of accidents,official_statistic,Karnataka,2024,BLR-055,Karnataka Police 'Road Accidents in Karnataka 2024': 2W share of killed 56.61%; 2W riders = 46.0% of deaths.
+accident_share_1800_2100,Karnataka,21.56,,,% of accidents,official_statistic,Karnataka,2024,BLR-055,Highest 3-h block; 15:00-18:00 = 17.37%.
+delivery_person_victim_accidents,Bengaluru,27,,,accidents (3 years),news_reported,Bengaluru,2023-2025,BLR-054,The Hindu Nov 2025: 'at least 27 accidents over the last three years where delivery persons have been victims'; no official delivery-rider crash series exists.
+speeding_prevalence,Bengaluru Metropolitan Region (observed vehicles),31,,,% above posted limit,experimentally_measured,Bengaluru,2022,BLR-017,"BIGRS roadside observation; night (21:30-24:00) 36%, median 55 km/h."

@@ -1,0 +1,2 @@
+parameter,vehicle_or_entity,value,low,high,unit,value_type,geography,year,source_id,notes
+charger_efficiency,Servotech Zest 2/3 wheeler,,90,,%,manufacturer_claimed,India,,CHG-077,"Strictly greater than 90%. Converter efficiency only, full wall-to-pack losses unknown."
