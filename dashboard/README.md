@@ -6,6 +6,10 @@ It contains no primary survey data and no synthetic datasets. Everything lives i
 
 ## Run it
 
+Full step-by-step for teammates: [SETUP.md](SETUP.md). What each tab shows: [FRONTEND_GUIDE.md](FRONTEND_GUIDE.md).
+Quickest start (prints a clickable link and opens the browser): `python3 dashboard/serve.py`
+
+
 ```sh
 cd dashboard/public
 python3 -m http.server 8000      # then open http://localhost:8000

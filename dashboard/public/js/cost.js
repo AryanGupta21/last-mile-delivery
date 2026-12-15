@@ -6,8 +6,14 @@ const isDelivery2w3w = r => r.parameter === "tco_per_km" && !/LCV|SCV|Kangoo|Tat
 function tcoGroups() {
   const all = DATA.cost.records.filter(isDelivery2w3w);
   const main = all.filter(r => /^Bengaluru$|^Karnataka$/.test(r.geography));
-  const rest = all.filter(r => !main.includes(r));
-  return { main, rest, all };
+  const restAll = all.filter(r => !main.includes(r));
+  // Condense comparators: one row per geography, year, fuel and vehicle class (prefer rows with a published range, then national averages).
+  const cls = r => /3W|rickshaw|auto/i.test(r.entity) ? "3W" : /2W|scooter|motorcycle|bike|Activa|Ather|Okinawa/i.test(r.entity) ? "2W" : "other";
+  const score = r => (r.low != null && r.high != null && r.low !== r.high ? 2 : 0) + (/average|national/i.test(r.entity) ? 1 : 0);
+  const best = new Map();
+  for (const r of restAll) { const k = [r.geography, r.year, fuelOf(r.entity), cls(r)].join("|"); if (!best.has(k) || score(r) > score(best.get(k))) best.set(k, r); }
+  const rest = restAll.filter(r => [...best.values()].includes(r));
+  return { main, rest, all, omitted: restAll.length - rest.length };
 }
 function label(r) {
   const cls = /4W/.test(r.entity) ? " [4-wheeler]" : "";
@@ -45,7 +51,7 @@ function tcoChart(canvasId, recs) {
       },
       scales: {
         x: { beginAtZero: true, title: { display: true, text: "INR per km (as published; each study has its own base year and assumptions)" } },
-        y: { ticks: { autoSkip: false, font: { size: 11 }, callback(v) { const l = this.getLabelForValue(v); const m = window.innerWidth < 600 ? 32 : 60; return l.length > m ? l.slice(0, m - 2) + "..." : l; } } }
+        y: { ticks: { autoSkip: false, font: { size: 11 }, callback(v) { const l = this.getLabelForValue(v); const m = window.innerWidth < 600 ? 32 : 46; return l.length > m ? l.slice(0, m - 2) + "..." : l; } } }
       }
     }
   });
@@ -92,7 +98,7 @@ export function renderCost(el) {
   labelled Bengaluru or Karnataka. The Bengaluru study (TERI, 2020) covers <strong>4-wheeler</strong> goods vehicles, not two- or three-wheelers.</p>
   <div class="grid2">
   ${card("Published TCO per km: Bengaluru and Karnataka", "INR per km, total cost of ownership, as published", chartBox("tcoMain", 280, "Bar chart of published TCO per km for Bengaluru and Karnataka rows") + legendHtml(), mainSrc + `<p class="caveat">TERI 2020 is a net-present-value 7-year model of 4-wheeler goods vehicles (71 km/day), Karnataka 2024 is a business-as-usual 2W scenario (TCO-005). Different vehicle classes and years: compare the direction of the electric vs fossil gap within each study, not bar heights across studies.</p>`)}
-  ${card("Comparator studies (not Bengaluru)", "INR per km, labelled by geography and year", chartBox("tcoRest", 700, "Bar chart of published TCO per km for comparator studies in Delhi, Hyderabad, India and other places") + legendHtml(), restSrc + `<p class="caveat">Delhi 2021 uses 115 km/day over five years (ICCT, TCO-010); CEEW national values are 2024 averages for passenger plus goods 3W; Hyderabad 2025 and Telangana rural 2025 are aggregator or rural scenarios. Whiskers show published low-high ranges where given.</p>`)}
+  ${card("Comparator studies (not Bengaluru)", "INR per km, labelled by geography and year", chartBox("tcoRest", Math.max(260, g.rest.length * 24 + 90), "Bar chart of published TCO per km for comparator studies in Delhi, Hyderabad, India and other places") + legendHtml(), restSrc + `<p class="caveat">Delhi 2021 uses 115 km/day over five years (ICCT, TCO-010); CEEW national values are 2024 averages for passenger plus goods 3W; Hyderabad 2025 and Telangana rural 2025 are aggregator or rural scenarios. Whiskers show published low-high ranges where given. To keep the chart readable it shows one row per place, year, fuel and vehicle class (${g.omitted} further comparator rows are in the data table at the bottom of the page).</p>`)}
   </div>
   <div class="calc card" id="calc"></div>`;
   tcoChart("tcoMain", g.main);
