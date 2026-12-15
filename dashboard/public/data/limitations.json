@@ -1,0 +1,17 @@
+{
+ "source": "dashboard/DATA_NOTES.md",
+ "sections": {
+  "Excluded rows": [
+   "6 rows with inventory status `hold - ...` that fall in the tables used (BLR_city_profile 0020, 0021, 0028, 0031, 0036; BLR_delivery_operations 0010).",
+   "Any `annual_partner_km` row (Swiggy mileage conflict).",
+   "Other tables (INT, POL, MKT_demand_patterns, SIM coefficients beyond energy use, BLR_road_safety, CHG_degradation, IND_reliability_metrics) are not used by this dashboard."
+  ],
+  "Quality limits": [
+   "72% of repo records are *pending* in the repo's own review (unverified badge). *Checked* means one cited value was confirmed.",
+   "`year` is blank in one source row (CHG_efficiency); shown as `unknown`.",
+   "Supplement rows are read from an opened page or PDF but are single-reader extractions; PDF text came from `pdftotext` and",
+   "Mixed geography and year: TCO rows come from different studies. The Bengaluru TCO in the supplement is for 4-wheelers.",
+   "Derived rows (midpoints, divisions) carry a `derived` flag."
+  ]
+ }
+}

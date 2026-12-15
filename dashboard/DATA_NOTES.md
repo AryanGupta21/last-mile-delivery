@@ -27,6 +27,6 @@ A record can appear in more than one dataset (for example swap parameters). Coun
 - 72% of repo records are *pending* in the repo's own review (unverified badge). *Checked* means one cited value was confirmed.
 - `year` is blank in one source row (CHG_efficiency); shown as `unknown`.
 - Supplement rows are read from an opened page or PDF but are single-reader extractions; PDF text came from `pdftotext` and
-  column alignment in tables was checked only where noted. Six supplement values duplicate repo rows (confirmation, not new evidence).
+  column alignment in tables was checked only where noted. Several supplement values (BESCOM counts, CEEW averages, PM E-DRIVE rates, Karnataka road tax) duplicate repo rows: they are re-reads for confirmation, not new evidence.
 - Mixed geography and year: TCO rows come from different studies. The Bengaluru TCO in the supplement is for 4-wheelers.
 - Derived rows (midpoints, divisions) carry a `derived` flag.

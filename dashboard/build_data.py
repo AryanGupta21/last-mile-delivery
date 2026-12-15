@@ -177,6 +177,21 @@ def record_from_row(stem, idx, row, inv, origin="repo"):
     return rec
 
 
+def parse_notes():
+    """Bullets under '## Excluded rows' and '## Quality limits' in DATA_NOTES.md, for the Limitations block."""
+    path = os.path.join(HERE, "DATA_NOTES.md")
+    out, cur = {}, None
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if line.startswith("## "):
+                cur = line[3:].strip()
+                out[cur] = []
+            elif cur and line.startswith("- "):
+                out[cur].append(line[2:].strip())
+    return {k: v for k, v in out.items() if k in ("Excluded rows", "Quality limits")}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     inv = load_inventory()
@@ -281,6 +296,8 @@ def main():
 
     with open(os.path.join(OUT, "sources.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta_common, "sources": sorted(used_sources.values(), key=lambda s: s["source_id"])}, f, indent=1, ensure_ascii=False)
+    with open(os.path.join(OUT, "limitations.json"), "w", encoding="utf-8") as f:
+        json.dump({"source": "dashboard/DATA_NOTES.md", "sections": parse_notes()}, f, indent=1, ensure_ascii=False)
     with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=1, ensure_ascii=False)
     print(json.dumps(manifest["datasets"], indent=1), "sources:", len(used_sources), "excluded:", len(manifest["excluded"]))

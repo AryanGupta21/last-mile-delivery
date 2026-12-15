@@ -3,3 +3,11 @@
 - 2026-12-15 Branch `dashboard` created from `main`. `EV_LastMile_Build_Plan.md` left untracked as instructed. No file outside `dashboard/` changed.
 - Step 1: web research via helper agents and `pdftotext` on harness-saved PDFs (see `data_supplement/retrieval_log.md`);
   supplement CSVs written; `build_data.py` and `tests/test_data.py` written, tests pass (11 tests).
+- Step 2: static site in `public/` (plain HTML/CSS/ES modules; Chart.js 4.6.3 and Leaflet 1.9.4 vendored from npm into `public/vendor/`, licences copied).
+  Sections: overview, cost (two TCO charts + calculator), charging (counts chart, OSM map, side-by-side table, matched ratios, registrations),
+  adoption (rider concerns, Delhi-NCR contrast, earnings, WTP, pledges vs actuals), context (hourly speed, working-day table, dark-store counts), data and sources (filterable table, limitations).
+- QA: `tests/qa.mjs` (Playwright 1280px and 390px): no console errors, no failed non-tile requests, no horizontal overflow, calculator interaction free of NaN.
+  OpenStreetMap tile requests failed in the sandbox (9 per page); markers and attribution still render, tiles may load on a normal connection.
+  Screenshots in `qa/`. `tests/calc.test.mjs` (node:test, 7 tests) covers the cost arithmetic.
+- Traceability: every chart, table and tile reads records from `public/data/*.json`; calculator defaults are fetched by record id (the page throws if an id is missing).
+  Prose captions quote a few numbers (for example 5,066 rent, 9,876 goods e-3W); each is a record shown elsewhere on the page.
