@@ -4,21 +4,25 @@ import { renderCharging, stationRows } from "./charging.js";
 import { renderAdoption } from "./adoption.js";
 import { renderContext } from "./context.js";
 import { renderSources } from "./sources.js";
+import { renderFindings } from "./findings.js";
+import { initPresentation } from "./present.js";
+import { addChartExports } from "./exports.js";
 
 function overview(el) {
   const pet = byId("cost", "TCO_cost_inputs-0001");
   const reg = DATA.charging.records.find(r => r.parameter === "ev_registrations_monthly" && /Bengaluru, all EVs/.test(r.entity));
   const dist = byId("adoption", "IND_rider_survey_findings-0027");
   const lost = byId("adoption", "IND_rider_survey_findings-0029");
+  const fuelSpend = byId("adoption", "IND_rider_survey_findings-0023"), netP = byId("adoption", "IND_rider_survey_findings-0020");
   const st = stationRows().filter(r => r.geography === "Bengaluru" && r.value != null && !/functional|BESCOM|available/i.test(r.parameter + r.entity));
   const lo = st.reduce((a, b) => (a.value <= b.value ? a : b)), hi = st.reduce((a, b) => (a.value >= b.value ? a : b));
   const tile = (big, small, recs, derived) => `<div class="tile"><div class="big">${big}</div><div class="small">${small}</div><div class="badges">${[...new Set(recs.map(r => r.source_id))].map(srcBadge).join(" ")} ${recs.map(r => vBadge(r.verification)).filter((v, i, a) => a.indexOf(v) === i).join(" ")} ${derived ? vBadge("derived") : ""}</div></div>`;
   el.innerHTML = `
   <h1>EV-Based Last-Mile Delivery in Bengaluru: a secondary-data analysis</h1>
   <p class="course">Freight Transportation Systems and Logistics (CV375TGH): experiential-learning project. Data as of 15 December 2026.</p>
-  <p class="lede">Delivery riders in Bengaluru ride about 100 km a day, mostly on petrol two-wheelers whose fuel is a large share of take-home pay. Electric two- and three-wheelers can cut running cost and
-  tailpipe emissions, but only if riders can charge or swap without losing delivery time, and the public evidence on charging access, costs and adoption is thin, dated or in conflict.
-  This page assembles the published secondary data for Bengaluru, shows where it disagrees, and lets you test cost scenarios. It contains <strong>no primary or synthetic data</strong>.</p>
+  <p class="lede">Delivery riders in a 2026 Bengaluru survey average about ${fmt(dist.value)} km a day; the petrol riders in that sample report spending INR ${fmt(fuelSpend.value)} a month on fuel against INR ${fmt(netP.value)} in net monthly earnings.
+  Electric two- and three-wheelers can cut running cost and tailpipe emissions, but only if riders can charge or swap without losing delivery time, and the public evidence on charging access, costs and adoption is thin, dated or in conflict.
+  This page assembles the published secondary data for Bengaluru, shows where it disagrees, and lets you test cost and charging scenarios. It contains <strong>no primary or synthetic data</strong>.</p>
   <div class="tiles">
     ${tile(`INR ${fmt(pet.value)}/L`, "Petrol price in Bengaluru, 15 Dec 2026", [pet])}
     ${tile(fmt(dist.value) + " km/day", "Mean daily distance of 350 surveyed Bengaluru delivery riders (2026 quota sample)", [dist])}
@@ -36,11 +40,14 @@ async function boot() {
     const limHtml = Object.entries(lim.sections).map(([k, v]) => `<h4>${esc(k)}</h4><ul>${v.map(x => `<li>${esc(x).replace(/`([^`]+)`/g, "<code>$1</code>")}</li>`).join("")}</ul>`).join("") +
       `<h4>Issues to keep in mind</h4><ul><li>Station counts disagree because definitions and dates differ.</li><li>Rows flagged <em>derived</em> are midpoints or divisions, not observations.</li><li>Swiggy annual-distance figures conflict (24 vs 1.24 billion km) and are excluded.</li><li>The CEA grid factor for FY2025-26 is pending recheck; FY2024-25 (0.710 t/MWh) is used.</li><li>The simulator and calculator are scenario models, not predictions.</li></ul>`;
     overview(document.getElementById("overview"));
+    renderFindings(document.getElementById("findings"));
     renderCost(document.getElementById("cost"));
     renderCharging(document.getElementById("charging"));
     renderAdoption(document.getElementById("adoption"));
     renderContext(document.getElementById("context"));
     renderSources(document.getElementById("sources"), limHtml);
+    addChartExports();
+    initPresentation();
     document.body.dataset.ready = "1";
   } catch (e) {
     console.error(e);

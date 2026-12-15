@@ -1,4 +1,5 @@
 import { DATA, SRC, esc, valueText, recBadges, srcBadge } from "./util.js";
+import { downloadSourcesCsv } from "./exports.js";
 
 export function allRecords() {
   const seen = new Map();
@@ -40,6 +41,7 @@ export function renderSources(el, limitationsHtml) {
   el.querySelector("#fgeo").addEventListener("change", e => { f.geo = e.target.value; draw(); });
   el.querySelector("#fver").addEventListener("change", e => { f.ver = e.target.value; draw(); });
   el.querySelector("#fvt").addEventListener("change", e => { f.vt = e.target.value; draw(); });
+  el.querySelector("#csvSrc").addEventListener("click", downloadSourcesCsv);
   el.querySelector("#credit").textContent = `${DATA.credit}. Charging stations map: ODbL 1.0.`;
   draw();
 }

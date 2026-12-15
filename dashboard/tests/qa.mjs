@@ -35,10 +35,28 @@ for (const [name, width, height] of [["desktop", 1280, 900], ["mobile", 390, 844
   const calcText = await page.innerText("#results");
   await page.selectOption("#veh", "2w");
   if (/NaN|undefined|Infinity/.test(calcText)) problems.push(`${name}: calculator text has NaN/undefined`);
+  // exports: chart PNG and sources CSV
+  const [dl] = await Promise.all([page.waitForEvent("download", { timeout: 5000 }), page.locator(".exportbar button").first().click()]);
+  if (!/\.png$/.test(dl.suggestedFilename())) problems.push(`${name}: chart export filename ${dl.suggestedFilename()}`);
+  const [dl2] = await Promise.all([page.waitForEvent("download", { timeout: 5000 }), page.click("#csvSrc")]);
+  const csvPath = await dl2.path(); const csvText = fs.readFileSync(csvPath, "utf8");
+  if (!/^source_id,title/.test(csvText) || csvText.split("\n").length < 100) problems.push(`${name}: sources CSV looks wrong`);
   await page.screenshot({ path: path.join(qa, `${name}_full.png`), fullPage: true });
-  for (const id of ["overview", "cost", "charging", "adoption", "context", "sources"]) {
+  for (const id of ["overview", "findings", "cost", "charging", "adoption", "context", "sources"]) {
     await page.locator("#" + id).screenshot({ path: path.join(qa, `${name}_${id}.png`) });
   }
+  // presentation mode: keyboard stepping, sources hidden, bigger font
+  await page.click("#presentBtn");
+  const f0 = await page.evaluate(() => ({ fs: getComputedStyle(document.body).fontSize, vis: [...document.querySelectorAll("main > section")].filter(s => !s.hidden).map(s => s.id) }));
+  await page.keyboard.press("ArrowRight"); await page.waitForTimeout(500);
+  const f1 = await page.evaluate(() => [...document.querySelectorAll("main > section")].filter(s => !s.hidden).map(s => s.id));
+  await page.screenshot({ path: path.join(qa, `${name}_present.png`) });
+  for (let i = 0; i < 8; i++) await page.keyboard.press("ArrowRight");
+  const f2 = await page.evaluate(() => [...document.querySelectorAll("main > section")].filter(s => !s.hidden).map(s => s.id));
+  await page.keyboard.press("Escape");
+  const f3 = await page.evaluate(() => [...document.querySelectorAll("main > section")].filter(s => !s.hidden).length);
+  console.log(name, "present:", JSON.stringify([f0, f1, f2, f3]));
+  if (f0.vis.length !== 1 || f0.vis[0] !== "overview" || f1[0] !== "findings" || f2.includes("sources") || f3 !== 7) problems.push(`${name}: presentation mode stepping wrong`);
   const nonTile = failed.filter(u => !u.includes("tile.openstreetmap.org"));
   console.log(name, JSON.stringify(info), "console errors:", errors.length, "failed non-tile:", nonTile.length, "failed tile:", failed.length - nonTile.length);
   errors.forEach(e => console.log("  ERR", e.slice(0, 300)));

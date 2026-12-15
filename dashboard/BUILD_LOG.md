@@ -11,3 +11,7 @@
   Screenshots in `qa/`. `tests/calc.test.mjs` (node:test, 7 tests) covers the cost arithmetic.
 - Traceability: every chart, table and tile reads records from `public/data/*.json`; calculator defaults are fetched by record id (the page throws if an id is missing).
   Prose captions quote a few numbers (for example 5,066 rent, 9,876 goods e-3W); each is a record shown elsewhere on the page.
+- Step 3 review (professor pass): reworded the problem statement to sourced figures (no unsupported "mostly petrol" or "growing" claims); findings limited to
+  within-study comparisons; added Key findings (6, each with source and verification badges, derived values flagged) and "What the data cannot tell us";
+  added presentation mode (`js/present.js`), chart PNG and sources CSV exports (`js/exports.js`), `README.md`.
+  QA extended: export downloads, presentation-mode stepping, both widths. Everything clean except blocked map tiles.

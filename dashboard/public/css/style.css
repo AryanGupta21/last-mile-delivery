@@ -56,3 +56,18 @@ tr.target td{background:#FFF8EA}.chip{font-size:.72rem;padding:1px 7px;border-ra
 code{background:#eef2f7;padding:0 4px;border-radius:3px}
 :focus-visible{outline:3px solid #0072B2;outline-offset:2px}
 @media(max-width:600px){main{padding:10px}h1{font-size:1.5rem}.nav .brand{display:none}.nav a{padding:6px 7px}.card{padding:10px}}
+.small-btn{padding:4px 10px;font-size:.82rem}.btn.ghost{background:#fff;color:#0b4f7a}.btn.ghost:hover{background:#e8f1f8}
+.nav #presentBtn{margin-left:auto;background:#fff;color:#102a43;border-color:#fff}
+.exportbar{text-align:right;margin:2px 0}
+.findings{padding-left:1.3em}.findings li{margin:.6em 0;max-width:110ch}
+.cannot{background:#fbfbfd;border-left:4px solid #7A5195}.cannot ul{margin:.3em 0 0;padding-left:1.2em}
+[hidden]{display:none!important}
+.pbar{position:fixed;left:0;right:0;bottom:0;background:#102a43;color:#fff;display:flex;justify-content:center;gap:16px;align-items:center;padding:8px;z-index:60}
+.pbar .btn{background:#fff;color:#102a43;border-color:#fff}
+body.present{font-size:20px;padding-bottom:60px}
+body.present main{max-width:1500px}
+body.present h1{font-size:2.6rem}body.present h2{font-size:2rem}body.present h3{font-size:1.4rem}
+body.present .no-present,body.present .tablewrap,body.present .srcline .vsum,body.present details.how,body.present .filters{display:none!important}
+body.present .badge{font-size:.8rem}
+body.present .calc .field .meta .note{display:none}
+@media print{.nav,.pbar{display:none}}
